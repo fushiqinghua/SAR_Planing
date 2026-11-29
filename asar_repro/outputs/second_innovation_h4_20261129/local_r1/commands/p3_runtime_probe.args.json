@@ -1,0 +1,8 @@
+{
+  "command": [
+    "C:\\Users\\35448\\.conda\\envs\\maritime-sar\\python.exe",
+    "-c",
+    "import numpy as np; print(np.__version__); print(np.linalg.det([[2.,1.],[1.,3.]])); np.show_runtime()"
+  ],
+  "cwd": "E:\\毕业设计\\终稿研发\\new\\baseline\\SAR_Planing-eight-neighbor-physical-study-20261127\\asar_repro"
+}

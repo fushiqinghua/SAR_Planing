@@ -1,0 +1,13 @@
+# Preserve SHA-256-bound H4 implementation and experimental evidence.
+/scripts/h4_ablation.py -text
+/scripts/h4_acquire.py -text
+/scripts/h4_hycom.py -text
+/scripts/h4_protocol.py -text
+/scripts/prepare_eight_neighbor_h4.py -text
+/scripts/report_eight_neighbor_h4.py -text
+/scripts/run_eight_neighbor_h4.py -text
+/src/asar_repro/h4_forcing.py -text
+/tests/test_h4_execution.py -text
+/tests/test_h4_forcing.py -text
+/outputs/second_innovation_h4_20261129/** -text
+/outputs/second_innovation_h4_ablation_20261129/** -text

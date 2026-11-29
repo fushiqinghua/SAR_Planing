@@ -1,0 +1,30 @@
+{
+  "bytes": 70159473,
+  "forecast_or_analysis": "nowcast",
+  "lead_hours": -2,
+  "listed_object": {
+    "etag": "\"2e64aa44019057a536944e81ea508e46-9\"",
+    "last_modified": "2025-07-29T20:46:15.000Z",
+    "object_key": "loofs/netcdf/2025/07/29/loofs.t18z.20250729.fields.n004.nc",
+    "size": 70159473
+  },
+  "listing_path": "data/raw/h4/lake_h4_d1/local_r1/noaa/https/loofs/loofs_18z_provider_listing.xml",
+  "listing_sha256": "d70c875277c04fedf463e8232204805905f30881f3964b071c6c6450d4bda9cc",
+  "listing_url": "https://noaa-nos-ofs-pds.s3.amazonaws.com/?list-type=2&prefix=loofs%2Fnetcdf%2F2025%2F07%2F29%2Floofs.t18z.20250729.fields.n",
+  "local_path": "data/raw/h4/lake_h4_d1/local_r1/noaa/https/loofs/loofs.t18z.20250729.fields.n004.nc",
+  "product": "LOOFS",
+  "response": {
+    "content-length": "70159473",
+    "content-type": "application/x-netcdf",
+    "etag": "\"2e64aa44019057a536944e81ea508e46-9\"",
+    "http_status": 200,
+    "last-modified": "Tue, 29 Jul 2025 20:46:15 GMT",
+    "x-amz-id-2": "k8/tNfPljbkDyEZSv6bi7mP0aLP15Nju4lQ04qB0hxeAcr41sBPO/IK5rjzUre2yJAC6laUo4lCJPSpPilyEi//2Qs+LhB1i",
+    "x-amz-request-id": "M34XAK5DSNAZP1CE"
+  },
+  "run_cycle_utc": "2025-07-29T18:00:00Z",
+  "sha256": "a8fd9e92b07cb5d7ca0fa9c8dbb446b093e330ad1b33f952eff2159063a36830",
+  "source_kind": "byte_exact_original_netcdf",
+  "source_url": "https://noaa-nos-ofs-pds.s3.amazonaws.com/loofs/netcdf/2025/07/29/loofs.t18z.20250729.fields.n004.nc",
+  "valid_utc": "2025-07-29T16:00:00Z"
+}

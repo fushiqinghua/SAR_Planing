@@ -1,0 +1,138 @@
+{
+  "acquisition_lock_sha256": "be5a816736de5098259b3d80e295f11be089dec27404dc74f79f9110f655cd15",
+  "block_id": "hudson_h4_d3",
+  "completed": "20261129T030205112192Z",
+  "current": [
+    {
+      "access": "official_opendap_dap2",
+      "block_id": "hudson_h4_d3",
+      "bytes": 103346,
+      "catalog_url": "https://ncss.hycom.org/thredds/catalogs/ESPC-D-V02_ice.html?dataset=ESPC-D-V02-ice-2025",
+      "http_headers": {
+        "content-type": "application/octet-stream"
+      },
+      "http_status": 200,
+      "local_path": "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_surface_20251009.dods",
+      "metadata": {
+        "bytes": 4693,
+        "local_path": "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_ice_2025.das",
+        "sha256": "c0a03a3b81d664b6ea7a0f26b9e01c3792aef0d258fb771a4e8f3958bc86331d",
+        "source_url": "https://tds.hycom.org/thredds/dodsC/ESPC-D-V02/ice/2025.das"
+      },
+      "product": "ESPC-D-V02",
+      "sha256": "33a85d5f19191ae42e52556dd3f1ff81a4fa0b3747a587f42d1cc03dccbe42de",
+      "source_url": "https://tds.hycom.org/thredds/dodsC/ESPC-D-V02/ice/2025.dods?time%5B6753:1:6755%5D,lat%5B3538:1:3600%5D,lon%5B3350:1:3394%5D,ssu.ssu%5B6753:1:6755%5D%5B3538:1:3600%5D%5B3350:1:3394%5D,ssv.ssv%5B6753:1:6755%5D%5B3538:1:3600%5D%5B3350:1:3394%5D,sic.sic%5B6753:1:6755%5D%5B3538:1:3600%5D%5B3350:1:3394%5D",
+      "time_axis": {
+        "bytes": 146121,
+        "local_path": "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_ice_2025.time.txt",
+        "sha256": "8179c1d3f8d78c5c22b17c6bc37e585d2d8a88a4b83c13d88ed31c0ec20f6205",
+        "source_url": "https://tds.hycom.org/thredds/dodsC/ESPC-D-V02/ice/2025.ascii?time"
+      },
+      "valid_times_utc": [
+        "2025-10-09T21:00:00+00:00",
+        "2025-10-09T22:00:00+00:00",
+        "2025-10-09T23:00:00+00:00"
+      ]
+    },
+    {
+      "access": "official_opendap_dap2",
+      "block_id": "hudson_h4_d3",
+      "bytes": 817938,
+      "catalog_url": "https://ncss.hycom.org/thredds/catalogs/ESPC-D-V02_ice.html?dataset=ESPC-D-V02-ice-2025",
+      "http_headers": {
+        "content-type": "application/octet-stream"
+      },
+      "http_status": 200,
+      "local_path": "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_surface_20251010.dods",
+      "metadata": {
+        "bytes": 4693,
+        "local_path": "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_ice_2025.das",
+        "sha256": "c0a03a3b81d664b6ea7a0f26b9e01c3792aef0d258fb771a4e8f3958bc86331d",
+        "source_url": "https://tds.hycom.org/thredds/dodsC/ESPC-D-V02/ice/2025.das"
+      },
+      "product": "ESPC-D-V02",
+      "sha256": "aff5a3074a93e74233aaa3c4fd9cb1897cbbc70df4b80a7eca8e1a028a98dd76",
+      "source_url": "https://tds.hycom.org/thredds/dodsC/ESPC-D-V02/ice/2025.dods?time%5B6756:1:6779%5D,lat%5B3538:1:3600%5D,lon%5B3350:1:3394%5D,ssu.ssu%5B6756:1:6779%5D%5B3538:1:3600%5D%5B3350:1:3394%5D,ssv.ssv%5B6756:1:6779%5D%5B3538:1:3600%5D%5B3350:1:3394%5D,sic.sic%5B6756:1:6779%5D%5B3538:1:3600%5D%5B3350:1:3394%5D",
+      "time_axis": {
+        "bytes": 146121,
+        "local_path": "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_ice_2025.time.txt",
+        "sha256": "8179c1d3f8d78c5c22b17c6bc37e585d2d8a88a4b83c13d88ed31c0ec20f6205",
+        "source_url": "https://tds.hycom.org/thredds/dodsC/ESPC-D-V02/ice/2025.ascii?time"
+      },
+      "valid_times_utc": [
+        "2025-10-10T00:00:00+00:00",
+        "2025-10-10T01:00:00+00:00",
+        "2025-10-10T02:00:00+00:00",
+        "2025-10-10T03:00:00+00:00",
+        "2025-10-10T04:00:00+00:00",
+        "2025-10-10T05:00:00+00:00",
+        "2025-10-10T06:00:00+00:00",
+        "2025-10-10T07:00:00+00:00",
+        "2025-10-10T08:00:00+00:00",
+        "2025-10-10T09:00:00+00:00",
+        "2025-10-10T10:00:00+00:00",
+        "2025-10-10T11:00:00+00:00",
+        "2025-10-10T12:00:00+00:00",
+        "2025-10-10T13:00:00+00:00",
+        "2025-10-10T14:00:00+00:00",
+        "2025-10-10T15:00:00+00:00",
+        "2025-10-10T16:00:00+00:00",
+        "2025-10-10T17:00:00+00:00",
+        "2025-10-10T18:00:00+00:00",
+        "2025-10-10T19:00:00+00:00",
+        "2025-10-10T20:00:00+00:00",
+        "2025-10-10T21:00:00+00:00",
+        "2025-10-10T22:00:00+00:00",
+        "2025-10-10T23:00:00+00:00"
+      ]
+    },
+    {
+      "access": "official_opendap_dap2",
+      "block_id": "hudson_h4_d3",
+      "bytes": 137374,
+      "catalog_url": "https://ncss.hycom.org/thredds/catalogs/ESPC-D-V02_ice.html?dataset=ESPC-D-V02-ice-2025",
+      "http_headers": {
+        "content-type": "application/octet-stream"
+      },
+      "http_status": 200,
+      "local_path": "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_surface_20251011.dods",
+      "metadata": {
+        "bytes": 4693,
+        "local_path": "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_ice_2025.das",
+        "sha256": "c0a03a3b81d664b6ea7a0f26b9e01c3792aef0d258fb771a4e8f3958bc86331d",
+        "source_url": "https://tds.hycom.org/thredds/dodsC/ESPC-D-V02/ice/2025.das"
+      },
+      "product": "ESPC-D-V02",
+      "sha256": "3ccc4274f4fb261b6712d477c8b4037280c4e9857531f9ce8eb6c3e95b577124",
+      "source_url": "https://tds.hycom.org/thredds/dodsC/ESPC-D-V02/ice/2025.dods?time%5B6780:1:6783%5D,lat%5B3538:1:3600%5D,lon%5B3350:1:3394%5D,ssu.ssu%5B6780:1:6783%5D%5B3538:1:3600%5D%5B3350:1:3394%5D,ssv.ssv%5B6780:1:6783%5D%5B3538:1:3600%5D%5B3350:1:3394%5D,sic.sic%5B6780:1:6783%5D%5B3538:1:3600%5D%5B3350:1:3394%5D",
+      "time_axis": {
+        "bytes": 146121,
+        "local_path": "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_ice_2025.time.txt",
+        "sha256": "8179c1d3f8d78c5c22b17c6bc37e585d2d8a88a4b83c13d88ed31c0ec20f6205",
+        "source_url": "https://tds.hycom.org/thredds/dodsC/ESPC-D-V02/ice/2025.ascii?time"
+      },
+      "valid_times_utc": [
+        "2025-10-11T00:00:00+00:00",
+        "2025-10-11T01:00:00+00:00",
+        "2025-10-11T02:00:00+00:00",
+        "2025-10-11T03:00:00+00:00"
+      ]
+    }
+  ],
+  "date": "2025-10-10",
+  "provider": "hycom",
+  "raw_directory": "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap",
+  "raw_files": {
+    "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_ice_2025.das": "c0a03a3b81d664b6ea7a0f26b9e01c3792aef0d258fb771a4e8f3958bc86331d",
+    "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_ice_2025.time.txt": "8179c1d3f8d78c5c22b17c6bc37e585d2d8a88a4b83c13d88ed31c0ec20f6205",
+    "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_surface_20251009.dods": "33a85d5f19191ae42e52556dd3f1ff81a4fa0b3747a587f42d1cc03dccbe42de",
+    "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_surface_20251010.dods": "aff5a3074a93e74233aaa3c4fd9cb1897cbbc70df4b80a7eca8e1a028a98dd76",
+    "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_surface_20251011.dods": "3ccc4274f4fb261b6712d477c8b4037280c4e9857531f9ce8eb6c3e95b577124",
+    "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/dap_request_receipts.jsonl": "ffe532a3f9143ba66db918e61c5425efa09b9fc1c0f85805d506ad7594afc07b"
+  },
+  "scene": "arctic_ocean",
+  "started": "20261129T030145508093Z",
+  "status": "retrieved",
+  "transport": "dap",
+  "wind": []
+}

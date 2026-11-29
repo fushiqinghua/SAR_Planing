@@ -1,0 +1,140 @@
+{
+  "fields": {
+    "current": {
+      "lkp_csp_range_m_s": [
+        [
+          [
+            0.1801708382864793,
+            0.05606186389923096
+          ],
+          [
+            0.1491318660477797,
+            0.060638904385268685
+          ]
+        ],
+        [
+          [
+            0.19428595900535583,
+            0.058140757183233895
+          ],
+          [
+            0.16005901992321014,
+            0.0635862648487091
+          ]
+        ]
+      ],
+      "metadata": {
+        "lon_lat_bounds": [
+          -79.80072021484375,
+          -76.05899047851562,
+          43.180450439453125,
+          44.22895431518555
+        ],
+        "native_variables": [
+          "u",
+          "v"
+        ],
+        "node_projection_residual_m": 0.2596666113792793,
+        "projection": "proj=utm +zone=16 +datum=NAD83",
+        "sigma": -0.02500000037252903,
+        "sigma_index": 0,
+        "spatial_method": "constant on containing native FVCOM face",
+        "top_layer_center_depth_m": [
+          0.025907391695788373,
+          5.711205302345831
+        ],
+        "vector_basis": "geographic_east_north"
+      },
+      "native_shape": [
+        5,
+        64453,
+        3
+      ],
+      "native_valid_times_utc": [
+        "2025-08-19T13:00:00Z",
+        "2025-08-19T14:00:00Z",
+        "2025-08-19T15:00:00Z",
+        "2025-08-19T16:00:00Z",
+        "2025-08-19T17:00:00Z"
+      ],
+      "probe_count": 274,
+      "source_sha256": {
+        "data/raw/h4/lake_h4_d2/local_r1/noaa/https/loofs/loofs.t18z.20250819.fields.n001.nc": "23fa92389b466751096ff1fb6308df269a0169e8bed43fc6926599cd94cb51cd",
+        "data/raw/h4/lake_h4_d2/local_r1/noaa/https/loofs/loofs.t18z.20250819.fields.n002.nc": "a06708d0a8458ef2c788f793d6da996a665249d7c4d78b9e25317d0ac668b2c2",
+        "data/raw/h4/lake_h4_d2/local_r1/noaa/https/loofs/loofs.t18z.20250819.fields.n003.nc": "50b7657eeb933b5bc90f07d721ff49952d4078ca003df1e932259287c9854de1",
+        "data/raw/h4/lake_h4_d2/local_r1/noaa/https/loofs/loofs.t18z.20250819.fields.n004.nc": "ee38b61bba6acd0815a88e527420485f08df3967e22418ad96bc7bd4bef62619",
+        "data/raw/h4/lake_h4_d2/local_r1/noaa/https/loofs/loofs.t18z.20250819.fields.n005.nc": "5a0bd0cd7f25a2adf123648afc6cf2a3c1954ec30b3c4d85531fe5279c7c99d5"
+      }
+    },
+    "wind": {
+      "lkp_csp_range_m_s": [
+        [
+          [
+            -2.711129742370512,
+            -0.051106987547236526
+          ],
+          [
+            -2.6918158032376236,
+            -0.09975982361954899
+          ]
+        ],
+        [
+          [
+            -1.6433802851196324,
+            0.37148270911768966
+          ],
+          [
+            -1.6652569962990367,
+            0.36059873674045395
+          ]
+        ]
+      ],
+      "metadata": {
+        "height_m": 10,
+        "native_variables": [
+          "UGRD",
+          "VGRD"
+        ],
+        "spatial_method": "bilinear in native Lambert grid, then rotate at query",
+        "vector_basis": "grid_relative"
+      },
+      "native_shape": [
+        5,
+        1059,
+        1799,
+        2
+      ],
+      "native_valid_times_utc": [
+        "2025-08-19T13:00:00Z",
+        "2025-08-19T14:00:00Z",
+        "2025-08-19T15:00:00Z",
+        "2025-08-19T16:00:00Z",
+        "2025-08-19T17:00:00Z"
+      ],
+      "probe_count": 274,
+      "source_sha256": {
+        "data/raw/h4/lake_h4_d2/local_r1/noaa/https/wind/hrrr.t13z.wrfsfcf00.grib2.wind10m.grib2": "1d81439538e5b833197bb121636ef0fb0b8b1ed64392e981acf173f9253348d4",
+        "data/raw/h4/lake_h4_d2/local_r1/noaa/https/wind/hrrr.t14z.wrfsfcf00.grib2.wind10m.grib2": "565e2ba3630e98d1c86c60dff7bf4caef9d3b8a11ab9a7f94fcdb6175b366c35",
+        "data/raw/h4/lake_h4_d2/local_r1/noaa/https/wind/hrrr.t15z.wrfsfcf00.grib2.wind10m.grib2": "2d2b07e7be034bd468613a351bddbaa12875837fa523331c1e0b98a3dd68f9f5",
+        "data/raw/h4/lake_h4_d2/local_r1/noaa/https/wind/hrrr.t16z.wrfsfcf00.grib2.wind10m.grib2": "e16edb2adaa3339e4c1914d7f503b18a184ceedf340f5e176214db91050c7097",
+        "data/raw/h4/lake_h4_d2/local_r1/noaa/https/wind/hrrr.t17z.wrfsfcf00.grib2.wind10m.grib2": "e3e0f1bfcbb54b8509e923a29c6e56f709051549192a4724754187aacefc38bf"
+      }
+    }
+  },
+  "forcing_kind": "historical_real",
+  "lkp_csp_lon_lat": [
+    [
+      -76.5,
+      44.21
+    ],
+    [
+      -76.496,
+      44.215
+    ]
+  ],
+  "native_window_utc": [
+    "2025-08-19T14:45:00Z",
+    "2025-08-19T15:53:00Z"
+  ],
+  "status": "eligible"
+}

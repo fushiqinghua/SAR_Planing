@@ -1,0 +1,351 @@
+{
+  "ablation": false,
+  "date_pairs": [
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "lake_h4_d1",
+      "complete_seeds": 2,
+      "date": "2025-07-29",
+      "pair": "Gated_vs_C0",
+      "passes_J": false,
+      "relative_gain": 0.0,
+      "seeds_gain_at_least_half_percent": 0,
+      "site": "lake_ontario",
+      "worst_seed_delta_Pd_pp": 0.0,
+      "worst_seed_gain": 0.0
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "lake_h4_d1",
+      "complete_seeds": 2,
+      "date": "2025-07-29",
+      "pair": "Gated_vs_Lazy",
+      "passes_J": false,
+      "relative_gain": 0.0,
+      "seeds_gain_at_least_half_percent": 0,
+      "site": "lake_ontario",
+      "worst_seed_delta_Pd_pp": 0.0,
+      "worst_seed_gain": 0.0
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "lake_h4_d1",
+      "complete_seeds": 2,
+      "date": "2025-07-29",
+      "pair": "Lazy_vs_C0",
+      "passes_J": false,
+      "relative_gain": 0.0,
+      "seeds_gain_at_least_half_percent": 0,
+      "site": "lake_ontario",
+      "worst_seed_delta_Pd_pp": 0.0,
+      "worst_seed_gain": 0.0
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "lake_h4_d2",
+      "complete_seeds": 2,
+      "date": "2025-08-19",
+      "pair": "Gated_vs_C0",
+      "passes_J": true,
+      "relative_gain": 0.010957879127616844,
+      "seeds_gain_at_least_half_percent": 1,
+      "site": "lake_ontario",
+      "worst_seed_delta_Pd_pp": -0.12825943104000093,
+      "worst_seed_gain": 0.0028028005340648733
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "lake_h4_d2",
+      "complete_seeds": 2,
+      "date": "2025-08-19",
+      "pair": "Gated_vs_Lazy",
+      "passes_J": false,
+      "relative_gain": 0.0,
+      "seeds_gain_at_least_half_percent": 0,
+      "site": "lake_ontario",
+      "worst_seed_delta_Pd_pp": 0.0,
+      "worst_seed_gain": 0.0
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "lake_h4_d2",
+      "complete_seeds": 2,
+      "date": "2025-08-19",
+      "pair": "Lazy_vs_C0",
+      "passes_J": true,
+      "relative_gain": 0.010957879127616844,
+      "seeds_gain_at_least_half_percent": 1,
+      "site": "lake_ontario",
+      "worst_seed_delta_Pd_pp": -0.12825943104000093,
+      "worst_seed_gain": 0.0028028005340648733
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "lake_h4_d3",
+      "complete_seeds": 2,
+      "date": "2025-10-07",
+      "pair": "Gated_vs_C0",
+      "passes_J": false,
+      "relative_gain": 8.863891443155222e-05,
+      "seeds_gain_at_least_half_percent": 0,
+      "site": "lake_ontario",
+      "worst_seed_delta_Pd_pp": -0.02210559936000056,
+      "worst_seed_gain": 0.0
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "lake_h4_d3",
+      "complete_seeds": 2,
+      "date": "2025-10-07",
+      "pair": "Gated_vs_Lazy",
+      "passes_J": false,
+      "relative_gain": 0.0,
+      "seeds_gain_at_least_half_percent": 0,
+      "site": "lake_ontario",
+      "worst_seed_delta_Pd_pp": 0.0,
+      "worst_seed_gain": 0.0
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "lake_h4_d3",
+      "complete_seeds": 2,
+      "date": "2025-10-07",
+      "pair": "Lazy_vs_C0",
+      "passes_J": false,
+      "relative_gain": 8.863891443155222e-05,
+      "seeds_gain_at_least_half_percent": 0,
+      "site": "lake_ontario",
+      "worst_seed_delta_Pd_pp": -0.02210559936000056,
+      "worst_seed_gain": 0.0
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "hudson_h4_d1",
+      "complete_seeds": 2,
+      "date": "2025-08-22",
+      "pair": "Gated_vs_C0",
+      "passes_J": true,
+      "relative_gain": 0.02462976153104393,
+      "seeds_gain_at_least_half_percent": 1,
+      "site": "arctic_ocean",
+      "worst_seed_delta_Pd_pp": 0.0,
+      "worst_seed_gain": 0.0
+    },
+    {
+      "Pd_risk_seeds": 1,
+      "block_id": "hudson_h4_d1",
+      "complete_seeds": 2,
+      "date": "2025-08-22",
+      "pair": "Gated_vs_Lazy",
+      "passes_J": true,
+      "relative_gain": 0.023457771364945517,
+      "seeds_gain_at_least_half_percent": 1,
+      "site": "arctic_ocean",
+      "worst_seed_delta_Pd_pp": -1.5035280000000095,
+      "worst_seed_gain": -0.002343980332196831
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "hudson_h4_d1",
+      "complete_seeds": 2,
+      "date": "2025-08-22",
+      "pair": "Lazy_vs_C0",
+      "passes_J": true,
+      "relative_gain": 0.001169249468341192,
+      "seeds_gain_at_least_half_percent": 0,
+      "site": "arctic_ocean",
+      "worst_seed_delta_Pd_pp": 0.0,
+      "worst_seed_gain": 0.0
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "hudson_h4_d2",
+      "complete_seeds": 2,
+      "date": "2025-08-29",
+      "pair": "Gated_vs_C0",
+      "passes_J": false,
+      "relative_gain": 0.0,
+      "seeds_gain_at_least_half_percent": 0,
+      "site": "arctic_ocean",
+      "worst_seed_delta_Pd_pp": 0.0,
+      "worst_seed_gain": 0.0
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "hudson_h4_d2",
+      "complete_seeds": 2,
+      "date": "2025-08-29",
+      "pair": "Gated_vs_Lazy",
+      "passes_J": false,
+      "relative_gain": 0.0,
+      "seeds_gain_at_least_half_percent": 0,
+      "site": "arctic_ocean",
+      "worst_seed_delta_Pd_pp": 0.0,
+      "worst_seed_gain": 0.0
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "hudson_h4_d2",
+      "complete_seeds": 2,
+      "date": "2025-08-29",
+      "pair": "Lazy_vs_C0",
+      "passes_J": false,
+      "relative_gain": 0.0,
+      "seeds_gain_at_least_half_percent": 0,
+      "site": "arctic_ocean",
+      "worst_seed_delta_Pd_pp": 0.0,
+      "worst_seed_gain": 0.0
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "hudson_h4_d3",
+      "complete_seeds": 2,
+      "date": "2025-10-10",
+      "pair": "Gated_vs_C0",
+      "passes_J": false,
+      "relative_gain": 0.0,
+      "seeds_gain_at_least_half_percent": 0,
+      "site": "arctic_ocean",
+      "worst_seed_delta_Pd_pp": 0.0,
+      "worst_seed_gain": 0.0
+    },
+    {
+      "Pd_risk_seeds": 1,
+      "block_id": "hudson_h4_d3",
+      "complete_seeds": 2,
+      "date": "2025-10-10",
+      "pair": "Gated_vs_Lazy",
+      "passes_J": false,
+      "relative_gain": -0.001246724834485328,
+      "seeds_gain_at_least_half_percent": 0,
+      "site": "arctic_ocean",
+      "worst_seed_delta_Pd_pp": -0.6926399999999999,
+      "worst_seed_gain": -0.002493449668970656
+    },
+    {
+      "Pd_risk_seeds": 0,
+      "block_id": "hudson_h4_d3",
+      "complete_seeds": 2,
+      "date": "2025-10-10",
+      "pair": "Lazy_vs_C0",
+      "passes_J": true,
+      "relative_gain": 0.0012436239208316064,
+      "seeds_gain_at_least_half_percent": 0,
+      "site": "arctic_ocean",
+      "worst_seed_delta_Pd_pp": 0.0,
+      "worst_seed_gain": 0.0
+    }
+  ],
+  "decision": {
+    "Pd_risk_seeds": [],
+    "date_regression_floor_pass": true,
+    "dual_metric_label_allowed": false,
+    "incremental_date_wins": 1,
+    "incremental_hudson_wins": 1,
+    "incremental_pass": false,
+    "primary_date_wins": 2,
+    "primary_pass": false,
+    "region_wins": {
+      "arctic_ocean": 1,
+      "lake_ontario": 1
+    },
+    "seed_regression_floor_pass": true,
+    "status": "h4_no_transfer",
+    "valid": true,
+    "valid_E30": 108,
+    "valid_S30": 12,
+    "with_Pd_risk": false
+  },
+  "formal_optimality_certificate": false,
+  "protocol_sha256": "7592ce162796f9acb15b706d0ec5baaf89da7d0ed9c85b3cb0371d553357dca6",
+  "report_files": {
+    "date_gain_memory.png": "fd7f5d83c334c07f58c7b9795aff319dc8ba4f935e54731e2d65c31714b0c574",
+    "date_pairs.csv": "5986857793bc472485d46676f66769061bb380c7135d0cea343c38b139e160b5",
+    "runs.csv": "873f6a79167cb2d021a666292321df1dff01ad0d93c9d1f39f0b782dfe02b1fc",
+    "seed_pairs.csv": "977e110529813aa053c7b9556c74b7dd46a6d3de87e2c7bba06bcb8b32ba147f",
+    "survival_differences.csv": "c161fbb6869296948a3ab7091934671ea49d108cc2089da4376e95afcf3ddc19"
+  },
+  "resources": {
+    "C0": {
+      "cpu_s_sum": 985.484375,
+      "delivery_sources": {
+        "S30": 6,
+        "core_solver": 30
+      },
+      "dispositions": {
+        "accepted": 30,
+        "no_strict_J_improvement": 6
+      },
+      "fallback_S30": 6,
+      "peak_RSS_MiB_median": 258.59375,
+      "peak_open_max": 100000,
+      "peak_open_median": 29418.0,
+      "planned": 36,
+      "states": {
+        "valid": 36
+      },
+      "stop_reasons": {
+        "max_open": 3,
+        "max_seconds": 33
+      },
+      "valid": 36,
+      "wall_s_median": 28.047949249999874
+    },
+    "Gated": {
+      "cpu_s_sum": 980.4375,
+      "delivery_sources": {
+        "S30": 3,
+        "bounded_completion": 3,
+        "lazy": 21,
+        "main": 9
+      },
+      "dispositions": {
+        "accepted": 33,
+        "no_strict_J_improvement": 3
+      },
+      "fallback_S30": 3,
+      "peak_RSS_MiB_median": 384.9140625,
+      "peak_open_max": 100000,
+      "peak_open_median": 52538.0,
+      "planned": 36,
+      "states": {
+        "valid": 36
+      },
+      "stop_reasons": {
+        "max_open": 3,
+        "max_seconds": 33
+      },
+      "valid": 36,
+      "wall_s_median": 28.096338099999684
+    },
+    "Lazy": {
+      "cpu_s_sum": 985.9375,
+      "delivery_sources": {
+        "S30": 6,
+        "core_solver": 30
+      },
+      "dispositions": {
+        "accepted": 30,
+        "no_strict_J_improvement": 6
+      },
+      "fallback_S30": 6,
+      "peak_RSS_MiB_median": 397.412109375,
+      "peak_open_max": 100000,
+      "peak_open_median": 53678.0,
+      "planned": 36,
+      "states": {
+        "valid": 36
+      },
+      "stop_reasons": {
+        "max_open": 3,
+        "max_seconds": 33
+      },
+      "valid": 36,
+      "wall_s_median": 28.101238400000057
+    }
+  },
+  "run_states": {
+    "valid": 108
+  },
+  "source_kind": "historical_reconstruction_not_online_forecast"
+}

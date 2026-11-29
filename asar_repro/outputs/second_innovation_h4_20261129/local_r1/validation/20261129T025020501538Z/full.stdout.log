@@ -1,0 +1,72 @@
+........................................................................ [  3%]
+........................................................F............... [  7%]
+........................................................................ [ 11%]
+........................................................................ [ 15%]
+........................................................................ [ 19%]
+........................................................................ [ 22%]
+........................................................................ [ 26%]
+......................................................................................................................... [ 33%]
+........................................................................ [ 36%]
+........................................................................ [ 40%]
+........................................................................ [ 44%]
+........................................................................ [ 48%]
+........................................................................ [ 52%]
+........................................................................ [ 56%]
+........................................................................ [ 59%]
+........................................................................ [ 63%]
+........................................................................ [ 67%]
+........................................................................ [ 71%]
+.................................................................. [ 74%]
+........................................................................ [ 78%]
+........................................................................ [ 82%]
+........................................................................ [ 86%]
+........................................................................ [ 90%]
+........................................................................ [ 94%]
+........................................................................ [ 97%]
+.........................................                                [100%]
+================================== FAILURES ===================================
+___ test_wind_acquisition_rejects_full_object_or_saves_exact_messages[True] ___
+
+tmp_path = WindowsPath('C:/Users/35448/Documents/Codex/2026-11-23/new-chat-4/h4_execution/20261129T025020501538Z_full/test_wind_acquisition_rejects_0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000018915F3A8D0>
+honor_range = True
+
+    @pytest.mark.parametrize("honor_range", [True, False])
+    def test_wind_acquisition_rejects_full_object_or_saves_exact_messages(
+        tmp_path, monkeypatch, honor_range
+    ):
+        msg = b"GRIB" + bytes([0, 0, 0, 2]) + (20).to_bytes(8, "big") + b"7777"
+    
+        def server(req, timeout):
+            if isinstance(req, str):
+                return BytesIO(wind_index().encode("ascii"))
+            r = BytesIO(msg)
+            r.status = 206 if honor_range else 200
+            r.headers = {"Content-Range": req.headers["Range"].replace("=", " ") + "/100"}
+            return r
+    
+        monkeypatch.setattr(fetch, "urlopen", server)
+        if honor_range:
+>           result = fetch.fetch_wind("https://example.invalid/wind", tmp_path)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_b1_inventory.py:135: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+scripts\fetch_lake_b1.py:82: in fetch_wind
+    archive_file(tmp, path, sha)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+tmp = WindowsPath('C:/Users/35448/Documents/Codex/2026-11-23/new-chat-4/h4_execution/20261129T025020501538Z_full/test_wind_acquisition_rejects_0/.9945d37b3ca64686a4c354b70b31db26.part')
+target = WindowsPath('C:/Users/35448/Documents/Codex/2026-11-23/new-chat-4/h4_execution/20261129T025020501538Z_full/test_wind_acquisition_rejects_0/wind.wind10m.grib2')
+sha = 'ff5acb12d204930dcfe733a6a4d88a214d1382a28905e1a1865f9dedda07f4bf'
+
+    def archive_file(tmp, target, sha):
+        """Publish complete bytes once; a retry must match an existing archive."""
+        try:
+>           os.link(tmp, target)
+E           PermissionError: [WinError 5] 拒绝访问。: 'C:\\Users\\35448\\Documents\\Codex\\2026-11-23\\new-chat-4\\h4_execution\\20261129T025020501538Z_full\\test_wind_acquisition_rejects_0\\.9945d37b3ca64686a4c354b70b31db26.part' -> 'C:\\Users\\35448\\Documents\\Codex\\2026-11-23\\new-chat-4\\h4_execution\\20261129T025020501538Z_full\\test_wind_acquisition_rejects_0\\wind.wind10m.grib2'
+
+scripts\fetch_lake_b1.py:23: PermissionError
+=========================== short test summary info ===========================
+FAILED tests/test_b1_inventory.py::test_wind_acquisition_rejects_full_object_or_saves_exact_messages[True]
+1 failed, 1883 passed, 29 subtests passed in 56.31s

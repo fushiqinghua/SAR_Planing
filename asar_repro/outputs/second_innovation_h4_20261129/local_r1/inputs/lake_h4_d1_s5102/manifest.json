@@ -1,0 +1,30 @@
+{
+  "case": {
+    "base_scene": "lake_ontario",
+    "block_id": "lake_h4_d1",
+    "cst_utc": "2025-07-29T15:45:00.000Z",
+    "end_utc": "2025-07-29T15:52:33.740Z",
+    "id": "lake_h4_d1_s5102",
+    "lkp_utc": "2025-07-29T14:45:00.000Z",
+    "seed": 5102
+  },
+  "config_sha256": "aafca589a642378858d697670a686e1de194548799d39ba9319b36a7e80a0a1b",
+  "data_role": "new_date_historical_forcing_preregistered",
+  "evidence": {
+    "block_id": "lake_h4_d1",
+    "date_lock_sha256": "3250f609cb640680e1d75db4c3353fe67a6585c9178059617f93a076c889c47f",
+    "registration_sha256": "04d562337cea72d7141df5dc10596b3f47c7a28640ee739bc2c1e3b925600886",
+    "scope": "historical_reconstruction",
+    "source_manifest_sha256": "0297b15bbd0940e9378f6e5613ed34541bb07a128f41dcaab209c00d45ee33c8",
+    "study": "h4_independent_new_date"
+  },
+  "files": {
+    "forcing_validation.json": "b755f7645ece5a7cb4522692a3c49b15d00c327cccee24bb9c93fe8d9c67f454",
+    "mass_audit.json": "f1fb5611798c789894fa6a213a4bd2676ffc2c7cfb3a3cc421a447bb252790f3",
+    "metadata.json": "03f0a3b3084166e6e5c5a5ebb3abd58397359252e87ebe086b1e744f9dcbe71c",
+    "particles.npz": "68145fc86b1001dafd1a59939831ac80b08c429cd1824f61bee0e19c62dabf58",
+    "prepare.log": "7ed4e41172fe50238203ea044a06d33a378707ce020cc8acca431565d59c965c",
+    "request.json": "34a5fac64bdac99fe30bcf174280001a630d233ebdddcd3f1f5359f7b88c8649"
+  },
+  "status": "prepared"
+}

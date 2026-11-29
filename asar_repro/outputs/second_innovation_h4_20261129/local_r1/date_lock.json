@@ -1,0 +1,87 @@
+{
+  "acquisition_lock_sha256": "be5a816736de5098259b3d80e295f11be089dec27404dc74f79f9110f655cd15",
+  "audit": "qualification/20261129T030208726024Z.json",
+  "audit_sha256": "fcc1f95d295aad6a55f853f90530b7aa5fbfb309ead5077e627b63175eea9614",
+  "replacements": {},
+  "selected": [
+    {
+      "cst_utc": "2025-07-29T15:45:00.000Z",
+      "date": "2025-07-29",
+      "end_utc": "2025-07-29T15:52:33.740Z",
+      "id": "lake_h4_d1",
+      "lkp_utc": "2025-07-29T14:45:00.000Z",
+      "primary": true,
+      "scene": "lake_ontario",
+      "seeds": [
+        5101,
+        5102
+      ]
+    },
+    {
+      "cst_utc": "2025-08-19T15:45:00.000Z",
+      "date": "2025-08-19",
+      "end_utc": "2025-08-19T15:52:33.740Z",
+      "id": "lake_h4_d2",
+      "lkp_utc": "2025-08-19T14:45:00.000Z",
+      "primary": true,
+      "scene": "lake_ontario",
+      "seeds": [
+        5201,
+        5202
+      ]
+    },
+    {
+      "cst_utc": "2025-10-07T15:45:00.000Z",
+      "date": "2025-10-07",
+      "end_utc": "2025-10-07T15:52:33.740Z",
+      "id": "lake_h4_d3",
+      "lkp_utc": "2025-10-07T14:45:00.000Z",
+      "primary": true,
+      "scene": "lake_ontario",
+      "seeds": [
+        5301,
+        5302
+      ]
+    },
+    {
+      "cst_utc": "2025-08-23T00:00:00.000Z",
+      "date": "2025-08-22",
+      "end_utc": "2025-08-23T00:46:18.000Z",
+      "id": "hudson_h4_d1",
+      "lkp_utc": "2025-08-22T00:00:00.000Z",
+      "primary": true,
+      "scene": "arctic_ocean",
+      "seeds": [
+        5401,
+        5402
+      ]
+    },
+    {
+      "cst_utc": "2025-08-30T00:00:00.000Z",
+      "date": "2025-08-29",
+      "end_utc": "2025-08-30T00:46:18.000Z",
+      "id": "hudson_h4_d2",
+      "lkp_utc": "2025-08-29T00:00:00.000Z",
+      "primary": true,
+      "scene": "arctic_ocean",
+      "seeds": [
+        5501,
+        5502
+      ]
+    },
+    {
+      "cst_utc": "2025-10-11T00:00:00.000Z",
+      "date": "2025-10-10",
+      "end_utc": "2025-10-11T00:46:18.000Z",
+      "id": "hudson_h4_d3",
+      "lkp_utc": "2025-10-10T00:00:00.000Z",
+      "primary": true,
+      "scene": "arctic_ocean",
+      "seeds": [
+        5601,
+        5602
+      ]
+    }
+  ],
+  "status": "six_dates_qualified"
+}

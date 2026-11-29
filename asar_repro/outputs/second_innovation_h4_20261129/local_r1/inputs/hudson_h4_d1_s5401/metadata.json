@@ -1,0 +1,1619 @@
+{
+  "case": {
+    "base_scene": "arctic_ocean",
+    "block_id": "hudson_h4_d1",
+    "cst_utc": "2025-08-23T00:00:00.000Z",
+    "end_utc": "2025-08-23T00:46:18.000Z",
+    "id": "hudson_h4_d1_s5401",
+    "lkp_utc": "2025-08-22T00:00:00.000Z",
+    "seed": 5401
+  },
+  "config": {
+    "audit_q": 0.78,
+    "budget": 60,
+    "cell_width_m": 926.0,
+    "csp_lon_lat": [
+      -90.447,
+      62.786
+    ],
+    "cst_utc": "2025-08-23T00:00:00.000Z",
+    "forcing_kind": "historical_real",
+    "grid_rows_cols": [
+      65,
+      85
+    ],
+    "incident_utc": "2025-08-22T00:00:00.000Z",
+    "integration_s": 120,
+    "lkp_lon_lat": [
+      -90.6,
+      62.85
+    ],
+    "object_key": "LIFE-RAFT-DB-10",
+    "output_s": 120,
+    "particles": 500,
+    "radius_m": 100,
+    "seed": 5401,
+    "step_s": 46.3
+  },
+  "config_hash": "3db43c414717521a92333bf321b2aa5113bfc045291874f58c27d5a38ad47e3e",
+  "data_role": "new_date_historical_forcing_preregistered",
+  "fixed_path_mass_audit_only": true,
+  "generation_wall_s": 5.016066800000772,
+  "integration_wall_s": 3.7960259999999835,
+  "max_mass_error": 4.440892098500626e-16,
+  "model": {
+    "integration_steps": 744,
+    "object": {
+      "description": "Life raft, deep ballast (DB) system, general, unknown capacity and loading (mean values)",
+      "key": "LIFE-RAFT-DB-10",
+      "number": 7
+    },
+    "readers": {
+      "x_sea_water_velocity": [
+        "asar_current"
+      ],
+      "x_wind": [
+        "asar_wind"
+      ],
+      "y_sea_water_velocity": [
+        "asar_current"
+      ],
+      "y_wind": [
+        "asar_wind"
+      ]
+    },
+    "source_dims": [
+      "trajectory",
+      "time"
+    ]
+  },
+  "opendrift_runs": 1,
+  "particle_sha256": "ab4afba1e12cb73249414ffe1653be014ff68069573a556c127ac66d7ad27b90",
+  "provenance": {
+    "config": {
+      "audit_q": 0.78,
+      "budget": 60,
+      "cell_width_m": 926.0,
+      "csp_lon_lat": [
+        -90.447,
+        62.786
+      ],
+      "cst_utc": "2025-08-23T00:00:00.000Z",
+      "forcing_kind": "historical_real",
+      "grid_rows_cols": [
+        65,
+        85
+      ],
+      "incident_utc": "2025-08-22T00:00:00.000Z",
+      "integration_s": 120,
+      "lkp_lon_lat": [
+        -90.6,
+        62.85
+      ],
+      "object_key": "LIFE-RAFT-DB-10",
+      "output_s": 120,
+      "particles": 500,
+      "radius_m": 100,
+      "seed": 5401,
+      "step_s": 46.3
+    },
+    "input_fingerprints": {
+      "block_id": "hudson_h4_d1",
+      "date_lock_sha256": "3250f609cb640680e1d75db4c3353fe67a6585c9178059617f93a076c889c47f",
+      "registration_sha256": "04d562337cea72d7141df5dc10596b3f47c7a28640ee739bc2c1e3b925600886",
+      "scope": "historical_reconstruction",
+      "source_manifest_sha256": "5d17b072dc6feb9151dd3bc5d408b63c6288c9bcfc019228ef5e401eb85fbe8b",
+      "study": "h4_independent_new_date"
+    },
+    "schema": 1,
+    "versions": {
+      "netCDF4": "1.7.5",
+      "numpy": "2.4.6",
+      "opendrift": "1.14.12",
+      "pyproj": "3.7.2",
+      "scipy": "1.17.1",
+      "shapely": "2.2.0"
+    }
+  },
+  "status": "prepared",
+  "terminal_forcing": [
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T17:08:00+00:00",
+      "trajectory_id": 461,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T17:42:00+00:00",
+      "trajectory_id": 87,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T17:44:00+00:00",
+      "trajectory_id": 197,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:02:00+00:00",
+      "trajectory_id": 248,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:06:00+00:00",
+      "trajectory_id": 403,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:08:00+00:00",
+      "trajectory_id": 186,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:14:00+00:00",
+      "trajectory_id": 261,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:14:00+00:00",
+      "trajectory_id": 266,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:20:00+00:00",
+      "trajectory_id": 455,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:28:00+00:00",
+      "trajectory_id": 134,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:30:00+00:00",
+      "trajectory_id": 446,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:30:00+00:00",
+      "trajectory_id": 451,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:32:00+00:00",
+      "trajectory_id": 367,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:32:00+00:00",
+      "trajectory_id": 390,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:34:00+00:00",
+      "trajectory_id": 60,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:34:00+00:00",
+      "trajectory_id": 193,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:36:00+00:00",
+      "trajectory_id": 72,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:36:00+00:00",
+      "trajectory_id": 213,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:44:00+00:00",
+      "trajectory_id": 51,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:44:00+00:00",
+      "trajectory_id": 361,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:46:00+00:00",
+      "trajectory_id": 300,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:50:00+00:00",
+      "trajectory_id": 210,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:52:00+00:00",
+      "trajectory_id": 384,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:54:00+00:00",
+      "trajectory_id": 188,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:58:00+00:00",
+      "trajectory_id": 33,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T18:58:00+00:00",
+      "trajectory_id": 231,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:00:00+00:00",
+      "trajectory_id": 80,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:02:00+00:00",
+      "trajectory_id": 194,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:04:00+00:00",
+      "trajectory_id": 207,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:06:00+00:00",
+      "trajectory_id": 67,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:06:00+00:00",
+      "trajectory_id": 155,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:08:00+00:00",
+      "trajectory_id": 235,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:10:00+00:00",
+      "trajectory_id": 314,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:10:00+00:00",
+      "trajectory_id": 389,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:12:00+00:00",
+      "trajectory_id": 1,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:12:00+00:00",
+      "trajectory_id": 181,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:12:00+00:00",
+      "trajectory_id": 274,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:12:00+00:00",
+      "trajectory_id": 405,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:14:00+00:00",
+      "trajectory_id": 68,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:14:00+00:00",
+      "trajectory_id": 97,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:14:00+00:00",
+      "trajectory_id": 259,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:16:00+00:00",
+      "trajectory_id": 444,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:18:00+00:00",
+      "trajectory_id": 10,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:18:00+00:00",
+      "trajectory_id": 292,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:22:00+00:00",
+      "trajectory_id": 40,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:22:00+00:00",
+      "trajectory_id": 88,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:24:00+00:00",
+      "trajectory_id": 294,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:28:00+00:00",
+      "trajectory_id": 288,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:30:00+00:00",
+      "trajectory_id": 293,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:32:00+00:00",
+      "trajectory_id": 156,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:34:00+00:00",
+      "trajectory_id": 101,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:34:00+00:00",
+      "trajectory_id": 109,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:36:00+00:00",
+      "trajectory_id": 66,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:36:00+00:00",
+      "trajectory_id": 489,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:38:00+00:00",
+      "trajectory_id": 418,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:42:00+00:00",
+      "trajectory_id": 146,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:44:00+00:00",
+      "trajectory_id": 388,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:44:00+00:00",
+      "trajectory_id": 422,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:46:00+00:00",
+      "trajectory_id": 246,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:48:00+00:00",
+      "trajectory_id": 401,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:50:00+00:00",
+      "trajectory_id": 17,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:50:00+00:00",
+      "trajectory_id": 147,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:50:00+00:00",
+      "trajectory_id": 226,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:54:00+00:00",
+      "trajectory_id": 56,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:54:00+00:00",
+      "trajectory_id": 275,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:54:00+00:00",
+      "trajectory_id": 492,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:56:00+00:00",
+      "trajectory_id": 249,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:56:00+00:00",
+      "trajectory_id": 311,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T19:58:00+00:00",
+      "trajectory_id": 476,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:00:00+00:00",
+      "trajectory_id": 112,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:00:00+00:00",
+      "trajectory_id": 196,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:02:00+00:00",
+      "trajectory_id": 139,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:04:00+00:00",
+      "trajectory_id": 117,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:06:00+00:00",
+      "trajectory_id": 443,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:08:00+00:00",
+      "trajectory_id": 42,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:08:00+00:00",
+      "trajectory_id": 242,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:08:00+00:00",
+      "trajectory_id": 283,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:12:00+00:00",
+      "trajectory_id": 392,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:14:00+00:00",
+      "trajectory_id": 421,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:14:00+00:00",
+      "trajectory_id": 441,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:14:00+00:00",
+      "trajectory_id": 490,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:16:00+00:00",
+      "trajectory_id": 22,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:18:00+00:00",
+      "trajectory_id": 225,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:20:00+00:00",
+      "trajectory_id": 27,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:20:00+00:00",
+      "trajectory_id": 409,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:22:00+00:00",
+      "trajectory_id": 130,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:22:00+00:00",
+      "trajectory_id": 206,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:22:00+00:00",
+      "trajectory_id": 299,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:22:00+00:00",
+      "trajectory_id": 470,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:24:00+00:00",
+      "trajectory_id": 321,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:24:00+00:00",
+      "trajectory_id": 393,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:26:00+00:00",
+      "trajectory_id": 154,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:28:00+00:00",
+      "trajectory_id": 19,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:28:00+00:00",
+      "trajectory_id": 142,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:28:00+00:00",
+      "trajectory_id": 255,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:28:00+00:00",
+      "trajectory_id": 327,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:30:00+00:00",
+      "trajectory_id": 164,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:30:00+00:00",
+      "trajectory_id": 169,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:30:00+00:00",
+      "trajectory_id": 264,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:30:00+00:00",
+      "trajectory_id": 386,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:32:00+00:00",
+      "trajectory_id": 37,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:32:00+00:00",
+      "trajectory_id": 217,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:32:00+00:00",
+      "trajectory_id": 324,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:32:00+00:00",
+      "trajectory_id": 349,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:32:00+00:00",
+      "trajectory_id": 499,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:34:00+00:00",
+      "trajectory_id": 381,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:34:00+00:00",
+      "trajectory_id": 457,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:36:00+00:00",
+      "trajectory_id": 387,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:38:00+00:00",
+      "trajectory_id": 41,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:38:00+00:00",
+      "trajectory_id": 85,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:38:00+00:00",
+      "trajectory_id": 277,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:40:00+00:00",
+      "trajectory_id": 36,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:40:00+00:00",
+      "trajectory_id": 129,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:40:00+00:00",
+      "trajectory_id": 347,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:44:00+00:00",
+      "trajectory_id": 28,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:44:00+00:00",
+      "trajectory_id": 354,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:46:00+00:00",
+      "trajectory_id": 161,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:46:00+00:00",
+      "trajectory_id": 309,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:48:00+00:00",
+      "trajectory_id": 234,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:50:00+00:00",
+      "trajectory_id": 199,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:52:00+00:00",
+      "trajectory_id": 343,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:52:00+00:00",
+      "trajectory_id": 491,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:54:00+00:00",
+      "trajectory_id": 110,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:54:00+00:00",
+      "trajectory_id": 141,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:54:00+00:00",
+      "trajectory_id": 346,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:56:00+00:00",
+      "trajectory_id": 263,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T20:56:00+00:00",
+      "trajectory_id": 464,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:00:00+00:00",
+      "trajectory_id": 151,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:02:00+00:00",
+      "trajectory_id": 398,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:02:00+00:00",
+      "trajectory_id": 426,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:04:00+00:00",
+      "trajectory_id": 198,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:04:00+00:00",
+      "trajectory_id": 369,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:08:00+00:00",
+      "trajectory_id": 270,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:10:00+00:00",
+      "trajectory_id": 5,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:10:00+00:00",
+      "trajectory_id": 89,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:10:00+00:00",
+      "trajectory_id": 482,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:12:00+00:00",
+      "trajectory_id": 99,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:12:00+00:00",
+      "trajectory_id": 185,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:14:00+00:00",
+      "trajectory_id": 214,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:14:00+00:00",
+      "trajectory_id": 475,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:16:00+00:00",
+      "trajectory_id": 77,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:16:00+00:00",
+      "trajectory_id": 82,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:18:00+00:00",
+      "trajectory_id": 494,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:20:00+00:00",
+      "trajectory_id": 160,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:20:00+00:00",
+      "trajectory_id": 238,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:20:00+00:00",
+      "trajectory_id": 265,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:24:00+00:00",
+      "trajectory_id": 216,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:26:00+00:00",
+      "trajectory_id": 237,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:28:00+00:00",
+      "trajectory_id": 47,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:32:00+00:00",
+      "trajectory_id": 115,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:32:00+00:00",
+      "trajectory_id": 125,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:32:00+00:00",
+      "trajectory_id": 187,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:32:00+00:00",
+      "trajectory_id": 201,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:36:00+00:00",
+      "trajectory_id": 24,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:36:00+00:00",
+      "trajectory_id": 377,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:36:00+00:00",
+      "trajectory_id": 425,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:38:00+00:00",
+      "trajectory_id": 257,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:40:00+00:00",
+      "trajectory_id": 43,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:40:00+00:00",
+      "trajectory_id": 298,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:42:00+00:00",
+      "trajectory_id": 326,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:44:00+00:00",
+      "trajectory_id": 105,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:44:00+00:00",
+      "trajectory_id": 152,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:44:00+00:00",
+      "trajectory_id": 254,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:44:00+00:00",
+      "trajectory_id": 423,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:46:00+00:00",
+      "trajectory_id": 212,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:46:00+00:00",
+      "trajectory_id": 379,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:46:00+00:00",
+      "trajectory_id": 481,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:48:00+00:00",
+      "trajectory_id": 407,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:52:00+00:00",
+      "trajectory_id": 308,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:52:00+00:00",
+      "trajectory_id": 323,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:52:00+00:00",
+      "trajectory_id": 427,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:52:00+00:00",
+      "trajectory_id": 473,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:56:00+00:00",
+      "trajectory_id": 434,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T21:58:00+00:00",
+      "trajectory_id": 380,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:02:00+00:00",
+      "trajectory_id": 13,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:04:00+00:00",
+      "trajectory_id": 149,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:04:00+00:00",
+      "trajectory_id": 310,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:06:00+00:00",
+      "trajectory_id": 442,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:08:00+00:00",
+      "trajectory_id": 61,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:08:00+00:00",
+      "trajectory_id": 204,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:10:00+00:00",
+      "trajectory_id": 170,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:10:00+00:00",
+      "trajectory_id": 313,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:14:00+00:00",
+      "trajectory_id": 320,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:14:00+00:00",
+      "trajectory_id": 432,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:14:00+00:00",
+      "trajectory_id": 438,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:16:00+00:00",
+      "trajectory_id": 412,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:18:00+00:00",
+      "trajectory_id": 182,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:20:00+00:00",
+      "trajectory_id": 104,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:20:00+00:00",
+      "trajectory_id": 171,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:28:00+00:00",
+      "trajectory_id": 315,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:30:00+00:00",
+      "trajectory_id": 240,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:32:00+00:00",
+      "trajectory_id": 227,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:36:00+00:00",
+      "trajectory_id": 136,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:38:00+00:00",
+      "trajectory_id": 120,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:38:00+00:00",
+      "trajectory_id": 375,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:44:00+00:00",
+      "trajectory_id": 334,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:44:00+00:00",
+      "trajectory_id": 430,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:46:00+00:00",
+      "trajectory_id": 221,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:48:00+00:00",
+      "trajectory_id": 58,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:54:00+00:00",
+      "trajectory_id": 262,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T22:58:00+00:00",
+      "trajectory_id": 143,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T23:00:00+00:00",
+      "trajectory_id": 219,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T23:04:00+00:00",
+      "trajectory_id": 433,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T23:06:00+00:00",
+      "trajectory_id": 286,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T23:12:00+00:00",
+      "trajectory_id": 124,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T23:14:00+00:00",
+      "trajectory_id": 467,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T23:16:00+00:00",
+      "trajectory_id": 2,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T23:16:00+00:00",
+      "trajectory_id": 385,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T23:22:00+00:00",
+      "trajectory_id": 165,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T23:30:00+00:00",
+      "trajectory_id": 107,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T23:50:00+00:00",
+      "trajectory_id": 49,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-22T23:50:00+00:00",
+      "trajectory_id": 465,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-23T00:22:00+00:00",
+      "trajectory_id": 469,
+      "wind_status": "ok"
+    },
+    {
+      "current_status": "missing_component",
+      "mass_bin": "unknown",
+      "time_utc": "2025-08-23T00:44:00+00:00",
+      "trajectory_id": 195,
+      "wind_status": "ok"
+    }
+  ]
+}

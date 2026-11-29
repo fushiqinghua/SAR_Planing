@@ -1,0 +1,64 @@
+{
+  "byte_ranges": [
+    {
+      "end_inclusive": 43556558,
+      "index_line": "77:41413087:d=2025072916:UGRD:10 m above ground:anl:",
+      "level": "10 m above ground",
+      "response": {
+        "content-length": "2143472",
+        "content-range": "bytes 41413087-43556558/145037147",
+        "content-type": "binary/octet-stream",
+        "etag": "\"ce39737b7f79a4124c63acd78ad5befa\"",
+        "http_status": 206,
+        "last-modified": "Tue, 29 Jul 2025 16:50:58 GMT",
+        "x-amz-id-2": "CijdKoNH1TiEj1QjqP2lHh0zoXOiVvioDzdgPC9+2dqXqU7feKksZuNPZh5MYKWnJNGLhiGRzbI=",
+        "x-amz-request-id": "C6Q3E7G8777SSY9M"
+      },
+      "sha256": "25c31a29bb6fcf600923b1dbcbd74abf40a0ce99eaee3cbe4ea1f4ce05ad6f54",
+      "start": 41413087,
+      "variable": "UGRD"
+    },
+    {
+      "end_inclusive": 45700030,
+      "index_line": "78:43556559:d=2025072916:VGRD:10 m above ground:anl:",
+      "level": "10 m above ground",
+      "response": {
+        "content-length": "2143472",
+        "content-range": "bytes 43556559-45700030/145037147",
+        "content-type": "binary/octet-stream",
+        "etag": "\"ce39737b7f79a4124c63acd78ad5befa\"",
+        "http_status": 206,
+        "last-modified": "Tue, 29 Jul 2025 16:50:58 GMT",
+        "x-amz-id-2": "YUC3EzkUVte82lmFg1Fu5vj50c1+HOkZCM7OTiqs+eOoNXeV7fYKID1pLK6p3LNPIPaq4AHEPz8=",
+        "x-amz-request-id": "VC0H5Z86YC0G23VT"
+      },
+      "sha256": "a43b47638f145005c5e0a857886a945d6e1447cbfda0f4b72b96e4f5f3caa400",
+      "start": 43556559,
+      "variable": "VGRD"
+    }
+  ],
+  "bytes": 4286944,
+  "forecast_or_analysis": "analysis_f00",
+  "index_path": "data/raw/h4/lake_h4_d1/local_r1/noaa/https/wind/hrrr.t16z.wrfsfcf00.grib2.idx",
+  "index_response": {
+    "content-length": "8997",
+    "content-type": "binary/octet-stream",
+    "etag": "\"9b769f786d5330684fb952fb1183db47\"",
+    "http_status": 200,
+    "last-modified": "Tue, 29 Jul 2025 16:51:02 GMT",
+    "x-amz-id-2": "nQqtzI7at4nzaUqEGz7bI/WOrYzp9ylgr6Wt0eF8JwTSqvYXPmAnwnRKBpqzMWH58YRo+E5ji/k=",
+    "x-amz-request-id": "B7D0X2THW2TAJBKJ"
+  },
+  "index_sha256": "8e0bb3f9ebb30e44fc3291f41f1f5fd74744ffbdd967b3dad7c458ade8909066",
+  "index_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20250729/conus/hrrr.t16z.wrfsfcf00.grib2.idx",
+  "lead_hours": 0,
+  "local_path": "data/raw/h4/lake_h4_d1/local_r1/noaa/https/wind/hrrr.t16z.wrfsfcf00.grib2.wind10m.grib2",
+  "product": "HRRR",
+  "run_cycle_utc": "2025-07-29T16:00:00Z",
+  "sha256": "4ba122174d5b88b28901a834e45bb354463374008af4379cc839b58f5927133a",
+  "source_kind": "byte_exact_selected_original_grib_messages",
+  "source_object_bytes": 145037147,
+  "source_object_etag": "\"ce39737b7f79a4124c63acd78ad5befa\"",
+  "source_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20250729/conus/hrrr.t16z.wrfsfcf00.grib2",
+  "valid_utc": "2025-07-29T16:00:00Z"
+}

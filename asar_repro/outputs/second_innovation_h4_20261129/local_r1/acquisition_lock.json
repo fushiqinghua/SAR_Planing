@@ -1,0 +1,24 @@
+{
+  "historical_scope": "H2/H3 frozen files read only",
+  "registration_sha256": "04d562337cea72d7141df5dc10596b3f47c7a28640ee739bc2c1e3b925600886",
+  "sources": {
+    "configs/eight_neighbor_h2.json": "4aaf85c21a786a31ccbeb0838c2456cb9dc91161ae3e05c9a97cd2f7820015bc",
+    "configs/stage7_scenarios.yaml": "40311df54d7e43dcebdb2e618ebcb81a86add4d83db7a8ac925253ff73f391d6",
+    "scripts/h2_acquire.py": "66228cd2e883e3ca0b1ef15530ffbfe88e2c19cf4a0b6b9a5b1f5bee11f7837b",
+    "scripts/h2_hycom.py": "bc4bdd5e77e5b832bad32753101f2b099b78c309ec560cce3260ffffe11a1496",
+    "scripts/h3_acquire.py": "1d326448e3393178a487586aaf6148a51c37591c817f52f35ed1b9df0ab77b5f",
+    "scripts/h3_hycom_dap.py": "609524d6866fcc514d0150cc601852d83fd2608b4737f4443bb24258b301ed9c",
+    "scripts/h3_protocol.py": "492de6b943c021f4a601ed17bc2524f6c6bcaf66f935edc3e39049d4e1fbfbd4",
+    "scripts/h4_acquire.py": "c7ba0ab3135326c75b98aaa244386cb056c7be7d4484a8308df61b49be986ceb",
+    "scripts/h4_hycom.py": "af3c1a3d872e1da93449ec0c350d62ed3c5a19af46b1fa0f2cba2bbebaa790c2",
+    "scripts/h4_protocol.py": "c689209f038476b2a723f175bf4799d7e736701bc8767184b8b975171751303a",
+    "scripts/h4_registration.py": "1484bda5d28c4d3ea472ef7a1a50036aee6e3d1c0786611a1620cd1460cdb743",
+    "scripts/prepare_eight_neighbor_h4.py": "225c48b52f33b2b47a425dc71cc2625bb83ca2f2470848711fdf584fa1c729b9",
+    "src/asar_repro/forcing.py": "cf9715349d65abda1c3e6d9b09f731bab5ef98708a03d338534fa2800f1f3450",
+    "src/asar_repro/h2_forcing.py": "9d1b5e38aa52580442c915a7759f7c3709280e4a05418907b80eae3661340aaf",
+    "src/asar_repro/h2_inputs.py": "2c7b75b72bbe598da824cc5a8c53291917d8484460361c82d6ea5a744416fd99",
+    "src/asar_repro/h4_forcing.py": "c1168d0820ae9e66cd379f83bf3813b1b8f5bd4c4ea554bbcaf09b5bfbfc0b17",
+    "src/asar_repro/historical_drift.py": "64fae2f0a0744dc35a3f3b557083c74a2a1b98b1c7572e028012f7d81970b80d"
+  },
+  "status": "acquisition_and_qualification_code_frozen"
+}

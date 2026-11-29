@@ -1,0 +1,384 @@
+{
+  "fields": {
+    "current": {
+      "lkp_csp_range_m_s": [
+        [
+          [
+            -0.14725791641985111,
+            -0.40336481662435153
+          ],
+          [
+            -0.19402048998278207,
+            -0.30746831070323044
+          ]
+        ],
+        [
+          [
+            0.23136936829467503,
+            0.09836251046587507
+          ],
+          [
+            0.0727205267962945,
+            0.16007998902200565
+          ]
+        ]
+      ],
+      "metadata": {
+        "CF_unpack_count": 1,
+        "delivery": "official_opendap_dap2",
+        "ice_audit": [
+          {
+            "nonzero_ice_counts": [
+              0,
+              0,
+              0
+            ],
+            "point_checks": {
+              "CSP": {
+                "bilinear_2x2_stencil_valid_all_times": true,
+                "indices_yx": [
+                  31,
+                  19
+                ]
+              },
+              "LKP": {
+                "bilinear_2x2_stencil_valid_all_times": true,
+                "indices_yx": [
+                  33,
+                  17
+                ]
+              }
+            },
+            "unknown_ice_counts": [
+              0,
+              0,
+              0
+            ],
+            "valid_times_utc": [
+              "2025-08-21T21:00:00+00:00",
+              "2025-08-21T22:00:00+00:00",
+              "2025-08-21T23:00:00+00:00"
+            ],
+            "wet_counts": [
+              2255,
+              2255,
+              2255
+            ]
+          },
+          {
+            "nonzero_ice_counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "point_checks": {
+              "CSP": {
+                "bilinear_2x2_stencil_valid_all_times": true,
+                "indices_yx": [
+                  31,
+                  19
+                ]
+              },
+              "LKP": {
+                "bilinear_2x2_stencil_valid_all_times": true,
+                "indices_yx": [
+                  33,
+                  17
+                ]
+              }
+            },
+            "unknown_ice_counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "valid_times_utc": [
+              "2025-08-22T00:00:00+00:00",
+              "2025-08-22T01:00:00+00:00",
+              "2025-08-22T02:00:00+00:00",
+              "2025-08-22T03:00:00+00:00",
+              "2025-08-22T04:00:00+00:00",
+              "2025-08-22T05:00:00+00:00",
+              "2025-08-22T06:00:00+00:00",
+              "2025-08-22T07:00:00+00:00",
+              "2025-08-22T08:00:00+00:00",
+              "2025-08-22T09:00:00+00:00",
+              "2025-08-22T10:00:00+00:00",
+              "2025-08-22T11:00:00+00:00",
+              "2025-08-22T12:00:00+00:00",
+              "2025-08-22T13:00:00+00:00",
+              "2025-08-22T14:00:00+00:00",
+              "2025-08-22T15:00:00+00:00",
+              "2025-08-22T16:00:00+00:00",
+              "2025-08-22T17:00:00+00:00",
+              "2025-08-22T18:00:00+00:00",
+              "2025-08-22T19:00:00+00:00",
+              "2025-08-22T20:00:00+00:00",
+              "2025-08-22T21:00:00+00:00",
+              "2025-08-22T22:00:00+00:00",
+              "2025-08-22T23:00:00+00:00"
+            ],
+            "wet_counts": [
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255
+            ]
+          },
+          {
+            "nonzero_ice_counts": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "point_checks": {
+              "CSP": {
+                "bilinear_2x2_stencil_valid_all_times": true,
+                "indices_yx": [
+                  31,
+                  19
+                ]
+              },
+              "LKP": {
+                "bilinear_2x2_stencil_valid_all_times": true,
+                "indices_yx": [
+                  33,
+                  17
+                ]
+              }
+            },
+            "unknown_ice_counts": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "valid_times_utc": [
+              "2025-08-23T00:00:00+00:00",
+              "2025-08-23T01:00:00+00:00",
+              "2025-08-23T02:00:00+00:00",
+              "2025-08-23T03:00:00+00:00"
+            ],
+            "wet_counts": [
+              2255,
+              2255,
+              2255,
+              2255
+            ]
+          }
+        ],
+        "ice_policy": "zero on every paired wet sample",
+        "native_lon_lat_bounds": [
+          268.0,
+          271.52001953125,
+          61.52000045776367,
+          64.0
+        ],
+        "native_variables": [
+          "ssu",
+          "ssv"
+        ],
+        "run_cycle_status": "annual_archive_per_frame_lineage_not_verified",
+        "spatial_method": "native bilinear with missing velocities masked",
+        "vector_basis": "geographic_east_north"
+      },
+      "native_shape": [
+        31,
+        63,
+        45,
+        2
+      ],
+      "native_valid_times_utc": [
+        "2025-08-21T21:00:00Z",
+        "2025-08-21T22:00:00Z",
+        "2025-08-21T23:00:00Z",
+        "2025-08-22T00:00:00Z",
+        "2025-08-22T01:00:00Z",
+        "2025-08-22T02:00:00Z",
+        "2025-08-22T03:00:00Z",
+        "2025-08-22T04:00:00Z",
+        "2025-08-22T05:00:00Z",
+        "2025-08-22T06:00:00Z",
+        "2025-08-22T07:00:00Z",
+        "2025-08-22T08:00:00Z",
+        "2025-08-22T09:00:00Z",
+        "2025-08-22T10:00:00Z",
+        "2025-08-22T11:00:00Z",
+        "2025-08-22T12:00:00Z",
+        "2025-08-22T13:00:00Z",
+        "2025-08-22T14:00:00Z",
+        "2025-08-22T15:00:00Z",
+        "2025-08-22T16:00:00Z",
+        "2025-08-22T17:00:00Z",
+        "2025-08-22T18:00:00Z",
+        "2025-08-22T19:00:00Z",
+        "2025-08-22T20:00:00Z",
+        "2025-08-22T21:00:00Z",
+        "2025-08-22T22:00:00Z",
+        "2025-08-22T23:00:00Z",
+        "2025-08-23T00:00:00Z",
+        "2025-08-23T01:00:00Z",
+        "2025-08-23T02:00:00Z",
+        "2025-08-23T03:00:00Z"
+      ],
+      "probe_count": 1490,
+      "source_sha256": {
+        "data/raw/h4/hudson_h4_d1/local_r1/hycom/dap/ESPC-D-V02_surface_20250821.dods": "c43242a67546ee5d4e7c518c24e2b1ed8085863fa89666f6ed5f8e63b0bfbd7b",
+        "data/raw/h4/hudson_h4_d1/local_r1/hycom/dap/ESPC-D-V02_surface_20250822.dods": "73ed1448a1f236ad4dd57bda7d6327f100d4860638a47df2dde9feee929111fd",
+        "data/raw/h4/hudson_h4_d1/local_r1/hycom/dap/ESPC-D-V02_surface_20250823.dods": "d73cfcf56606f0f57ac5612ff8bffc6b709914f7f3af4e340eea73245766295b"
+      }
+    },
+    "wind": {
+      "lkp_csp_range_m_s": [
+        [
+          [
+            -6.39370820312501,
+            -4.121409179687492
+          ],
+          [
+            -7.033167723124992,
+            -4.1451061396875
+          ]
+        ],
+        [
+          [
+            -4.087441191406257,
+            -1.8906462890624876
+          ],
+          [
+            -4.666989650072908,
+            -1.6621408910937574
+          ]
+        ]
+      ],
+      "metadata": {
+        "grid_spacing_deg": 0.25,
+        "height_m": 10,
+        "native_variables": [
+          "UGRD",
+          "VGRD"
+        ],
+        "roi_lon_lat": [
+          -93.58507263846168,
+          -87.46192736153832,
+          61.422363636363634,
+          64.21363636363637
+        ],
+        "spatial_method": "native bilinear",
+        "vector_basis": "geographic_east_north"
+      },
+      "native_shape": [
+        11,
+        16,
+        30,
+        2
+      ],
+      "native_valid_times_utc": [
+        "2025-08-21T21:00:00Z",
+        "2025-08-22T00:00:00Z",
+        "2025-08-22T03:00:00Z",
+        "2025-08-22T06:00:00Z",
+        "2025-08-22T09:00:00Z",
+        "2025-08-22T12:00:00Z",
+        "2025-08-22T15:00:00Z",
+        "2025-08-22T18:00:00Z",
+        "2025-08-22T21:00:00Z",
+        "2025-08-23T00:00:00Z",
+        "2025-08-23T03:00:00Z"
+      ],
+      "probe_count": 1490,
+      "source_sha256": {
+        "data/raw/h4/hudson_h4_d1/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f003.wind10m.grib2": "f4b01d762a7ea62596912990b6ca5565fdf05b3be290a705a48c77fc11d85e51",
+        "data/raw/h4/hudson_h4_d1/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f006.wind10m.grib2": "f0cbd9164aa12b8e40e802f53677603f698ec2c7c2d471da0986a93b834253bc",
+        "data/raw/h4/hudson_h4_d1/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f009.wind10m.grib2": "6710b0a21c51696eaf07fd69df2eb47df448fc1084264f12982ff9471ce4ead1",
+        "data/raw/h4/hudson_h4_d1/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f012.wind10m.grib2": "e4851853a190a1a0308524ec91f22a06dbf491ffdbe9a2cefb9a0bf817bce7fc",
+        "data/raw/h4/hudson_h4_d1/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f015.wind10m.grib2": "3d91b2f5b5ed39d34de8db7a58d72577d2d972edb3a800580c91c6cf60a753dd",
+        "data/raw/h4/hudson_h4_d1/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f018.wind10m.grib2": "b7bbaf99495e2cec441411395daafec99fd6a43e3329f8a8d2e9520cb0e51e45",
+        "data/raw/h4/hudson_h4_d1/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f021.wind10m.grib2": "adad4881da96a8032d3ffba5c2fa742e65f0ace95e7ff764459ade6932a88405",
+        "data/raw/h4/hudson_h4_d1/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f024.wind10m.grib2": "c51cd316cc9851cde906260aa062a2abecb5e5452d2cbb31082a4a029cb0344d",
+        "data/raw/h4/hudson_h4_d1/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f027.wind10m.grib2": "9238dec717b3a5338f4813df75dd27104cd14e6b350046d419fd11494491b7cc",
+        "data/raw/h4/hudson_h4_d1/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f030.wind10m.grib2": "b7d415fa9d7f72e5fafe98d1b9564795080393f663038fe4bf360a4059afb6ee",
+        "data/raw/h4/hudson_h4_d1/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f033.wind10m.grib2": "0771e1a256c5fe18118e8d801b9a6bce9b2754a76a23f4f71404066daeb47746"
+      }
+    }
+  },
+  "forcing_kind": "historical_real",
+  "lkp_csp_lon_lat": [
+    [
+      -90.6,
+      62.85
+    ],
+    [
+      -90.447,
+      62.786
+    ]
+  ],
+  "native_window_utc": [
+    "2025-08-22T00:00:00Z",
+    "2025-08-23T00:48:00Z"
+  ],
+  "status": "eligible"
+}

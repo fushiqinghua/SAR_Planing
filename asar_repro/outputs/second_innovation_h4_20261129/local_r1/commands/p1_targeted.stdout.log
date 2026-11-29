@@ -1,0 +1,50 @@
+
+=================================== ERRORS ====================================
+__________________ ERROR collecting tests/test_h4_forcing.py __________________
+ImportError while importing test module 'E:\毕业设计\终稿研发\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\asar_repro\tests\test_h4_forcing.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\Users\35448\.conda\envs\maritime-sar\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_h4_forcing.py:9: in <module>
+    import prepare_eight_neighbor_h4 as prepare
+scripts\prepare_eight_neighbor_h4.py:9: in <module>
+    from asar_repro.h2_inputs import FILES, load_h2_input, prepare_h2_input
+E   ModuleNotFoundError: No module named 'asar_repro'
+__________________ ERROR collecting tests/test_h3_forcing.py __________________
+ImportError while importing test module 'E:\毕业设计\终稿研发\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\asar_repro\tests\test_h3_forcing.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\Users\35448\.conda\envs\maritime-sar\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_h3_forcing.py:13: in <module>
+    from h3_acquire import wind_requests
+scripts\h3_acquire.py:13: in <module>
+    from h2_hycom import HycomDataError, acquire_hycom
+scripts\h2_hycom.py:16: in <module>
+    from b1_extra_currents import packed_cf
+scripts\b1_extra_currents.py:8: in <module>
+    from asar_repro.hrrr import require
+E   ModuleNotFoundError: No module named 'asar_repro'
+___________________ ERROR collecting tests/test_h2_hycom.py ___________________
+ImportError while importing test module 'E:\毕业设计\终稿研发\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\asar_repro\tests\test_h2_hycom.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\Users\35448\.conda\envs\maritime-sar\Lib\importlib\__init__.py:126: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_h2_hycom.py:15: in <module>
+    import h2_hycom as h2
+scripts\h2_hycom.py:16: in <module>
+    from b1_extra_currents import packed_cf
+scripts\b1_extra_currents.py:8: in <module>
+    from asar_repro.hrrr import require
+E   ModuleNotFoundError: No module named 'asar_repro'
+=========================== short test summary info ===========================
+ERROR tests/test_h4_forcing.py
+ERROR tests/test_h3_forcing.py
+ERROR tests/test_h2_hycom.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 3 errors during collection !!!!!!!!!!!!!!!!!!!
+3 errors in 0.94s

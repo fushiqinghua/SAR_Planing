@@ -1,0 +1,116 @@
+{
+  "status": "prepared_not_run",
+  "goals": [
+    "C0 vs Lazy vs frozen Gated, independent new forcing dates",
+    "separate mechanism ablation on seen H3 seeds"
+  ],
+  "dates": [
+    {
+      "id": "lake_h4_d1",
+      "scene": "lake_ontario",
+      "date": "2025-07-29",
+      "seeds": [
+        5101,
+        5102
+      ],
+      "primary": true
+    },
+    {
+      "id": "lake_h4_d2",
+      "scene": "lake_ontario",
+      "date": "2025-08-19",
+      "seeds": [
+        5201,
+        5202
+      ],
+      "primary": true
+    },
+    {
+      "id": "lake_h4_d3",
+      "scene": "lake_ontario",
+      "date": "2025-10-07",
+      "seeds": [
+        5301,
+        5302
+      ],
+      "primary": true
+    },
+    {
+      "id": "hudson_h4_d1",
+      "scene": "arctic_ocean",
+      "date": "2025-08-22",
+      "seeds": [
+        5401,
+        5402
+      ],
+      "primary": true
+    },
+    {
+      "id": "hudson_h4_d2",
+      "scene": "arctic_ocean",
+      "date": "2025-08-29",
+      "seeds": [
+        5501,
+        5502
+      ],
+      "primary": true
+    },
+    {
+      "id": "hudson_h4_d3",
+      "scene": "arctic_ocean",
+      "date": "2025-10-10",
+      "seeds": [
+        5601,
+        5602
+      ],
+      "primary": true
+    },
+    {
+      "id": "lake_h4_f1",
+      "scene": "lake_ontario",
+      "date": "2025-07-22",
+      "seeds": [
+        5701,
+        5702
+      ],
+      "primary": false
+    },
+    {
+      "id": "lake_h4_f2",
+      "scene": "lake_ontario",
+      "date": "2025-10-14",
+      "seeds": [
+        5801,
+        5802
+      ],
+      "primary": false
+    },
+    {
+      "id": "hudson_h4_f1",
+      "scene": "arctic_ocean",
+      "date": "2025-07-25",
+      "seeds": [
+        5901,
+        5902
+      ],
+      "primary": false
+    },
+    {
+      "id": "hudson_h4_f2",
+      "scene": "arctic_ocean",
+      "date": "2025-10-17",
+      "seeds": [
+        6001,
+        6002
+      ],
+      "primary": false
+    }
+  ],
+  "budget": {
+    "S30": 12,
+    "E30": 108,
+    "seconds_per_task": 30
+  },
+  "next_action": "preflight then freeze method/date registration before forcing qualification",
+  "blocked_until": "new H4 acquisition, source audit, particle generation, S30 and E30 runners"
+}

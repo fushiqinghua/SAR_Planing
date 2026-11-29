@@ -1,0 +1,64 @@
+{
+  "status": "registration_verified_not_data_ready",
+  "registry_sha256": "171564657fe74a9631878ecf636fefac0ecd925d6a63339854e603b79d8282f3",
+  "method_blobs": {
+    "outputs/p2_h3_gated_30s/gated_solver.py": "c3a4260b4969914fb4d76f974180e84d53304d5e",
+    "outputs/p2_h3_gated_30s/run_study.py": "4cbfec9b0ab463dab3904dda94d24336a9cfe73d",
+    "outputs/p2_h3_gated_30s/test_gated_solver.py": "2f046bc6ae340c0252719c10e0af126c384ed2ae",
+    "src/asar_repro/physical_model.py": "c8ff4bfc3b57b12da2e5f437c61bdac5e69c070d",
+    "src/asar_repro/physical_search.py": "b0ce8407373692a48c8048af0eb5f616cece23b8",
+    "src/asar_repro/physical_refinement.py": "428b2843b3c109246a5bcc50d023f15511c4bf40",
+    "src/asar_repro/physical_lazy_prefix.py": "4bff4d8fa4a54b218467af0eb074d690a286c8bc",
+    "src/asar_repro/physical_rolling.py": "6280e53af605f3320cc9a6045c058c870b28798c",
+    "src/asar_repro/physical_accel.py": "e3b115e2cdce31631da459b64500341ed8af1998",
+    "src/asar_repro/h2_inputs.py": "c4e56db0ca04b034bda0f37250c25a7c155293af",
+    "src/asar_repro/h3_forcing.py": "6e02de77222976e7216f424a1d9dacbb9ef4c2c4",
+    "src/asar_repro/historical_drift.py": "8bac9190519ead925951e5a4fb2013e19a2031ed",
+    "outputs/p2_h3_gated_30s/check_fixed_work.py": "e7f281f9b5b8b209f2ff76395a7095c7a8090531",
+    "outputs/p2_h3_gated_30s/verify_delivery.py": "5cc6b885e19c0587e41587fe1bea355e2692ca61"
+  },
+  "historical_evidence": {
+    "H2": [
+      "2025-08-12",
+      "2025-09-09",
+      "2025-09-23",
+      "2025-08-15",
+      "2025-09-12",
+      "2025-09-26"
+    ],
+    "H3": [
+      "2025-08-05",
+      "2025-09-16",
+      "2025-09-30",
+      "2025-08-08",
+      "2025-09-19",
+      "2025-10-03"
+    ],
+    "H2_lock_sha256": "f1412a794214515bba0e7325af0c3fa2eca0e4a79e05451c93b3331b92824ade",
+    "H3_lock_sha256": "640349bb593cb04ddb195c0ddefe005c9c370c937cdf91279df9b5d0951984da",
+    "H3_summary_sha256": "fe801278a49ccafeaee45434c18c9c36073e3c46477b50d4a06f9c532a3a10e7"
+  },
+  "plan_sha256": "75d65424ce66a096b037fa26424a4ce937c7990d3e86f758034127f0d1e07ad7",
+  "decision_sha256": "8409e3615f69ab799ac776a5b71889d5582d408652dc83f7bc32b57f47b20e2a",
+  "primary_dates": [
+    "2025-07-29",
+    "2025-08-19",
+    "2025-10-07",
+    "2025-08-22",
+    "2025-08-29",
+    "2025-10-10"
+  ],
+  "fallback_dates": [
+    "2025-07-22",
+    "2025-10-14",
+    "2025-07-25",
+    "2025-10-17"
+  ],
+  "qualified_H4_source_count": 0,
+  "particle_archives_ready": false,
+  "task_plan": {
+    "S30": 12,
+    "E30": 108,
+    "total_solver_seconds": 3600
+  }
+}

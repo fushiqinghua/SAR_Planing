@@ -1,0 +1,64 @@
+{
+  "byte_ranges": [
+    {
+      "end_inclusive": 427996420,
+      "index_line": "588:427012947:d=2025100918:UGRD:10 m above ground:21 hour fcst:",
+      "level": "10 m above ground",
+      "response": {
+        "content-length": "983474",
+        "content-range": "bytes 427012947-427996420/545011458",
+        "content-type": "binary/octet-stream",
+        "etag": "\"37ed197deaded6ea5ca4b1b46b1df75f\"",
+        "http_status": 206,
+        "last-modified": "Thu, 09 Oct 2025 21:41:14 GMT",
+        "x-amz-id-2": "rDdY2HQZyHj1aaL6eFYtVGYPFDokhCoGxt3Bt9vc7Ouq5m5pcKDqnuaw+xDCNTrvVkUEfqh+cuX7hnhKk5BXvRC01hnRYyBK",
+        "x-amz-request-id": "FV18WS9SNZSY13G2"
+      },
+      "sha256": "e3dd0f5bc0c2de2f173ace4aa9c9307743bfa19c691473ea04a030301beb04e9",
+      "start": 427012947,
+      "variable": "UGRD"
+    },
+    {
+      "end_inclusive": 428953882,
+      "index_line": "589:427996421:d=2025100918:VGRD:10 m above ground:21 hour fcst:",
+      "level": "10 m above ground",
+      "response": {
+        "content-length": "957462",
+        "content-range": "bytes 427996421-428953882/545011458",
+        "content-type": "binary/octet-stream",
+        "etag": "\"37ed197deaded6ea5ca4b1b46b1df75f\"",
+        "http_status": 206,
+        "last-modified": "Thu, 09 Oct 2025 21:41:14 GMT",
+        "x-amz-id-2": "4M34agw+oYBIutJNXVx0LiFo4pebxg7gQEDrvSMo94NK/UmpCAH1Jb/3wu/5540jg5YTf8DF8JGK4nNBbIUyjiUqt6VVXx86",
+        "x-amz-request-id": "843W3NB4T6DNNN98"
+      },
+      "sha256": "ff24d9bfcf05b1008483ff44e3e0cdd312740d900fc6f5cda656702959451876",
+      "start": 427996421,
+      "variable": "VGRD"
+    }
+  ],
+  "bytes": 1940936,
+  "forecast_or_analysis": "forecast",
+  "index_path": "data/raw/h4/hudson_h4_d3/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f021.idx",
+  "index_response": {
+    "content-length": "41261",
+    "content-type": "binary/octet-stream",
+    "etag": "\"0ff8ee0cf861565e340c534cf2539afa\"",
+    "http_status": 200,
+    "last-modified": "Thu, 09 Oct 2025 21:41:35 GMT",
+    "x-amz-id-2": "NNnSq4sju2mYA6KoCuChO5fM1VbwRo7ESqglXQBArmDS8ocNReM+fTRbHIcZ99Zg2Nx4x6GOPFGLEWtbBeFgs+08jQGqsOoH",
+    "x-amz-request-id": "9V6EE5XGBQWT0ART"
+  },
+  "index_sha256": "479dde68a749ad431375ed20c3a3642896ec9c18a61475de8954dc5e5bcce898",
+  "index_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20251009/18/atmos/gfs.t18z.pgrb2.0p25.f021.idx",
+  "lead_hours": 21,
+  "local_path": "data/raw/h4/hudson_h4_d3/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f021.wind10m.grib2",
+  "product": "GFS",
+  "run_cycle_utc": "2025-10-09T18:00:00Z",
+  "sha256": "06c85a757eb41de9c90d77f1bf3ebf86ddf1823d768941cc56aaadf5f5d31b31",
+  "source_kind": "byte_exact_selected_original_grib_messages",
+  "source_object_bytes": 545011458,
+  "source_object_etag": "\"37ed197deaded6ea5ca4b1b46b1df75f\"",
+  "source_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/gfs.20251009/18/atmos/gfs.t18z.pgrb2.0p25.f021",
+  "valid_utc": "2025-10-10T15:00:00Z"
+}

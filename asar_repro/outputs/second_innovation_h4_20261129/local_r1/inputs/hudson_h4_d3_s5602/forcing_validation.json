@@ -1,0 +1,384 @@
+{
+  "fields": {
+    "current": {
+      "lkp_csp_range_m_s": [
+        [
+          [
+            -0.0874869124720584,
+            -0.45252296558765015
+          ],
+          [
+            -0.08508317371609178,
+            -0.49231567890267336
+          ]
+        ],
+        [
+          [
+            0.4270150233148322,
+            0.30271582476056075
+          ],
+          [
+            0.41239877133522773,
+            0.2867087646117007
+          ]
+        ]
+      ],
+      "metadata": {
+        "CF_unpack_count": 1,
+        "delivery": "official_opendap_dap2",
+        "ice_audit": [
+          {
+            "nonzero_ice_counts": [
+              0,
+              0,
+              0
+            ],
+            "point_checks": {
+              "CSP": {
+                "bilinear_2x2_stencil_valid_all_times": true,
+                "indices_yx": [
+                  31,
+                  19
+                ]
+              },
+              "LKP": {
+                "bilinear_2x2_stencil_valid_all_times": true,
+                "indices_yx": [
+                  33,
+                  17
+                ]
+              }
+            },
+            "unknown_ice_counts": [
+              0,
+              0,
+              0
+            ],
+            "valid_times_utc": [
+              "2025-10-09T21:00:00+00:00",
+              "2025-10-09T22:00:00+00:00",
+              "2025-10-09T23:00:00+00:00"
+            ],
+            "wet_counts": [
+              2255,
+              2255,
+              2255
+            ]
+          },
+          {
+            "nonzero_ice_counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "point_checks": {
+              "CSP": {
+                "bilinear_2x2_stencil_valid_all_times": true,
+                "indices_yx": [
+                  31,
+                  19
+                ]
+              },
+              "LKP": {
+                "bilinear_2x2_stencil_valid_all_times": true,
+                "indices_yx": [
+                  33,
+                  17
+                ]
+              }
+            },
+            "unknown_ice_counts": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "valid_times_utc": [
+              "2025-10-10T00:00:00+00:00",
+              "2025-10-10T01:00:00+00:00",
+              "2025-10-10T02:00:00+00:00",
+              "2025-10-10T03:00:00+00:00",
+              "2025-10-10T04:00:00+00:00",
+              "2025-10-10T05:00:00+00:00",
+              "2025-10-10T06:00:00+00:00",
+              "2025-10-10T07:00:00+00:00",
+              "2025-10-10T08:00:00+00:00",
+              "2025-10-10T09:00:00+00:00",
+              "2025-10-10T10:00:00+00:00",
+              "2025-10-10T11:00:00+00:00",
+              "2025-10-10T12:00:00+00:00",
+              "2025-10-10T13:00:00+00:00",
+              "2025-10-10T14:00:00+00:00",
+              "2025-10-10T15:00:00+00:00",
+              "2025-10-10T16:00:00+00:00",
+              "2025-10-10T17:00:00+00:00",
+              "2025-10-10T18:00:00+00:00",
+              "2025-10-10T19:00:00+00:00",
+              "2025-10-10T20:00:00+00:00",
+              "2025-10-10T21:00:00+00:00",
+              "2025-10-10T22:00:00+00:00",
+              "2025-10-10T23:00:00+00:00"
+            ],
+            "wet_counts": [
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255,
+              2255
+            ]
+          },
+          {
+            "nonzero_ice_counts": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "point_checks": {
+              "CSP": {
+                "bilinear_2x2_stencil_valid_all_times": true,
+                "indices_yx": [
+                  31,
+                  19
+                ]
+              },
+              "LKP": {
+                "bilinear_2x2_stencil_valid_all_times": true,
+                "indices_yx": [
+                  33,
+                  17
+                ]
+              }
+            },
+            "unknown_ice_counts": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "valid_times_utc": [
+              "2025-10-11T00:00:00+00:00",
+              "2025-10-11T01:00:00+00:00",
+              "2025-10-11T02:00:00+00:00",
+              "2025-10-11T03:00:00+00:00"
+            ],
+            "wet_counts": [
+              2255,
+              2255,
+              2255,
+              2255
+            ]
+          }
+        ],
+        "ice_policy": "zero on every paired wet sample",
+        "native_lon_lat_bounds": [
+          268.0,
+          271.52001953125,
+          61.52000045776367,
+          64.0
+        ],
+        "native_variables": [
+          "ssu",
+          "ssv"
+        ],
+        "run_cycle_status": "annual_archive_per_frame_lineage_not_verified",
+        "spatial_method": "native bilinear with missing velocities masked",
+        "vector_basis": "geographic_east_north"
+      },
+      "native_shape": [
+        31,
+        63,
+        45,
+        2
+      ],
+      "native_valid_times_utc": [
+        "2025-10-09T21:00:00Z",
+        "2025-10-09T22:00:00Z",
+        "2025-10-09T23:00:00Z",
+        "2025-10-10T00:00:00Z",
+        "2025-10-10T01:00:00Z",
+        "2025-10-10T02:00:00Z",
+        "2025-10-10T03:00:00Z",
+        "2025-10-10T04:00:00Z",
+        "2025-10-10T05:00:00Z",
+        "2025-10-10T06:00:00Z",
+        "2025-10-10T07:00:00Z",
+        "2025-10-10T08:00:00Z",
+        "2025-10-10T09:00:00Z",
+        "2025-10-10T10:00:00Z",
+        "2025-10-10T11:00:00Z",
+        "2025-10-10T12:00:00Z",
+        "2025-10-10T13:00:00Z",
+        "2025-10-10T14:00:00Z",
+        "2025-10-10T15:00:00Z",
+        "2025-10-10T16:00:00Z",
+        "2025-10-10T17:00:00Z",
+        "2025-10-10T18:00:00Z",
+        "2025-10-10T19:00:00Z",
+        "2025-10-10T20:00:00Z",
+        "2025-10-10T21:00:00Z",
+        "2025-10-10T22:00:00Z",
+        "2025-10-10T23:00:00Z",
+        "2025-10-11T00:00:00Z",
+        "2025-10-11T01:00:00Z",
+        "2025-10-11T02:00:00Z",
+        "2025-10-11T03:00:00Z"
+      ],
+      "probe_count": 1490,
+      "source_sha256": {
+        "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_surface_20251009.dods": "33a85d5f19191ae42e52556dd3f1ff81a4fa0b3747a587f42d1cc03dccbe42de",
+        "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_surface_20251010.dods": "aff5a3074a93e74233aaa3c4fd9cb1897cbbc70df4b80a7eca8e1a028a98dd76",
+        "data/raw/h4/hudson_h4_d3/local_r1/hycom/dap/ESPC-D-V02_surface_20251011.dods": "3ccc4274f4fb261b6712d477c8b4037280c4e9857531f9ce8eb6c3e95b577124"
+      }
+    },
+    "wind": {
+      "lkp_csp_range_m_s": [
+        [
+          [
+            7.728510839843761,
+            -12.74158427734378
+          ],
+          [
+            8.262477879843741,
+            -13.716361877343738
+          ]
+        ],
+        [
+          [
+            13.346796679687504,
+            1.8349171875000052
+          ],
+          [
+            13.382344839687503,
+            2.143737987499995
+          ]
+        ]
+      ],
+      "metadata": {
+        "grid_spacing_deg": 0.25,
+        "height_m": 10,
+        "native_variables": [
+          "UGRD",
+          "VGRD"
+        ],
+        "roi_lon_lat": [
+          -93.58507263846168,
+          -87.46192736153832,
+          61.422363636363634,
+          64.21363636363637
+        ],
+        "spatial_method": "native bilinear",
+        "vector_basis": "geographic_east_north"
+      },
+      "native_shape": [
+        11,
+        16,
+        30,
+        2
+      ],
+      "native_valid_times_utc": [
+        "2025-10-09T21:00:00Z",
+        "2025-10-10T00:00:00Z",
+        "2025-10-10T03:00:00Z",
+        "2025-10-10T06:00:00Z",
+        "2025-10-10T09:00:00Z",
+        "2025-10-10T12:00:00Z",
+        "2025-10-10T15:00:00Z",
+        "2025-10-10T18:00:00Z",
+        "2025-10-10T21:00:00Z",
+        "2025-10-11T00:00:00Z",
+        "2025-10-11T03:00:00Z"
+      ],
+      "probe_count": 1490,
+      "source_sha256": {
+        "data/raw/h4/hudson_h4_d3/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f003.wind10m.grib2": "0d85595ea6a9acee8f057f2a2af6778a6dfc48e5a2fe923a377ae848f074b880",
+        "data/raw/h4/hudson_h4_d3/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f006.wind10m.grib2": "873f141fa382f95b304ba6ea6997217c5d60d1adf90372bc10ca165804bc9c9c",
+        "data/raw/h4/hudson_h4_d3/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f009.wind10m.grib2": "d28a25da0435cbf40a28036d1db858a1fd556eeb69f2f804788c05e9b59b1a38",
+        "data/raw/h4/hudson_h4_d3/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f012.wind10m.grib2": "7faa58efe445db3134ab0f932fbacad3a6f1f7ff8f2d6aaf177dd6b318657598",
+        "data/raw/h4/hudson_h4_d3/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f015.wind10m.grib2": "a1fbd4e699447d25adc12dd961ef81de154eaa7ad1ddea3fbc0241a627f0a60e",
+        "data/raw/h4/hudson_h4_d3/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f018.wind10m.grib2": "20d994f8e9466fb36b66fd2d207a39a9c8ffcc026c9c035c162dadb3891be905",
+        "data/raw/h4/hudson_h4_d3/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f021.wind10m.grib2": "06c85a757eb41de9c90d77f1bf3ebf86ddf1823d768941cc56aaadf5f5d31b31",
+        "data/raw/h4/hudson_h4_d3/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f024.wind10m.grib2": "8147a471b3b7b7cb95421e1d4ca497b7a7ff2409470ef6597d282602403fc3ff",
+        "data/raw/h4/hudson_h4_d3/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f027.wind10m.grib2": "14381dc583d0ff822ce81654b0af83b85bdaf289242f171beee0cdd33f773e66",
+        "data/raw/h4/hudson_h4_d3/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f030.wind10m.grib2": "125d4de8ee9eaebdb3dafcec002cb95279d3f04b17efc92cf5164f8f26eab1c9",
+        "data/raw/h4/hudson_h4_d3/local_r1/noaa/https/wind/gfs.t18z.pgrb2.0p25.f033.wind10m.grib2": "c80f0d12a8b19af8599587e261d5ced54ff9997baf3ba15636cfc1d56ae5eb3d"
+      }
+    }
+  },
+  "forcing_kind": "historical_real",
+  "lkp_csp_lon_lat": [
+    [
+      -90.6,
+      62.85
+    ],
+    [
+      -90.447,
+      62.786
+    ]
+  ],
+  "native_window_utc": [
+    "2025-10-10T00:00:00Z",
+    "2025-10-11T00:48:00Z"
+  ],
+  "status": "eligible"
+}

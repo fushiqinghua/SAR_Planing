@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "E:\毕业设计\终稿研发\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\asar_repro\scripts\h4_acquire.py", line 109, in <module>
+    main()
+  File "E:\毕业设计\终稿研发\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\asar_repro\scripts\h4_acquire.py", line 80, in main
+    registry = acquisition_identity(out, write=args.command == "lock")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\毕业设计\终稿研发\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\asar_repro\scripts\h4_protocol.py", line 77, in acquisition_identity
+    registry = registration(out)
+               ^^^^^^^^^^^^^^^^^
+  File "E:\毕业设计\终稿研发\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\asar_repro\scripts\h4_protocol.py", line 65, in registration
+    raise ValueError(f"Pre-registered H4 rules changed: {relative}")
+ValueError: Pre-registered H4 rules changed: docs/second_innovation_h4/ABLATION_PLAN.md

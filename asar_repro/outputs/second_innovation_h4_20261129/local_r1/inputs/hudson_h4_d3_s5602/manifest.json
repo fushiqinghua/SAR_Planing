@@ -1,0 +1,30 @@
+{
+  "case": {
+    "base_scene": "arctic_ocean",
+    "block_id": "hudson_h4_d3",
+    "cst_utc": "2025-10-11T00:00:00.000Z",
+    "end_utc": "2025-10-11T00:46:18.000Z",
+    "id": "hudson_h4_d3_s5602",
+    "lkp_utc": "2025-10-10T00:00:00.000Z",
+    "seed": 5602
+  },
+  "config_sha256": "83d1e93a2bfaadb510f807554fbd74d8bb11a7e47d4954e7cff5f3342dfe090c",
+  "data_role": "new_date_historical_forcing_preregistered",
+  "evidence": {
+    "block_id": "hudson_h4_d3",
+    "date_lock_sha256": "3250f609cb640680e1d75db4c3353fe67a6585c9178059617f93a076c889c47f",
+    "registration_sha256": "04d562337cea72d7141df5dc10596b3f47c7a28640ee739bc2c1e3b925600886",
+    "scope": "historical_reconstruction",
+    "source_manifest_sha256": "51ee1f46fe32dad9916e3ed933012abb3a373f7ce7ccfd5a8e19d47690bb0639",
+    "study": "h4_independent_new_date"
+  },
+  "files": {
+    "forcing_validation.json": "833bdf0a19ff36cb970003b66261f83b292e74415f8fdec6709bad183402edf8",
+    "mass_audit.json": "a75d550a3327cc74fcc342120b68cd72d91cb799129469dd391afaee15a5c7f7",
+    "metadata.json": "37b302a1593b14b169482d0ce019bbf9a3bd4ba3c211e7d041b345c270a5e796",
+    "particles.npz": "b55b59dbb182bb76fca93bcb415dabbab8c06954bd25c441a1f72b9ae0f3f32f",
+    "prepare.log": "b16a09cc092aa0b76e68786cb51ae08468e3dea72ce355f1f20f4bc3e32c5ac1",
+    "request.json": "aa4804295abc5f2a53eb530a354dc5c9dc49ee7ae2f22fe42666c62b52a5e5b1"
+  },
+  "status": "prepared"
+}

@@ -1,0 +1,39 @@
+Windows fatal exception: code 0xc06d007f
+
+Current thread 0x000034cc (most recent call first):
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\numpy\linalg\_linalg.py", line 2407 in det
+  File "E:\\u6bd5\u4e1a\u8bbe\u8ba1\\u7ec8\u7a3f\u7814\u53d1\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\asar_repro\src\asar_repro\additional_forcing.py", line 143 in __init__
+  File "E:\\u6bd5\u4e1a\u8bbe\u8ba1\\u7ec8\u7a3f\u7814\u53d1\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\asar_repro\tests\test_additional_forcing.py", line 43 in mesh
+  File "E:\\u6bd5\u4e1a\u8bbe\u8ba1\\u7ec8\u7a3f\u7814\u53d1\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\asar_repro\tests\test_additional_forcing.py", line 48 in test_topology_affine_interpolation_and_UTC_time
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\_pytest\python.py", line 187 in pytest_pyfunc_call
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\_pytest\python.py", line 1798 in runtest
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\_pytest\runner.py", line 184 in pytest_runtest_call
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\_pytest\runner.py", line 250 in <lambda>
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\_pytest\runner.py", line 361 in from_call
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\_pytest\runner.py", line 249 in call_and_report
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\_pytest\runner.py", line 139 in runtestprotocol
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\_pytest\runner.py", line 118 in pytest_runtest_protocol
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\_pytest\main.py", line 411 in pytest_runtestloop
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\_pytest\main.py", line 387 in _main
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\_pytest\main.py", line 333 in wrap_session
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\_pytest\main.py", line 380 in pytest_cmdline_main
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\_pytest\config\__init__.py", line 262 in _main
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\_pytest\config\__init__.py", line 286 in _console_main
+  File "C:\Users\35448\.conda\envs\maritime-sar\Lib\site-packages\pytest\__main__.py", line 9 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 198 in _run_module_as_main

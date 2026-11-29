@@ -1,8 +1,12 @@
-# 第二创新点 H4：新日期外推验证（已预注册，待数据与执行器）
+# 第二创新点 H4 新日期验证与机制消融
 
-基于 Gated 在已见 H3 样例上通过 45 次 30 秒三臂筛选，但原 Lazy 的 H3 六日期外推未通过，下一批冻结 C0、Lazy、Gated，安排 H4 六个未评分日期、12 个新粒子档案、S30 12 次、E30 108 次，总算法预算 60 分钟。**该 H4 未运行，新的 forcing 尚未取得/审计，正式 E30 执行器仍待实现。**
+H4 主实验及独立消融均已完成。六个新历史日期通过真实 forcing 资格核验，12 项 S30、108 项 E30 和 75 项消融共 195 项有效。
 
-查看：[研究计划](asar_repro/docs/second_innovation_h4/PLAN.md) · [判定与止损](asar_repro/docs/second_innovation_h4/DECISION_RULES.md) · [日期/源码注册](asar_repro/docs/second_innovation_h4/h4_date_registry.json) · [本地冻结步骤](asar_repro/docs/second_innovation_h4/LOCAL_RUNBOOK.md) · [H4 执行器交接](asar_repro/docs/second_innovation_h4/ADAPTER_SPEC.md) · [已见数据的消融](asar_repro/docs/second_innovation_h4/ABLATION_PLAN.md)。
+- **H4 跨日期 J 门槛未通过**。Gated 对 C0 达标 2/6 个日期，Lake 与 Hudson 各 1 日。12 个 seed 相对 C0 的 Pd 护栏全部通过。预注册判定为 `h4_no_transfer`。
+- **Hudson 5401** 三次均由限宽续接交付同一路线，J 为 56.273365920，Pd 为 17.5151808%。
+- **已见 H3 消融**中，4601 的 RescueOnly 和 FullGated 均复现 J 55.196889792、Pd 23.0175504% 的同一路线。4501 五臂 J/Pd 持平，GateOnly 较 Lazy 的峰值 RSS 和 OPEN 中位数分别低 72.1% 和 96.0%。
+
+[最终核验与归档](asar_repro/outputs/second_innovation_h4_20261129/FINAL_SUMMARY.md) · [Forcing 核验清单](asar_repro/outputs/second_innovation_h4_20261129/local_r1/forcing_inventory.json) · [数据与复跑范围](asar_repro/outputs/second_innovation_h4_20261129/ARCHIVE.md) · [预注册计划](asar_repro/docs/second_innovation_h4/PLAN.md)
 
 ---
 

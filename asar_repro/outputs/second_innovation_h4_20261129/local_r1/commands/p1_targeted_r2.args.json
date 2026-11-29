@@ -1,0 +1,20 @@
+{
+  "command": [
+    "C:\\Users\\35448\\.conda\\envs\\maritime-sar\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--basetemp",
+    "C:\\Users\\35448\\Documents\\Codex\\2026-11-23\\new-chat-4\\h4_execution/pytest_forcing_r2",
+    "--junitxml",
+    "E:\\毕业设计\\终稿研发\\new\\baseline\\SAR_Planing-eight-neighbor-physical-study-20261127\\asar_repro\\outputs\\second_innovation_h4_20261129\\local_r1/commands/p1_targeted_r2.xml",
+    "tests/test_h4_registration.py",
+    "tests/test_h4_forcing.py",
+    "tests/test_h3_forcing.py",
+    "tests/test_h2_hycom.py",
+    "tests/test_h2_acquire.py"
+  ],
+  "cwd": "E:\\毕业设计\\终稿研发\\new\\baseline\\SAR_Planing-eight-neighbor-physical-study-20261127\\asar_repro"
+}

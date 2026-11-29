@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "E:\毕业设计\终稿研发\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\asar_repro\scripts\run_eight_neighbor_h4.py", line 630, in <module>
+    main()
+  File "E:\毕业设计\终稿研发\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\asar_repro\scripts\run_eight_neighbor_h4.py", line 622, in main
+    validate(out)
+  File "E:\毕业设计\终稿研发\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\asar_repro\scripts\run_eight_neighbor_h4.py", line 119, in validate
+    raise RuntimeError(f"H4 test gate blocked. Evidence at {directory}")
+RuntimeError: H4 test gate blocked. Evidence at E:\毕业设计\终稿研发\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\asar_repro\outputs\second_innovation_h4_20261129\local_r1\validation\20261129T025020501538Z
