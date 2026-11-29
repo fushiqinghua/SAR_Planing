@@ -2,7 +2,7 @@
 
 **写作分支**：paper_writing（从 `eight-neighbor-rolling-pilot-20261128` 提交 `38d60b2030cded3334d2062201104d93dd13823d` 分出）。本分支用于**整理和撰写**，不得在素材提交中修改冻结求解器、原始结果或来源数据。
 
-**已完成主题**：`01_introduction/` —— 海上落水目标搜救规划章节的引言素材，按“现实任务→研究痛点→科学问题→现有研究定位→两项创新点→实验依据”的结构收集。本分支内文稿均为可进一步修改的**素材/初稿**，不表示真实实飞、最优性认证或跨所有日期性能已得到验证。第三创新点尚未确定，不在当前文稿中虚构。
+**已完成主题**：`01_introduction/`（引言第三版）与 `02_methods/`（具体方法素材 v2）。引言按“现实任务→研究痛点→科学问题→现有研究定位→两项创新点→实验依据”组织；方法素材按“原 A^SAR 及 Baseline v1.1→任务建模与物理化基础求解 C0→自适应求解优化 FullGated”组织。本分支内文稿均为可进一步修改的**素材/初稿**，不表示真实实飞、最优性认证或跨所有日期性能已得到验证。第三创新点尚未确定，不在当前文稿中虚构。
 
 ## 文件组织
 
@@ -21,7 +21,12 @@
 | `01_introduction/13_introduction_draft_v3.md` | 第三版引言正文底稿 | 当前写作依据 |
 | `01_introduction/14_framework_diagrams.md` | 总体框架与第一项求解流程图稿 | Mermaid 源码，后续矢量绘制 |
 
-**尚未动笔**：`02_methods/`、`03_experiments/`、`04_figures/`。本次只创建第一部分，不将素材提前写成未经审查的“全部定稿”。
+| `02_methods/README.md` | 第二部分总览、阅读路线与版本说明 | 方法写作入口 |
+| `02_methods/01_methods_materials_v2.md` | 已确认的完整方法素材 v2（1154 行），含 A^SAR 基线、两项改进、公式、伪代码与图稿 | 当前方法底稿 |
+| `02_methods/02_method_evidence_index.md` | 方法论点与冻结源码、诊断、消融及日期结果索引 | 核验方法与实验 |
+| `02_methods/03_writing_handoff.md` | 论文方法章节写作交接及适用边界 | 下一会话直接复用 |
+
+**尚待独立整理**：`03_experiments/`、`04_figures/`。前两部分已形成素材底稿，尚非最终论文定稿；现有方法素材含实验依据和图稿设计，但不等同于正式实验章或 SVG/PDF 成品。
 
 ## 两项既定研究贡献的暂定技术名称
 
@@ -43,9 +48,9 @@
 ## 使用
 
 建议新 session 第一条信息：
-“请先读取当前 GitHub `fushiqinghua/SAR_Planing` 的 `paper_writing` 分支，依次阅读 `paper_materials/README.md`、`paper_materials/01_introduction/12_contribution_framework.md`、`13_introduction_draft_v3.md` 和 `08_next_session_handoff.md`。仅从现有证据撰写毕业论文规划章节引言，不追加实验、不编造第三创新点。”
+“请先读取当前 GitHub `fushiqinghua/SAR_Planing` 的 `paper_writing` 分支，依次阅读 `paper_materials/README.md`、`paper_materials/01_introduction/12_contribution_framework.md`、`13_introduction_draft_v3.md` 和 `08_next_session_handoff.md`。再读取 `paper_materials/02_methods/README.md`、`01_methods_materials_v2.md` 和 `03_writing_handoff.md`。仅从现有证据撰写毕业论文规划章节引言与方法，不追加实验、不编造第三创新点。”
 
-最后一次检查/素材建立：2026-11-29；原实验固定起点：`38d60b2030cded3334d2062201104d93dd13823d`。
+引言及方法素材建立：2026-11-29；原实验固定起点：`38d60b2030cded3334d2062201104d93dd13823d`。
 
 
 ## 引言第二版补充
@@ -55,3 +60,7 @@
 ## 引言第三版（最新口径）
 
 用户已确认两项研究的递进定位：第一项解决任务建模与基础 A* 式求解，第二项在同一模型上优化搜索过程。请从 [12 贡献框架](01_introduction/12_contribution_framework.md) 和 [13 引言第三版](01_introduction/13_introduction_draft_v3.md) 开始，结合 [14 研究框架图](01_introduction/14_framework_diagrams.md) 阅读；06/07 继续作为证据和文献索引。原 03/11 保留历史版本。冻结代码、数据、实验结果与负结论不修改。
+
+## 第二部分：具体方法素材（当前 v2）
+
+已归档用户确认的 [完整方法素材 v2](02_methods/01_methods_materials_v2.md)，完整保留 1154 行原文、数学公式、算法伪代码、图示设计、证据链接及负结果。先读 [方法阅读指南](02_methods/README.md)，再结合 [方法证据索引](02_methods/02_method_evidence_index.md) 和 [方法写作交接](02_methods/03_writing_handoff.md)。研究起点明确为原 Mugford–Gammell A^SAR 与本地 Baseline v1.1；第一项为任务物理化与 A* 式基础求解，第二项保持同一评价模型进行有限预算求解优化。原文中“未同步仓库”是本地整理时的历史备注。正式实验章及矢量图暂未整理，不修改任何冻结算法、数据与实验结果。
