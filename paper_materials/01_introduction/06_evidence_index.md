@@ -1,6 +1,6 @@
 # 论文引言事实—证据—源码索引（冻结结果）
 
-本文件对应其他素材中的 [E0]–[E11]。GitHub 原始实验分支基点为 \`38d60b2030cded3334d2062201104d93dd13823d\`，当前素材分支为 \`paper_writing\`。**不要因新素材分支 HEAD 变化而让历史证据失去版本身份**。凡是结果数值都应回到其原始 CSV/JSON 与冻结方法版本复核。
+本文件对应其他素材中的 [E0]–[E11]。GitHub 原始实验分支基点为 `38d60b2030cded3334d2062201104d93dd13823d`，当前素材分支为 `paper_writing`。**不要因新素材分支 HEAD 变化而让历史证据失去版本身份**。凡是结果数值都应回到其原始 CSV/JSON 与冻结方法版本复核。
 
 ## E0 — 当前“物理一致概率搜索模型”定义与正确性
 
@@ -24,7 +24,7 @@
 - [H2 日期锁](../../asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/date_lock.json)
 - [H2 12 份粒子归档/来源锁](../../asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs_lock.json)
 
-**范围**：正式6个新日期×2个粒子seed，原 \`completion_J\` 强求解器，四邻接/八邻接、heading_square 与 axis_square 两个代理；以日期为独立外推单位，不把搜索的三次计时重复当成新天气样本。S30 12/12，H30 144/144有效；\`new_date_J_transfer_signal\`。
+**范围**：正式6个新日期×2个粒子seed，原 `completion_J` 强求解器，四邻接/八邻接、heading_square 与 axis_square 两个代理；以日期为独立外推单位，不把搜索的三次计时重复当成新天气样本。S30 12/12，H30 144/144有效；`new_date_J_transfer_signal`。
 
 **主 heading_square 六日期相对 J 改善**：
 - Hudson d1 (2025-08-15)：+0.8481%；
@@ -63,7 +63,7 @@
 - [每seed三次计时重复的J/Pd结果](../../asar_repro/outputs/second_innovation_h3_20261128/local_r1/reports/20261128T152733015237Z/seeds.csv)
 - [日期级结果与来源资格锁](../../asar_repro/outputs/second_innovation_h3_20261128/local_r1/reports/20261128T152733015237Z/summary.json)
 
-**结论**：H3 12/12 S30、72/72 E30有效；\`date_J_screen_failed\`，6日期中Lake3/3达0.1%、Hudson0/3，全部seed终点Pd无超过0.5pp下降；原Lazy RSS中位比C0高。不要为维护“稳定成功”而遗漏这一批。
+**结论**：H3 12/12 S30、72/72 E30有效；`date_J_screen_failed`，6日期中Lake3/3达0.1%、Hudson0/3，全部seed终点Pd无超过0.5pp下降；原Lazy RSS中位比C0高。不要为维护“稳定成功”而遗漏这一批。
 
 ## E5 — 完整 Gated 在 H4 新日期的外推结果（证据层级最重要）
 
@@ -75,7 +75,7 @@
 - [预注册门槛](../../asar_repro/docs/second_innovation_h4/DECISION_RULES.md)
 - [输入资格/粒子锁及数据来源索引](../../asar_repro/outputs/second_innovation_h4_20261129/ARCHIVE.md)
 
-**主事实**：6个新日期×2seed，S30 12/12、C0/Lazy/Gated E30合计108/108有效，75个已见H3 seed消融另列；\`h4_no_transfer\`：
+**主事实**：6个新日期×2seed，S30 12/12、C0/Lazy/Gated E30合计108/108有效，75个已见H3 seed消融另列；`h4_no_transfer`：
 - Gated vs C0：日期级0.1%达标 **2/6**（Lake2025-08-19 +1.0958%；Hudson2025-08-22 +2.4630%），地区各1/3，**未达到预注册4/6且各地区2/3**；
 - Gated vs Lazy：仅 **1/6** 日期达0.1%；在Hudson2025-10-10日期级 -0.1247%；
 - Gated对C0全部12seed的Pd下降护栏均通过；**对Lazy**仍有 seed5402 Pd下降1.50353个百分点以及另一个seed的负收益，应按比较对象分别叙述；
@@ -152,7 +152,7 @@
 | 动态目标概率更新属本研究首创 | **不成立** | [R2][R3][R4] |
 | 早中段探索总会改善 J | **不成立**：H3/H4失败日期 | E3 E4 E5 |
 | Gated 在某些难例可生成明显更优完整路径 | 实测，已见+H4部分外推 | E5 E7 |
-| Gated在六个全新日期上稳定达预注册收益门槛 | **不成立**：H4 \`h4_no_transfer\` | E5 |
+| Gated在六个全新日期上稳定达预注册收益门槛 | **不成立**：H4 `h4_no_transfer` | E5 |
 | Gated整体更省内存 | **不成立**：H4对C0 RSS仍更高 | E5 |
 | 本仓库具有原 A^SAR 的 ε证书 | **未证实** | E0 E2 E8 |
 | 原文独立比较 GA 对A^SAR | **不成立**：主对比是 PT/ACO | E8 [R4] |

@@ -2,13 +2,13 @@
 
 ## 0. 新会话需要知道的唯一入口
 
-GitHub 仓库：**fushiqinghua/SAR_Planing**；工作分支：**paper_writing**。此分支从 2026-11-29 的原研究冻结提交 \`38d60b2030cded3334d2062201104d93dd13823d\` 派生。学位论文研究对象是“海上落水目标的无人机概率路径规划”，**当前只确认两项核心研究创新点**；后续也许增加第三项，但暂时不要构思或捏造第三项作为已有成果。
+GitHub 仓库：**fushiqinghua/SAR_Planing**；工作分支：**paper_writing**。此分支从 2026-11-29 的原研究冻结提交 `38d60b2030cded3334d2062201104d93dd13823d` 派生。学位论文研究对象是“海上落水目标的无人机概率路径规划”，**当前只确认两项核心研究创新点**；后续也许增加第三项，但暂时不要构思或捏造第三项作为已有成果。
 
-第一期任务是整理**引言素材**。当前已提交所有文件于 \`paper_materials/01_introduction/\`，下阶段才进入真正的论文写作和方法/实验整理。
+第一期任务是整理**引言素材**。当前已提交所有文件于 `paper_materials/01_introduction/`，下阶段才进入真正的论文写作和方法/实验整理。
 
 ## 1. 建议新 session 的第一条指令（可复制）
 
-> 请连接 GitHub，读取 \`fushiqinghua/SAR_Planing\` 仓库的 \`paper_writing\` 分支下 \`paper_materials/README.md\`、\`paper_materials/01_introduction/README.md\`、\`03_introduction_draft.md\`、\`01_context_and_problem.md\`、\`02_research_positioning.md\`、\`06_evidence_index.md\` 和 \`07_references.md\`。请在不追加实验、不得虚构第三创新点的前提下，按照研究生毕业论文正式文体完善“海上落水目标无人机搜救路径规划”引言。每一个现有方法的局限、具体实验数值、数学保证都需有已记录的原始证据。先对引言的论证结构和措辞进行审校，再逐段给出完整修订稿。
+> 请连接 GitHub，读取 `fushiqinghua/SAR_Planing` 仓库的 `paper_writing` 分支下 `paper_materials/README.md`、`paper_materials/01_introduction/README.md`、`03_introduction_draft.md`、`01_context_and_problem.md`、`02_research_positioning.md`、`06_evidence_index.md` 和 `07_references.md`。请在不追加实验、不得虚构第三创新点的前提下，按照研究生毕业论文正式文体完善“海上落水目标无人机搜救路径规划”引言。每一个现有方法的局限、具体实验数值、数学保证都需有已记录的原始证据。先对引言的论证结构和措辞进行审校，再逐段给出完整修订稿。
 
 可选补充：“我更重视研究难题、科学问题和创新方法间的因果关系；希望使用真实案例解释模型不足，并保留图示与源码入口；不要写方案申报或文档撰写的元叙述。”
 
@@ -47,23 +47,23 @@ S30前1/4观测中的累计 Pd 贡献占整段最终 Pd 的比例为入口特征
 - 海上**单机搜索规划阶段**，不是完整的搜索—发现—跟踪—返航实机闭环。
 - 原固定时间粒子档案由 OpenDrift Leeway 和 NOAA/HYCOM/LOOFS/GFS 等历史 forcing 生成，并对风流时间与质量进行审计；部分历史 nowcast 是任务时点之后才可获得的，不能宣称实时预测信息无前视。
 - 恒定地速20m/s、平面质点、无等待、固定任务时域、自由终点；未引入转弯率/机动性能/真实回航约束。
-- 使用 q=0.78、500粒子、未标定方形 \`heading_square\` 作为主传感器代理，另有轴对齐代理。H2/H3/H4的J均为共同离散探测时刻后的剩余质量累加，不是严格连续时间MTTD。
+- 使用 q=0.78、500粒子、未标定方形 `heading_square` 作为主传感器代理，另有轴对齐代理。H2/H3/H4的J均为共同离散探测时刻后的剩余质量累加，不是严格连续时间MTTD。
 - 固定数据/输入可验证，求解器是有限预算 heuristic search。原 A^SAR 的 ε 证书不自动传递。
 - H4的 Gated 对 C0 的新日期 J改进达标2/6，不能写成“稳定全部日期”；对 Lazy 的增量只有1/6达标且存在 Pd 权衡。
 
 ## 5. 接下来写作的推荐顺序
 
-1. 先审阅 \`03_introduction_draft.md\` 中的逻辑跳跃和重复，保持正式学位论文语气。
+1. 先审阅 `03_introduction_draft.md` 中的逻辑跳跃和重复，保持正式学位论文语气。
 2. 将现实任务“目标漂移/搜救延迟/有限航时/及时完整路径”凝练成Q1、Q2两个科学问题，明确研究范围和假设，不夸大两项创新。
 3. 在研究现状中按操作搜救—概率与漂移—A^SAR—搜索资源分配分组，核查原 A^SAR 主实验对比为PT/ACO，不是GA。
 4. 插入2~3张原创问题示意图：F1落水漂移、F2物理动作时钟、F4 OPEN过度扩张和末端困难；机制图F5适合方法章。
-5. 对每一条定量句子给出 \`06_evidence_index.md\` 中对应的具体commit/CSV/JSON索引；给每篇外部论文替换[R#]为学校最终编号。
+5. 对每一条定量句子给出 `06_evidence_index.md` 中对应的具体commit/CSV/JSON索引；给每篇外部论文替换[R#]为学校最终编号。
 6. 引言定稿后再启动方法与实验素材整理，不与引言修改混在同一个巨大任务里；第三个创新点暂时留空。
 
 ## 6. 图表和文献注意事项
 
-- **外部图像不直接复制到论文**。示意图按照 \`05_figure_briefs.md\` 自行重绘，并标明非实测。
-- 参考文献以 \`07_references.md\` 核对过的 DOI/机构页面为准，尤其 IMO IAMSAR、SAROPS、OpenDrift、Mugford&Gammell A^SAR、Lanillos ET-CEO、Pérez-Carabaza ACO、Wen移动目标、Zhang 2025 MILP、MHA*、Phillips多策略搜索。
+- **外部图像不直接复制到论文**。示意图按照 `05_figure_briefs.md` 自行重绘，并标明非实测。
+- 参考文献以 `07_references.md` 核对过的 DOI/机构页面为准，尤其 IMO IAMSAR、SAROPS、OpenDrift、Mugford&Gammell A^SAR、Lanillos ET-CEO、Pérez-Carabaza ACO、Wen移动目标、Zhang 2025 MILP、MHA*、Phillips多策略搜索。
 - 国内外研究现状不可将不同目标函数、不同机型、不同搜索预算/统计单位直接横向比较“谁快/谁优”。
 - 开放范围：后续如要讲返航、多机协同、真实传感器、实时海况，它们属于模型局限与未来工作，而不是本文两个创新点在现有实验中已解决的全部内容。
 

@@ -1,24 +1,24 @@
 # 海上搜救无人机概率路径规划：毕业论文素材工作区
 
-**写作分支**：paper_writing（从 \`eight-neighbor-rolling-pilot-20261128\` 提交 \`38d60b2030cded3334d2062201104d93dd13823d\` 分出）。本分支用于**整理和撰写**，不得在素材提交中修改冻结求解器、原始结果或来源数据。
+**写作分支**：paper_writing（从 `eight-neighbor-rolling-pilot-20261128` 提交 `38d60b2030cded3334d2062201104d93dd13823d` 分出）。本分支用于**整理和撰写**，不得在素材提交中修改冻结求解器、原始结果或来源数据。
 
-**已完成主题**：\`01_introduction/\` —— 海上落水目标搜救规划章节的引言素材，按“现实任务→研究痛点→科学问题→现有研究定位→两项创新点→实验依据”的结构收集。本分支内文稿均为可进一步修改的**素材/初稿**，不表示真实实飞、最优性认证或跨所有日期性能已得到验证。第三创新点尚未确定，不在当前文稿中虚构。
+**已完成主题**：`01_introduction/` —— 海上落水目标搜救规划章节的引言素材，按“现实任务→研究痛点→科学问题→现有研究定位→两项创新点→实验依据”的结构收集。本分支内文稿均为可进一步修改的**素材/初稿**，不表示真实实飞、最优性认证或跨所有日期性能已得到验证。第三创新点尚未确定，不在当前文稿中虚构。
 
 ## 文件组织
 
 | 路径 | 作用 | 使用建议 |
 |---|---|---|
-| \`01_introduction/README.md\` | 第一部分总览与写作路线 | 新 session 首先读 |
-| \`01_introduction/01_context_and_problem.md\` | 场景、约束、现实难题、科学问题 | 组建研究背景和动机 |
-| \`01_introduction/02_research_positioning.md\` | 文献脉络及与 A^SAR 的准确区别 | 整理国内外研究现状 |
-| \`01_introduction/03_introduction_draft.md\` | 正式中文学位论文风格初稿 | 作为写作底稿 |
-| \`01_introduction/04_math_and_examples.md\` | 引言层面的关键公式、思维实验和解释 | 图文互补，后续方法章可扩展 |
-| \`01_introduction/05_figure_briefs.md\` | 问题示意图、机制图、证据图的学术风格设计稿 | 后续再正式绘制 |
-| \`01_introduction/06_evidence_index.md\` | 代码/实验/结果/负结论/证据等级索引 | 引言中的每个事实都可回查 |
-| \`01_introduction/07_references.md\` | 经原始来源核对的参考文献、链接与用途 | 后续统一参考文献格式 |
-| \`01_introduction/08_next_session_handoff.md\` | 写作边界、正文改写流程及下一 session 交接 | 新 session 直接复用 |
+| `01_introduction/README.md` | 第一部分总览与写作路线 | 新 session 首先读 |
+| `01_introduction/01_context_and_problem.md` | 场景、约束、现实难题、科学问题 | 组建研究背景和动机 |
+| `01_introduction/02_research_positioning.md` | 文献脉络及与 A^SAR 的准确区别 | 整理国内外研究现状 |
+| `01_introduction/03_introduction_draft.md` | 正式中文学位论文风格初稿 | 作为写作底稿 |
+| `01_introduction/04_math_and_examples.md` | 引言层面的关键公式、思维实验和解释 | 图文互补，后续方法章可扩展 |
+| `01_introduction/05_figure_briefs.md` | 问题示意图、机制图、证据图的学术风格设计稿 | 后续再正式绘制 |
+| `01_introduction/06_evidence_index.md` | 代码/实验/结果/负结论/证据等级索引 | 引言中的每个事实都可回查 |
+| `01_introduction/07_references.md` | 经原始来源核对的参考文献、链接与用途 | 后续统一参考文献格式 |
+| `01_introduction/08_next_session_handoff.md` | 写作边界、正文改写流程及下一 session 交接 | 新 session 直接复用 |
 
-**尚未动笔**：\`02_methods/\`、\`03_experiments/\`、\`04_figures/\`。本次只创建第一部分，不将素材提前写成未经审查的“全部定稿”。
+**尚未动笔**：`02_methods/`、`03_experiments/`、`04_figures/`。本次只创建第一部分，不将素材提前写成未经审查的“全部定稿”。
 
 ## 两项既定研究贡献的暂定技术名称
 
@@ -29,9 +29,9 @@
 
 ## 摘要式证据守则
 
-- H2 第一创新点：6个新日期（每日期2个粒子seed）、原算法 4/8 同输入对照，\`new_date_J_transfer_signal\`；6/6日期达到原定 J 改善门槛（至少0.5%），以日期为单位。
-- H3 原 Lazy：6个新 forcing 日期 \`date_J_screen_failed\`，Lake3/3达0.1%，Hudson0/3；不能只引用 Lake 正值。
-- H4 新 Gated：12个 S30、108个 E30 全部有效；新日期 \`h4_no_transfer\`（Gated 对 C0 2/6达0.1%，未通过预注册的4/6及两区各2/3）；5401的受限前缀续接有明显收益，但属于部分种子。
+- H2 第一创新点：6个新日期（每日期2个粒子seed）、原算法 4/8 同输入对照，`new_date_J_transfer_signal`；6/6日期达到原定 J 改善门槛（至少0.5%），以日期为单位。
+- H3 原 Lazy：6个新 forcing 日期 `date_J_screen_failed`，Lake3/3达0.1%，Hudson0/3；不能只引用 Lake 正值。
+- H4 新 Gated：12个 S30、108个 E30 全部有效；新日期 `h4_no_transfer`（Gated 对 C0 2/6达0.1%，未通过预注册的4/6及两区各2/3）；5401的受限前缀续接有明显收益，但属于部分种子。
 - H4 已见开发集消融：75/75有效，4601中 RescueOnly 与 FullGated 同样改善，4501 门控有 OPEN/RSS 节约。
 - 最新 Stall：144/144有效，已有 H4 数据上的额外诊断，多个冻结局部门槛未过；不是当前核心方法，也不作新日期外推证据。
 
@@ -40,6 +40,6 @@
 ## 使用
 
 建议新 session 第一条信息：
-“请先读取当前 GitHub \`fushiqinghua/SAR_Planing\` 的 \`paper_writing\` 分支，依次阅读 \`paper_materials/README.md\`、\`paper_materials/01_introduction/08_next_session_handoff.md\` 和 \`03_introduction_draft.md\`。仅从现有证据撰写毕业论文规划章节引言，不追加实验、不编造第三创新点。”
+“请先读取当前 GitHub `fushiqinghua/SAR_Planing` 的 `paper_writing` 分支，依次阅读 `paper_materials/README.md`、`paper_materials/01_introduction/08_next_session_handoff.md` 和 `03_introduction_draft.md`。仅从现有证据撰写毕业论文规划章节引言，不追加实验、不编造第三创新点。”
 
-最后一次检查/素材建立：2026-11-29；原实验固定起点：\`38d60b2030cded3334d2062201104d93dd13823d\`。
+最后一次检查/素材建立：2026-11-29；原实验固定起点：`38d60b2030cded3334d2062201104d93dd13823d`。

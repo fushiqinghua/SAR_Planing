@@ -89,7 +89,7 @@
 
 ### [R9] Aine 等（2014）— Multi-Heuristic A*
 
-- Sandip Aine, Siddharth Swaminathan, Venkatraman Narayanan, Victor Hwang, Maxim Likhachev. *Multi-Heuristic A**. **Robotics: Science and Systems X**, 2014.
+- Sandip Aine, Siddharth Swaminathan, Venkatraman Narayanan, Victor Hwang, Maxim Likhachev. Multi-Heuristic A*. **Robotics: Science and Systems X**, 2014.
 - DOI：https://doi.org/10.15607/RSS.2014.X.056
 - 作者/会议网页：https://roboticsproceedings.org/rss10/p56.html
 - **引言用途**：多启发式、搜索计算的组织和组合思想；提醒“多堆/不同优先级并非本章首次”。
