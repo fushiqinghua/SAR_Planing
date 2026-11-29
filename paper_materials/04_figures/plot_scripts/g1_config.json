@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "figure": "G1",
+  "identity": "historical_environment_reconstruction_simulation",
+  "evidence_commit": "645340f2e12c2c7d8e2a2bfed9be9d625cef5e8b",
+  "h2_root": "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2",
+  "instance": "lake_h2_d1_s3101",
+  "run_id": "H30_e6c5b03ef7de21f7f318",
+  "manifest_sha256": "c03af8b404f6b97c2bdd78abf7c29acc7df47b9166642dd657045ad49f4bd223",
+  "particle_sha256": "c8dd0df61e761c2efd4491a6474ae29019a5bbcbdf8ba3f028513e687c3e8c96",
+  "result_sha256": "7300ce14b5288688cbe0c073d9743a82cb7b4b419c1a119cef4bcfd0bd1e1172",
+  "record_git_blob": "a74ffb8a63396608cee0109251d205cafceeb335",
+  "case": {
+    "id": "lake_h2_d1_s3101",
+    "seed": 3101,
+    "lkp_utc": "2025-08-12T14:45:00.000Z",
+    "cst_utc": "2025-08-12T15:45:00.000Z",
+    "end_utc": "2025-08-12T15:52:33.740Z"
+  },
+  "native_frames_utc": [
+    "2025-08-12T14:45:00",
+    "2025-08-12T15:15:00",
+    "2025-08-12T15:45:00"
+  ],
+  "expected": {
+    "rows": 17,
+    "cols": 17,
+    "d_m": 185.2,
+    "v_m_s": 20,
+    "K": 49,
+    "H_s": 453.74,
+    "q": 0.78,
+    "N": 500,
+    "footprint": "heading_square",
+    "connectivity": 8,
+    "J": 14.307066616652799,
+    "Pd": 0.9491032706688,
+    "last_edge_partial": true,
+    "final_xy": [
+      1376.9673416392275,
+      475.03265836077225
+    ]
+  },
+  "style": {
+    "width_mm": 170,
+    "height_mm": 119,
+    "dpi": 600,
+    "language": "zh",
+    "example_particle_tracks": 10,
+    "score_tol": 1e-8
+  }
+}

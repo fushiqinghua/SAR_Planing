@@ -29,7 +29,12 @@
 | `03_experiments/02_experiment_evidence_index.md` | 科学问题—原始证据—结论及绘图快捷索引 | 核查数据与结论 |
 | `03_experiments/03_writing_handoff.md` | 实验章节交接、总体性能主表待补充对照需求 | 下一批实验设计入口 |
 
-**尚待完善**：统一协议下的总体性能主表，以及 `04_figures/` 正式学术图表。前三部分已经形成素材底稿，尚非最终论文定稿；总体性能主表待后续新批次实验，当前不编造数据。
+| `04_figures/README.md` | 图表目录、首批设计、生成入口 | 图表制作入口 |
+| `04_figures/00_figure_catalog_v2.md` | G1–G17、T1–T6 的 D/S/P 分类与来源 | 当前图表清单 |
+| `04_figures/01_G1_G3_G7_G9_design_briefs.md` | 四张首批图的详细设计、公式及题注 | 首批制图依据 |
+| `04_figures/02_local_figure_generation.md` | 本地生成、视觉验收及结果回传说明 | 先运行 G1 核验 |
+
+**尚待完善**：统一协议下的总体性能主表与正式学术图件。第四部分已建立图表素材目录、首批设计及 G1 可执行绘图入口；尚未在真实档案环境中生成和验收正式图，不编造数据。
 
 ## 两项既定研究贡献的暂定技术名称
 
@@ -51,7 +56,7 @@
 ## 使用
 
 建议新 session 第一条信息：
-“请先读取当前 GitHub `fushiqinghua/SAR_Planing` 的 `paper_writing` 分支，依次阅读 `paper_materials/README.md`、`paper_materials/01_introduction/12_contribution_framework.md`、`13_introduction_draft_v3.md` 和 `08_next_session_handoff.md`。再读取 `paper_materials/02_methods/README.md`、`01_methods_materials_v2.md` 和 `03_writing_handoff.md`。再读取 `paper_materials/03_experiments/README.md`、`01_experiment_materials_v1.md` 和 `03_writing_handoff.md`。仅从现有证据撰写毕业论文规划章节引言、方法与实验；总体性能主表暂留待补充实验，不拼接跨协议分数，不编造第三创新点。”
+“请先读取当前 GitHub `fushiqinghua/SAR_Planing` 的 `paper_writing` 分支，依次阅读 `paper_materials/README.md`、`paper_materials/01_introduction/12_contribution_framework.md`、`13_introduction_draft_v3.md` 和 `08_next_session_handoff.md`。再读取 `paper_materials/02_methods/README.md`、`01_methods_materials_v2.md` 和 `03_writing_handoff.md`。再读取 `paper_materials/03_experiments/README.md`、`01_experiment_materials_v1.md` 和 `03_writing_handoff.md`。仅从现有证据撰写毕业论文规划章节引言、方法与实验；另读 `paper_materials/04_figures/README.md` 及首批设计、生成说明；总体性能主表待有效补充实验，不拼接跨协议分数，不编造第三创新点。”
 
 引言、方法及实验素材建立：2026-11-29；原实验固定起点：`38d60b2030cded3334d2062201104d93dd13823d`。
 
@@ -71,3 +76,7 @@
 ## 第三部分：实验结果与分析素材（当前 v1）
 
 已归档用户确认的 [完整实验素材 v1](03_experiments/01_experiment_materials_v1.md)，800行原文逐字节保留，含实验设置、原 A^SAR 基线、第一项模型正确性与H2、第二项H3/H4诊断/消融/新日期结果、22张编号数据表、10类图稿及冻结证据。通过 [阅读指南](03_experiments/README.md)、[实验索引](03_experiments/02_experiment_evidence_index.md) 和 [写作交接](03_experiments/03_writing_handoff.md) 续写实验章节。保留H4负结果和所有比较边界。本次仅素材同步；总体性能主表优先作为下一批补充实验任务，具体实验协议尚待设计，正式SVG/PDF图件暂未生成。冻结算法、forcing及原始结果不改动。
+
+## 第四部分：图表与可视化素材（清单 v2）
+
+[图表清单](04_figures/00_figure_catalog_v2.md) 与 [G1/G3/G7/G9 设计稿](04_figures/01_G1_G3_G7_G9_design_briefs.md) 原文归档，按真实历史仿真数据、原创原理示意、待总体实验三类组织。参照 [本地执行说明](04_figures/02_local_figure_generation.md) 先生成 G1：固定 H2 Lake 3101 的真实粒子与已保存代表路线，绘图前核对哈希与双评分器、实际航段和逐ID未发现质量。统一风格输出PDF/SVG/600dpi PNG及来源指纹，当前未执行真实数据渲染；G3/G7/G9后续按详细设计矢量制图。原研究代码、实验、其他分支不修改。
