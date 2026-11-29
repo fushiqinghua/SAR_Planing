@@ -18,9 +18,11 @@ flowchart LR
 
 ## 阅读顺序与文件责任
 
+**首先阅读 [12_contribution_framework.md](12_contribution_framework.md) 和 [13_introduction_draft_v3.md](13_introduction_draft_v3.md)，再查下列专题文件。**
+
 1. [01_context_and_problem.md](01_context_and_problem.md)：先确立真实任务—科学问题映射与建模适用边界。
 2. [02_research_positioning.md](02_research_positioning.md)：找准 IAMSAR、SAROPS、OpenDrift、A^SAR 以及移动目标规划研究的事实和差异。
-3. [03_introduction_draft.md](03_introduction_draft.md)：完整可供进一步修改的正文初稿；使用引用占位 [R#] 和内部证据 [E#]。
+3. [13_introduction_draft_v3.md](13_introduction_draft_v3.md)：当前引言正文底稿；03 与 11 仅保留历史稿。
 4. [04_math_and_examples.md](04_math_and_examples.md)：简单推导、反例和实测案例，避免将“末端Pd=J收益”混为一谈。
 5. [05_figure_briefs.md](05_figure_briefs.md)：拟绘图的逻辑、分镜与需要的数据；不直接复制他人论文图。
 6. [06_evidence_index.md](06_evidence_index.md)：准确 GitHub commit/文件和实验结论对应表。
@@ -33,7 +35,7 @@ flowchart LR
 - **问题特征与研究难点**：目标位置随时间变化、动作/探测异步、搜索预算与概率评价不一致、昂贵搜索前沿；
 - **国内外相关研究的逻辑归纳**：传统搜索航线、漂移建模/概率搜索、启发式最小期望探测时间、计算受限的搜索规划；
 - **研究目标与主要工作**：已有两项方法，以及客观实验证据和边界；
-- **本章安排**：建模→贡献①→贡献②→实验与讨论（第三项留空）。
+- **本章安排**：贡献①（任务建模→基础 A* 式求解）→贡献②（搜索优化）→实验与讨论（第三项留空）。
 
 正文应避免“标书提出、拟开展、首次提出八邻接、保留原 ASAR ε 证书、实时天气无前视、真实H20T性能已验证、H4全日期通过”等不被当前成果支持的措辞。
 
@@ -45,7 +47,7 @@ flowchart LR
 - [11_introduction_draft_v2.md](11_introduction_draft_v2.md)：第二版历史正文底稿，补充研究现状、两个可检验科学问题、研究内容和关键负结论；原 03 为历史稿保留，不覆盖。
 - 原 SVG 矢量成品尚未提交；现有图面任务书见 05。
 
-**文献修正**：07_references.md 新增 [R12] Larsen 等（2025）同名 A^SAR；02_research_positioning.md 新增第7节。历史图示、论文和冻结求解器全部保留原状。第二方法 H4 为 \`h4_no_transfer\`，不因局部正例而更改。
+**文献修正**：07_references.md 新增 [R12] Larsen 等（2025）同名 A^SAR；02_research_positioning.md 新增第7节。历史图示、论文和冻结求解器全部保留原状。第二方法 H4 为 `h4_no_transfer`，不因局部正例而更改。
 
 ## 第三版引言（当前推荐）
 

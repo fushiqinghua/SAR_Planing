@@ -20,9 +20,14 @@ flowchart TD
     B --> Q2["科学问题二：计算资源分配<br/>与优质完整候选构造"]
     subgraph II["创新点二：自适应搜索优化"]
       direction TB
-      G["初始路线收益时序门控"] --> L["全局搜索 / Lazy 前缀调度"]
-      L --> R["按实际 OPEN 进展触发<br/>多前缀限宽续接"]
-      R --> V["沿用原模型完整回放与期限内接纳"]
+      G{"初始路线早期收益比<br/>达到门控阈值？"} -->|是| L["Lazy 进展感知前缀调度"]
+      G -->|否| C["全局搜索 C0"]
+      C --> T{"检查点无主终端<br/>且 OPEN 增长？"}
+      T -->|是| R["真实 OPEN 多前缀限宽续接"]
+      T -->|否| N["继续全局搜索"]
+      L --> V["沿用原模型完整回放与期限内接纳"]
+      R --> V
+      N --> V
     end
     Q2 --> G
     V --> O["有限预算内交付的概率搜索航迹"]
@@ -30,7 +35,7 @@ flowchart TD
     classDef model fill:#eaf2f8,stroke:#537592,color:#172a3a;
     classDef optim fill:#fff1e3,stroke:#a87440,color:#392613;
     class M1,M2,M3,S1,S2,S3 model;
-    class G,L,R,V optim;
+    class G,L,C,T,R,N,V optim;
 ~~~
 
 **建议图题**：面向海上落水目标的无人机概率搜索航迹规划研究框架。图注说明蓝色是第一项完整基础框架，橙色是第二项求解优化；两项共同使用相同的物理任务模型和评分器。模型图不能代替 H2/H3/H4 的实证。

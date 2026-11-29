@@ -11,12 +11,15 @@
 | `01_introduction/README.md` | 第一部分总览与写作路线 | 新 session 首先读 |
 | `01_introduction/01_context_and_problem.md` | 场景、约束、现实难题、科学问题 | 组建研究背景和动机 |
 | `01_introduction/02_research_positioning.md` | 文献脉络及与 A^SAR 的准确区别 | 整理国内外研究现状 |
-| `01_introduction/03_introduction_draft.md` | 正式中文学位论文风格初稿 | 作为写作底稿 |
+| `01_introduction/03_introduction_draft.md` / `11_introduction_draft_v2.md` | 第一、第二版历史初稿 | 仅回溯 |
 | `01_introduction/04_math_and_examples.md` | 引言层面的关键公式、思维实验和解释 | 图文互补，后续方法章可扩展 |
 | `01_introduction/05_figure_briefs.md` | 问题示意图、机制图、证据图的学术风格设计稿 | 后续再正式绘制 |
 | `01_introduction/06_evidence_index.md` | 代码/实验/结果/负结论/证据等级索引 | 引言中的每个事实都可回查 |
 | `01_introduction/07_references.md` | 经原始来源核对的参考文献、链接与用途 | 后续统一参考文献格式 |
 | `01_introduction/08_next_session_handoff.md` | 写作边界、正文改写流程及下一 session 交接 | 新 session 直接复用 |
+| `01_introduction/12_contribution_framework.md` | 最新任务建模与基础求解—搜索优化框架 | 优先阅读 |
+| `01_introduction/13_introduction_draft_v3.md` | 第三版引言正文底稿 | 当前写作依据 |
+| `01_introduction/14_framework_diagrams.md` | 总体框架与第一项求解流程图稿 | Mermaid 源码，后续矢量绘制 |
 
 **尚未动笔**：`02_methods/`、`03_experiments/`、`04_figures/`。本次只创建第一部分，不将素材提前写成未经审查的“全部定稿”。
 
@@ -40,14 +43,14 @@
 ## 使用
 
 建议新 session 第一条信息：
-“请先读取当前 GitHub `fushiqinghua/SAR_Planing` 的 `paper_writing` 分支，依次阅读 `paper_materials/README.md`、`paper_materials/01_introduction/08_next_session_handoff.md` 和 `13_introduction_draft_v3.md`。仅从现有证据撰写毕业论文规划章节引言，不追加实验、不编造第三创新点。”
+“请先读取当前 GitHub `fushiqinghua/SAR_Planing` 的 `paper_writing` 分支，依次阅读 `paper_materials/README.md`、`paper_materials/01_introduction/12_contribution_framework.md`、`13_introduction_draft_v3.md` 和 `08_next_session_handoff.md`。仅从现有证据撰写毕业论文规划章节引言，不追加实验、不编造第三创新点。”
 
 最后一次检查/素材建立：2026-11-29；原实验固定起点：`38d60b2030cded3334d2062201104d93dd13823d`。
 
 
 ## 引言第二版补充
 
-2026-11-29 在原文件基础上新增 [引言文献差异审查](01_introduction/09_prior_work_and_novelty_audit.md)、[原始问题诊断案例册](01_introduction/10_diagnostic_casebook.md)、[正式文体第二版底稿](01_introduction/11_introduction_draft_v2.md)，以及图示设计任务书（SVG 成品尚未提交）。11作为第二版历史正文，03为最初版本归档。另将 Larsen 等（2025）[R12] 海上 A^SAR 纳入相关研究，用以校准第一项创新点的学术定位。所有新增素材只涉及文字与图示设计，不修改 \`asar_repro\` 代码、冻结测试、forcing与历史指标。
+2026-11-29 在原文件基础上新增 [引言文献差异审查](01_introduction/09_prior_work_and_novelty_audit.md)、[原始问题诊断案例册](01_introduction/10_diagnostic_casebook.md)、[正式文体第二版底稿](01_introduction/11_introduction_draft_v2.md)，以及图示设计任务书（SVG 成品尚未提交）。11作为第二版历史正文，03为最初版本归档。另将 Larsen 等（2025）[R12] 海上 A^SAR 纳入相关研究，用以校准第一项创新点的学术定位。所有新增素材只涉及文字与图示设计，不修改 `asar_repro` 代码、冻结测试、forcing与历史指标。
 
 ## 引言第三版（最新口径）
 
