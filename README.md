@@ -1,3 +1,16 @@
+# H4 单堆停滞续接同预算对照
+
+在冻结的 12 个 H4 seed 上用 C0、原 Gated、RescueOnly 和单堆停滞续接完成 144 次对照。每臂每 seed 三次，统一 30 秒预算和 2 秒交付预留。205 项测试及六个实例的 12 个同 OPEN 快照检查点通过。
+
+- **5502 未突破**。四臂共十二次均交付 S30，J 为 20.159504323。
+- **5401 仅 1/3 达到历史双指标门槛**。达标路线的 J 为 56.273365920，Pd 为 17.5151808%。
+- **Lake 8 月 19 日收益未完全保住**。5202 三次改善，5201 三次与 C0 持平，日期级 J 改善为 0.1443%，原 Gated 为 1.0958%。
+- **峰值内存下降**。单堆停滞续接的峰值 RSS 中位数为 273.80 MiB，C0 和原 Gated 分别为 281.46 和 428.12 MiB。
+
+[归档索引](asar_repro/outputs/h4_stagnation_30s/README.md) · [正式报告](asar_repro/outputs/h4_stagnation_30s/results/local_r3/analysis/REPORT.md) · [144 次原始记录](asar_repro/outputs/h4_stagnation_30s/results/local_r3/runs/)
+
+---
+
 # 第二创新点 H4 新日期验证与机制消融
 
 H4 主实验及独立消融均已完成。六个新历史日期通过真实 forcing 资格核验，12 项 S30、108 项 E30 和 75 项消融共 195 项有效。

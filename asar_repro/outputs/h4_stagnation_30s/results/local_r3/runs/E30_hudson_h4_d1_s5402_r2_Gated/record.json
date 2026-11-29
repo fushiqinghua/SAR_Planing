@@ -1,0 +1,44 @@
+{
+  "command": [
+    "C:\\Users\\35448\\.conda\\envs\\maritime-sar\\python.exe",
+    "E:\\毕业设计\\终稿研发\\new\\baseline\\SAR_Planing-eight-neighbor-physical-study-20261127\\asar_repro\\outputs\\h4_stagnation_30s\\run_study.py",
+    "_worker",
+    "--out",
+    "E:\\毕业设计\\终稿研发\\new\\baseline\\SAR_Planing-eight-neighbor-physical-study-20261127\\asar_repro\\outputs\\h4_stagnation_30s\\results\\local_r3",
+    "--run-id",
+    "E30_hudson_h4_d1_s5402_r2_Gated"
+  ],
+  "error": null,
+  "files": {
+    "result.json": "2a9498ab9ded41eef4287e0ab8dbe9d399535a96a2b05f908d8a40de39ede541",
+    "rss.csv": "ff4add1037f2f654da5407b9cc49bb1e7e9ac3b2e071c66748cc9192b53ab6d1",
+    "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "task.json": "2984727d5e5409ea817a5240f6392b6f568961c53486bb67d1d1ee33e35f6dc0"
+  },
+  "frozen_evidence": {
+    "fixed_work.json": "e871f695e31b945da210941ea4d5efb6ac440389a456b6f6009373bff89e3707",
+    "protocol.json": "c7fbc02c740a528c563333f182f1297072366f944e6cc0c2b7a96202d948b80a",
+    "tasks.json": "7c23985e27a74c91ba42cb9e353cab1a884beaddc897612d9b6df64ebd56c04a"
+  },
+  "peak_rss_bytes": 137519104,
+  "process_wall_s": 29.48731140000018,
+  "returncode": 0,
+  "status": "valid",
+  "task": {
+    "block_id": "hudson_h4_d1",
+    "connectivity": 8,
+    "date": "2025-08-22",
+    "footprint": "heading_square",
+    "instance": "hudson_h4_d1_s5402",
+    "manifest_sha256": "1a557d7086c8e12a60e54482e63739d22877146f678d6482dfd72279aae122af",
+    "method": "Gated",
+    "particle_sha256": "299a1df74bc17fb56b89ccce41b4c38bf535ee2a4baa8e5f841bbbb7d422e85e",
+    "repetition": 2,
+    "seconds": 30,
+    "seed": 5402,
+    "site": "arctic_ocean",
+    "stage": "E30"
+  },
+  "watchdog": null
+}

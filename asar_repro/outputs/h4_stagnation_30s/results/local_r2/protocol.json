@@ -1,0 +1,514 @@
+{
+  "acceptance": {
+    "J_5401": 56.27336592,
+    "J_tolerance": 1e-08,
+    "Pd_5401": 0.175151808,
+    "Pd_guard_pp": 0.5,
+    "date_min_J_gain": 0.001,
+    "lake_date": "2025-08-19",
+    "strict_J_improvement": 1e-10
+  },
+  "baseline_commit": "49336df9e04068591a64145df33af9ee0096927b",
+  "baseline_sha256": {
+    "acquisition_lock.json": "be5a816736de5098259b3d80e295f11be089dec27404dc74f79f9110f655cd15",
+    "date_lock.json": "3250f609cb640680e1d75db4c3353fe67a6585c9178059617f93a076c889c47f",
+    "forcing_inventory.json": "b0fd68fdcc724e00115e2e4b500da82efd6437cf9bcf2cb90796758647669748",
+    "inputs_lock.json": "c31f13b3f817ebc57a9bb2515caa3796c66a9b67dcc298d6cd7a05c2710928df",
+    "protocol.json": "7592ce162796f9acb15b706d0ec5baaf89da7d0ed9c85b3cb0371d553357dca6",
+    "registration_lock.json": "04d562337cea72d7141df5dc10596b3f47c7a28640ee739bc2c1e3b925600886",
+    "s30_lock.json": "6552e626e7b51e3cf6a81041028dd264e959682be469c515f11943c77be48a66",
+    "tasks.json": "3188a70c5c3da351f3c7d8c3350ff2680d7d26340ea85a6de13e601fbd4f0c73"
+  },
+  "budget_seconds": 4320,
+  "config": {
+    "execution": {
+      "env_numeric_threads": 1,
+      "force_new_seed_generation": true,
+      "outer_deadline_s": 30,
+      "output_prefix": "outputs/second_innovation_h4_20261129",
+      "process_grace_seconds": 60,
+      "processes": "serial child per task",
+      "rss_watchdog_bytes": 2147483648,
+      "same_initial_route": true,
+      "source_dataset_prefix": "data/raw/h4",
+      "task_shuffle_seed": 2026112904
+    },
+    "gated_settings": {
+      "band_radius": 3,
+      "beam_width": 32,
+      "checkpoints_s": [
+        5.0,
+        18.0
+      ],
+      "early_ratio": 0.5,
+      "finish_margin_s": 0.05,
+      "growth_window_s": 2.0,
+      "lazy_policy_seconds": 29.75,
+      "roots_per_tick": 6,
+      "wave_seconds": 3.0
+    },
+    "initialization": {
+      "initialization": {
+        "epsilon": 1.04,
+        "final_replay_reserve_seconds": 0.25,
+        "generation_cost": "S30 charged separately; H30 charges common seed copying and replay",
+        "max_open": 100000
+      },
+      "tolerance": {
+        "score_absolute": 1e-08
+      }
+    },
+    "lazy_cutoff_s": 5.95,
+    "method": {
+      "archive": true,
+      "archive_history_limit": 8192,
+      "archive_limit": 512,
+      "completion_every": 128,
+      "completion_max_calls": 32,
+      "connectivity": 8,
+      "control": "physical_refinement_diagnostic_v1",
+      "footprint": "heading_square",
+      "gated": "solve_gated frozen research implementation",
+      "guide_weight": 1.04,
+      "lazy": "physical_lazy_prefix_v1",
+      "max_open": 100000,
+      "max_seconds": 30,
+      "objective": "J=sum(post-observation undiscovered mass)",
+      "pd_tolerance": 1e-08,
+      "q": 0.78,
+      "repetitions": 3,
+      "solver_reserve_s": 2,
+      "speed_m_s": 20
+    },
+    "sample_interval_s": 0.05,
+    "search": {
+      "anchor_guard_s": 0.25,
+      "solver_reserve_s": 2.0,
+      "triggers": [
+        0.2,
+        0.4,
+        0.6,
+        0.8
+      ]
+    },
+    "solver": {
+      "archive": true,
+      "archive_history_limit": 8192,
+      "archive_limit": 512,
+      "completion": "greedy",
+      "completion_every": 128,
+      "completion_max_calls": 32,
+      "guide_weight": 1.04,
+      "max_open": 100000,
+      "objective": "J",
+      "pd_tolerance": 1e-08
+    },
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "thresholds": {
+      "date_regression_limit": -0.005,
+      "incremental_pair_min_date_wins": 2,
+      "incremental_pair_min_hudson_wins": 1,
+      "joint_label_requires_all_seeds_no_Pd_warning": true,
+      "pd_loss_warning_pp": 0.5,
+      "primary_min_date_wins": 4,
+      "primary_min_wins_each_region": 2,
+      "primary_pair": "Gated_vs_C0",
+      "primary_relative_J_gain_threshold": 0.001,
+      "secondary_pairs": [
+        "Gated_vs_Lazy",
+        "Lazy_vs_C0"
+      ],
+      "seed_regression_limit": -0.01
+    }
+  },
+  "diagnostic_seeds": [
+    5401,
+    5502,
+    5402,
+    5601,
+    5201,
+    5202
+  ],
+  "diagnostics": {
+    "5201": {
+      "anchor_result_sha256": "6724932b16576c499b2d03e69109b8a8ffc1ae0ae9e22bb88298f2e57859d94d",
+      "anchor_task": {
+        "block_id": "lake_h4_d2",
+        "connectivity": 8,
+        "date": "2025-08-19",
+        "footprint": "heading_square",
+        "instance": "lake_h4_d2_s5201",
+        "manifest_sha256": "9a7b03663cce5fa0263de1a1e156da381d35f5de8c217ff50ffd2c583df83b4f",
+        "method": "C0",
+        "particle_sha256": "85f030fad9a4af334d3b56468a3f9404158404ecade69368e5cbfa914eabb3df",
+        "repetition": 0,
+        "seconds": 30,
+        "seed": 5201,
+        "site": "lake_ontario",
+        "stage": "E30"
+      },
+      "archived_snapshots": [
+        [
+          0.022559900000487687,
+          0
+        ],
+        [
+          1.0099912000005133,
+          871
+        ],
+        [
+          5.000177599999915,
+          11500
+        ],
+        [
+          10.000286600000436,
+          25325
+        ],
+        [
+          20.000038700000005,
+          52641
+        ],
+        [
+          27.99611300000015,
+          75045
+        ]
+      ],
+      "counts": {
+        "16": 41714,
+        "18": 47178,
+        "3": 6172,
+        "5": 11500
+      }
+    },
+    "5202": {
+      "anchor_result_sha256": "4380dc934ca0a68c3bfd160ebfdc91179c8ef1592bcf20c4514452b688d51180",
+      "anchor_task": {
+        "block_id": "lake_h4_d2",
+        "connectivity": 8,
+        "date": "2025-08-19",
+        "footprint": "heading_square",
+        "instance": "lake_h4_d2_s5202",
+        "manifest_sha256": "639ed858128740c22ab602ebacd0eaabb62a8fdf0d0059dc8960aacfc4f21450",
+        "method": "C0",
+        "particle_sha256": "032a83b91ef35482559f578ec3b1279ab4e7fb975bdd007b7ba51dc6328efb78",
+        "repetition": 0,
+        "seconds": 30,
+        "seed": 5202,
+        "site": "lake_ontario",
+        "stage": "E30"
+      },
+      "archived_snapshots": [
+        [
+          0.02286569999978383,
+          0
+        ],
+        [
+          1.0001218999996127,
+          1051
+        ],
+        [
+          5.000560200000109,
+          10174
+        ],
+        [
+          10.000307999999677,
+          21741
+        ],
+        [
+          20.000167399999555,
+          44981
+        ],
+        [
+          27.995504900000014,
+          63588
+        ]
+      ],
+      "counts": {
+        "16": 35684,
+        "18": 40333,
+        "3": 5612,
+        "5": 10173
+      }
+    },
+    "5401": {
+      "anchor_result_sha256": "3240d7fe99bfb6d351abb62305968114676f13544278ed857cc076dd73a2a6ca",
+      "anchor_task": {
+        "block_id": "hudson_h4_d1",
+        "connectivity": 8,
+        "date": "2025-08-22",
+        "footprint": "heading_square",
+        "instance": "hudson_h4_d1_s5401",
+        "manifest_sha256": "e4759c20d6cbb2326f7254be3734bae2ac676eba0332455e2cd65a6a75392b0e",
+        "method": "C0",
+        "particle_sha256": "ab4afba1e12cb73249414ffe1653be014ff68069573a556c127ac66d7ad27b90",
+        "repetition": 0,
+        "seconds": 30,
+        "seed": 5401,
+        "site": "arctic_ocean",
+        "stage": "E30"
+      },
+      "archived_snapshots": [
+        [
+          0.02706450000005134,
+          0
+        ],
+        [
+          1.020760500000506,
+          256
+        ],
+        [
+          5.0010070000007545,
+          1245
+        ],
+        [
+          10.00312490000033,
+          2449
+        ],
+        [
+          20.00211810000019,
+          4980
+        ],
+        [
+          27.996014600000308,
+          7063
+        ]
+      ],
+      "counts": {
+        "16": 3967,
+        "18": 4473,
+        "3": 748,
+        "5": 1245
+      }
+    },
+    "5402": {
+      "anchor_result_sha256": "8bf41f215b66e2f322bca3d36b4cedad9374441c06d6d926d0504de62a9d0714",
+      "anchor_task": {
+        "block_id": "hudson_h4_d1",
+        "connectivity": 8,
+        "date": "2025-08-22",
+        "footprint": "heading_square",
+        "instance": "hudson_h4_d1_s5402",
+        "manifest_sha256": "1a557d7086c8e12a60e54482e63739d22877146f678d6482dfd72279aae122af",
+        "method": "C0",
+        "particle_sha256": "299a1df74bc17fb56b89ccce41b4c38bf535ee2a4baa8e5f841bbbb7d422e85e",
+        "repetition": 0,
+        "seconds": 30,
+        "seed": 5402,
+        "site": "arctic_ocean",
+        "stage": "E30"
+      },
+      "archived_snapshots": [
+        [
+          0.025990600000113773,
+          0
+        ],
+        [
+          1.0015567000000374,
+          291
+        ],
+        [
+          5.000224100000196,
+          5709
+        ],
+        [
+          10.00017039999966,
+          18509
+        ],
+        [
+          20.000097400000413,
+          45559
+        ],
+        [
+          27.995864900000015,
+          66890
+        ]
+      ],
+      "counts": {
+        "16": 34739,
+        "18": 40149,
+        "3": 2999,
+        "5": 5709
+      }
+    },
+    "5502": {
+      "anchor_result_sha256": "7d89a363ce549e161109c615566901e0cfbeb8e774c7ab3cadc21f9d355fbaec",
+      "anchor_task": {
+        "block_id": "hudson_h4_d2",
+        "connectivity": 8,
+        "date": "2025-08-29",
+        "footprint": "heading_square",
+        "instance": "hudson_h4_d2_s5502",
+        "manifest_sha256": "1e3ebdabc07595c326556a04c35dbf535f13b3ed5ffc7525cafa3f3ba9ce7e3a",
+        "method": "C0",
+        "particle_sha256": "9bc1ceebd6e8235fe467e43cc046c1e849ff9b75b41cfdfe1551550e32d09526",
+        "repetition": 0,
+        "seconds": 30,
+        "seed": 5502,
+        "site": "arctic_ocean",
+        "stage": "E30"
+      },
+      "archived_snapshots": [
+        [
+          0.02522030000000086,
+          0
+        ],
+        [
+          1.0019606000005297,
+          356
+        ],
+        [
+          5.001128300000346,
+          1942
+        ],
+        [
+          10.000781600000664,
+          4205
+        ],
+        [
+          20.00215759999992,
+          8719
+        ],
+        [
+          27.99572410000019,
+          12283
+        ]
+      ],
+      "counts": {
+        "16": 6913,
+        "18": 7815,
+        "3": 1148,
+        "5": 1942
+      }
+    },
+    "5601": {
+      "anchor_result_sha256": "234f0bd88edc6e7bf38787e8aa310afef29a0a5a657e005bf4afb349b792f8bc",
+      "anchor_task": {
+        "block_id": "hudson_h4_d3",
+        "connectivity": 8,
+        "date": "2025-10-10",
+        "footprint": "heading_square",
+        "instance": "hudson_h4_d3_s5601",
+        "manifest_sha256": "06a9243336e9046df798fa599b324b4fd60ba61f9e92d5640007cb0db3b08a75",
+        "method": "C0",
+        "particle_sha256": "8b5595afd959e83da080277f50f6b6b6e2a4513ea53dbaaaa3c3fe52cb888a9d",
+        "repetition": 0,
+        "seconds": 30,
+        "seed": 5601,
+        "site": "arctic_ocean",
+        "stage": "E30"
+      },
+      "archived_snapshots": [
+        [
+          0.02352419999988342,
+          0
+        ],
+        [
+          1.0003544000001057,
+          2448
+        ],
+        [
+          5.000040399999307,
+          12959
+        ],
+        [
+          10.000126399999317,
+          27649
+        ],
+        [
+          20.000031699999454,
+          57552
+        ],
+        [
+          27.9958230000002,
+          81631
+        ]
+      ],
+      "counts": {
+        "16": 45591,
+        "18": 51571,
+        "3": 7703,
+        "5": 12959
+      }
+    }
+  },
+  "formal_optimality_certificate": false,
+  "lake_historical": {
+    "5201": {
+      "C0_J": 12.174250155750403,
+      "J": 11.941564227236613,
+      "Pd": 0.951661559367168
+    },
+    "5202": {
+      "C0_J": 12.273733824544001,
+      "J": 12.239332996825599,
+      "Pd": 0.9465160533504
+    }
+  },
+  "matched_side_cap": 1536,
+  "order_seed": 2026112918,
+  "original_environment": {
+    "effective_child_pythonhashseed": "0",
+    "effective_child_threads": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "executable": "C:\\Users\\35448\\.conda\\envs\\maritime-sar\\python.exe",
+    "logical_cpus": 32,
+    "machine": "",
+    "packages": {
+      "PyYAML": "6.0.3",
+      "netCDF4": "1.7.5",
+      "numpy": "2.4.6",
+      "opendrift": "1.14.12",
+      "psutil": "7.2.2",
+      "pyproj": "3.7.2",
+      "pytest": "9.2.0",
+      "scipy": "1.17.1",
+      "shapely": "2.2.0",
+      "xarray": "2026.9.0"
+    },
+    "platform": "Windows-10-10.0.26200-SP0",
+    "processor": "",
+    "python": "3.11.18 | packaged by conda-forge | (main, Oct 26 2026, 11:29:07) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "scope": "seen_H4_mechanism_validation",
+  "sources": {
+    "check_fixed.py": "59f18d4d1e49ea2e254b4c778a327acc6220784051fdaf08dc1059cd16dec33f",
+    "report_study.py": "a187abd3132f11f7b9d1ee46b3deb581693b20ed585ef7ee5c203fc8b1a42cea",
+    "run_study.py": "82e73f9b66c5073a21dd4e41f20ba6f80507717380cfa5a200b6d0094f03e3fe",
+    "stall_solver.py": "96685275a447b519b26392db61a4352b82075ccff2a4ae04f37702dbd0235a90",
+    "study_protocol.py": "8a03d0ef90fa39aa9b56586d1a7d18b39ee5dac788adcf5545022836eed59c77",
+    "test_stall.py": "2856bdf08f4afb546c018815212c0552800199c63137fea8ac29631fb9788acf"
+  },
+  "stall": {
+    "band_radius": 3,
+    "beam_width": 32,
+    "checkpoints_s": [
+      5.0,
+      18.0
+    ],
+    "finish_margin_s": 0.05,
+    "growth_window_s": 2.0,
+    "initial_solver": "single_global_C0",
+    "root_limit": 42,
+    "root_order": "alternate early and middle; descending ticks within a band per rank; (f, serial) within tick",
+    "roots_per_tick": 6,
+    "stall_root_scope": "live untried early and middle paths",
+    "stall_seconds": 2.0,
+    "strict_improvement": "best timely full replay accepted by either lane according to J",
+    "wave_seconds": 3.0
+  },
+  "status": "frozen_before_fixed_or_formal",
+  "tasks_sha256": "7c23985e27a74c91ba42cb9e353cab1a884beaddc897612d9b6df64ebd56c04a",
+  "validation_sha256": "ba2b5ab12ef5c07c5e344236e5998086d209778ac459be46f4ac07f14fd343ca",
+  "witness_routes_injected": false
+}

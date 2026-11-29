@@ -1,0 +1,22 @@
+{
+  "argv": [
+    "C:\\Users\\35448\\.conda\\envs\\maritime-sar\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--junitxml",
+    "E:\\毕业设计\\终稿研发\\new\\baseline\\SAR_Planing-eight-neighbor-physical-study-20261127\\asar_repro\\outputs\\h4_stagnation_30s\\results\\local_r3\\validation\\pytest.xml",
+    "outputs/h4_stagnation_30s/test_stall.py",
+    "outputs/p2_h3_gated_30s/test_gated_solver.py",
+    "tests/test_physical_model.py",
+    "tests/test_physical_search.py",
+    "tests/test_physical_refinement.py",
+    "tests/test_physical_rolling.py",
+    "tests/test_h4_execution.py",
+    "--basetemp",
+    "C:\\Users\\35448\\Documents\\Codex\\2026-11-23\\new-chat-4\\h4_stall_work\\toy"
+  ],
+  "cwd": "E:\\毕业设计\\终稿研发\\new\\baseline\\SAR_Planing-eight-neighbor-physical-study-20261127\\asar_repro"
+}

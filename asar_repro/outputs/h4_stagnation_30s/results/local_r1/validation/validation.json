@@ -1,0 +1,48 @@
+{
+  "bad": 1,
+  "environment": {
+    "effective_child_pythonhashseed": "0",
+    "effective_child_threads": {
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "executable": "C:\\Users\\35448\\.conda\\envs\\maritime-sar\\python.exe",
+    "logical_cpus": 32,
+    "machine": "",
+    "packages": {
+      "PyYAML": "6.0.3",
+      "netCDF4": "1.7.5",
+      "numpy": "2.4.6",
+      "opendrift": "1.14.12",
+      "psutil": "7.2.2",
+      "pyproj": "3.7.2",
+      "pytest": "9.2.0",
+      "scipy": "1.17.1",
+      "shapely": "2.2.0",
+      "xarray": "2026.9.0"
+    },
+    "platform": "Windows-10-10.0.26200-SP0",
+    "processor": "",
+    "python": "3.11.18 | packaged by conda-forge | (main, Oct 26 2026, 11:29:07) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "files": {
+    "command.json": "b3de342b63ea21546c7bf387ad341cecb8efcf2d23ad443b3ed16e2f2941e88d",
+    "pytest.xml": "2ba96ce1cf4b014447d2c7f322e2b71ce86797a1f821aace12291bb9d858baad",
+    "stderr.log": "3762535443d580f049e4b86ddd8610a2c497f886765bf466593634e59e8874cc",
+    "stdout.log": "1b69dad71704a2b536a4c4fad32242bdee204ce03b20e0885e053b47df798df2"
+  },
+  "returncode": 1,
+  "sources": {
+    "check_fixed.py": "18a0f9c4a1b3f2c0ca88ca262e50c0f640f3db855b9dbf2fe5c0d59433a16ebc",
+    "report_study.py": "a187abd3132f11f7b9d1ee46b3deb581693b20ed585ef7ee5c203fc8b1a42cea",
+    "run_study.py": "82e73f9b66c5073a21dd4e41f20ba6f80507717380cfa5a200b6d0094f03e3fe",
+    "stall_solver.py": "96685275a447b519b26392db61a4352b82075ccff2a4ae04f37702dbd0235a90",
+    "study_protocol.py": "8a03d0ef90fa39aa9b56586d1a7d18b39ee5dac788adcf5545022836eed59c77",
+    "test_stall.py": "2856bdf08f4afb546c018815212c0552800199c63137fea8ac29631fb9788acf"
+  },
+  "status": "blocked",
+  "test_count": 204
+}
