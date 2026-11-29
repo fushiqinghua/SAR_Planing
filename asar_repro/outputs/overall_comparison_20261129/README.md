@@ -18,11 +18,10 @@
 
 ## 1. 局部测试、预检和冻结
 
-    python -X utf8 -m pytest tests/test_overall_comparison.py tests/test_physical_model.py tests/test_physical_search.py tests/test_physical_lazy_prefix.py -q
     python -X utf8 scripts/run_overall_comparison.py freeze
     python -X utf8 scripts/run_overall_comparison.py status
 
-freeze 验证24个历史输入的 SHA、共同PT及S30两代理/离散桥接和独立标量评分，再一次性创建全部任务及版本锁。若失败请先报告错误与对应实例；本轮不新增取数、漂移生成或模型修订。局部测试通过并保存日志后再继续。
+freeze 自动运行 5 个专项测试文件（新增执行器测试及物理模型、物理搜索、基础补全、Lazy），保存 validation/pytest.xml 与 stdout/stderr/validation.json；测试失败即阻断。随后验证24个历史输入的 SHA、共同PT及S30两代理/离散桥接和独立标量评分，再一次性创建全部任务及版本锁。若失败请先报告错误与对应实例；本轮不新增取数、漂移生成或模型修订。已有失败输出目录不覆盖，修复后用新 local_rN。
 
 ## 2. 先完成工程 pilot
 
@@ -51,5 +50,6 @@ freeze 验证24个历史输入的 SHA、共同PT及S30两代理/离散桥接和�
 - seed_representatives.csv：三次中位 J 对应同条 Pd，范围和资源；
 - paired_seed.csv / date_pairs.csv：与 ASAR、C0-4、C0-8 配对；
 - overall_table.csv：按批次/地区/方法生成主表，只有完整阶段进入，H2/H4 main全通过才生成 combined-main；
-- summary.json：阶段有效性、完整性、研究身份及主表。
+- summary.json：阶段有效性、完整性、研究身份及主表；
+- REPORT.md：可直接查看的阶段/分地区主表；缺失指标用破折号，不填虚构0。
 audit 再次独立物理回放每条有效交付。原始 route/观测/生存曲线在各 runs/<id>/attempt_*/result.json，保留原始日志及协议指纹。建议每个阶段完成即上传新实验目录的证据和本地单测日志，再根据完整结果更新论文素材；不要把历史 S30+WARM 当成30秒端到端实验。

@@ -62,11 +62,11 @@ C0 采用既有 completion=greedy、每128次展开、最多32次；guide_weight
 
 三次按 J 中位选同一代表运行，Pd从该路线读；资源时间另取各重复中位。对同seed计算 (J_reference−J_method)/J_reference，J_reference=0时只列绝对差；两个seed相对收益中位为日期值。地区内报告原 J，跨地区只报告 J/K、相对变化等，日期等权。12日期、24粒子实例与计时重复层级不可混为独立样本。报告 ASAR、C0-4、C0-8 配对，以及 FullGated 额外收益；0.1%计数仅描述，不追加新成功筛选门槛。不预设本方法胜出，不删负例；未完成或无效的 cohort 不生成正式排名。两类面板与旧实验各自独立。
 
-新脚本在有效结果保存物理回放和独立回放、完整 route、survival、raw_solver、初始桥接及SHA；校验 score合法、H/vH、timely delivery、同初始路线不退化J。报告保存全部计划任务包括 pending/error/overbudget；显式失败保留而不自动覆盖。中断未生成最终record时以新的 attempt 子目录继续，旧尝试保留。必要时人工确认没有存活执行进程后才移除残留 RUNNING 锁。不要手工改 record 让无效任务变有效。
+新脚本在有效结果保存物理回放和独立回放、完整 route、survival、raw_solver、初始桥接及SHA；校验 score合法、H/vH、timely delivery、同初始路线不退化J。报告输出可直接阅读的 REPORT.md 及 CSV，保存全部计划任务包括 pending/error/overbudget；显式失败保留而不自动覆盖。中断未生成最终record时以新的 attempt 子目录继续，旧尝试保留。必要时人工确认没有存活执行进程后才移除残留 RUNNING 锁。不要手工改 record 让无效任务变有效。
 
 ## 7. 需要本地验收而非本次宣称完成
 
-本次新增代码与协议是静态准备，云端无法克隆/运行完整本地仓库（网络和历史二进制环境限制）。必须先执行新增单测、完整输入 freeze、22 项 pilot、再逐阶段正式运行。优先核对原离散与 heading_square 旋转边界一致性、真实档案是否已拉取、Windows DLL/CRLF、原 Gated 返回字段和30s实际外层计时。报告只在相应阶段全有效时生成主表，不允许把未运行写成通过。
+本次新增代码与协议是静态准备，云端无法克隆/运行完整本地仓库（网络和历史二进制环境限制）。freeze 会先运行并归档专项测试（新增执行器、物理模型、物理搜索、基础补全、Lazy 五个测试文件），未通过即阻断，随后才进行完整输入冻结。必须在 freeze 通过后执行22项 pilot、再逐阶段正式运行。优先核对原离散与 heading_square 旋转边界一致性、真实档案是否已拉取、Windows DLL/CRLF、原 Gated 返回字段和30s实际外层计时。报告只在相应阶段全有效时生成主表，不允许把未运行写成通过。
 
 ## 8. 交付内容
 

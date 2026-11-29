@@ -27,6 +27,9 @@ CONFIG = ROOT / "configs/overall_comparison_20261129.json"
 OUT_ROOT = ROOT / "outputs/overall_comparison_20261129"
 GATED = ROOT / "outputs/p2_h3_gated_30s"
 STAGES = ("pilot", "h4-main", "h2-main", "h4-warm")
+VALIDATION_TESTS = ("tests/test_overall_comparison.py", "tests/test_physical_model.py",
+                    "tests/test_physical_search.py", "tests/test_physical_refinement.py",
+                    "tests/test_physical_lazy_prefix.py")
 THREADS = ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS",
            "NUMEXPR_NUM_THREADS", "VECLIB_MAXIMUM_THREADS")
 for name in THREADS:
@@ -100,7 +103,7 @@ def environment():
 def sources(cfg, *, compare_git=False):
     paths = sorted((ROOT / "src/asar_repro").glob("*.py"))
     paths += [GATED / "gated_solver.py", Path(__file__).resolve(), CONFIG,
-              ROOT / "tests/test_overall_comparison.py"]
+              *[ROOT / name for name in VALIDATION_TESTS]]
     for cohort in cfg["cohorts"].values():
         folder = ROOT / cohort["path"]
         paths += [folder / n for n in ("inputs_lock.json", "s30_lock.json", "protocol.json")]
@@ -278,6 +281,30 @@ def make_tasks(cfg, cases):
     return tasks
 
 
+def child_env():
+    env = os.environ.copy()
+    env["PYTHONHASHSEED"] = "0"
+    env["PYTHONPATH"] = os.pathsep.join([str(ROOT/"scripts/offline_guard"),
+        str(ROOT/"scripts"),str(ROOT/"src"),str(GATED)])
+    return env
+
+
+def validate_local(out, fingerprints):
+    folder = out/"validation"
+    folder.mkdir(parents=True)
+    command = [sys.executable,"-X","utf8","-m","pytest","-q",*VALIDATION_TESTS,
+               "--junitxml",str(folder/"pytest.xml")]
+    started = time.perf_counter()
+    with (folder/"stdout.log").open("wb") as stdout,(folder/"stderr.log").open("wb") as stderr:
+        code = subprocess.run(command,cwd=ROOT,env=child_env(),stdout=stdout,stderr=stderr).returncode
+    record = dict(status="passed" if code==0 else "failed",returncode=code,command=command,
+                  elapsed_s=time.perf_counter()-started,source_sha256=fingerprints,
+                  environment=environment(),files={x.name:sha(x) for x in folder.iterdir() if x.is_file()})
+    write_new(folder/"validation.json",record)
+    check(code==0,"Local acceptance tests failed. Preserve validation logs; use a new local_rN after a fix.")
+    return sha(folder/"validation.json")
+
+
 def freeze(out):
     cfg = read(CONFIG)
     validate_config(cfg)
@@ -287,8 +314,10 @@ def freeze(out):
         return
     check(not out.exists() or not any(out.iterdir()), "Output directory not empty")
     fingerprints = sources(cfg, compare_git=True)
+    validation_sha = validate_local(out, fingerprints)
     cases = gather_cases(cfg)
     p = dict(config=cfg, source_sha256=fingerprints, environment=environment(),
+             validation_sha256=validation_sha,
              role=cfg["role"], cases=cases, tasks=make_tasks(cfg,cases), created_utc=stamp(),
              formal_optimality_certificate=False, pilot_excluded_from_tables=True)
     check(fingerprints == sources(cfg), "Inputs/code changed during freeze")
@@ -306,6 +335,12 @@ def protocol(out, *, full=True):
     if full:
         check(sources(cfg) == p["source_sha256"], "Frozen sources or locks changed")
         check(environment() == p["environment"], "Execution environment changed; do not mix runs")
+        check_file(out/"validation/validation.json",p["validation_sha256"])
+        vr=read(out/"validation/validation.json")
+        check(vr["status"]=="passed" and vr["returncode"]==0 and vr["source_sha256"]==p["source_sha256"]
+              and vr["environment"]==p["environment"],"Local validation gate changed")
+        for name,fingerprint in vr["files"].items():
+            check_file(out/"validation"/name,fingerprint)
     return p
 
 
@@ -395,7 +430,7 @@ def execute(task,row,cfg,axis,heading,grid,discrete):
     check(initial_elapsed < cfg["outer_seconds"],"Initial feasible path late")
     best, raw, candidate, cand_bridge = initial,None,None,None
     source,disposition = ("PT" if task["panel"]=="main" else "S30"),"reference_only"
-    returned = None
+    returned = accepted_at = None
     remaining = deadline-time.perf_counter()-cfg["delivery_reserve_s"]
     if arm != "PT" and remaining > 0:
         if arm == "ASAR_paper":
@@ -454,6 +489,7 @@ def execute(task,row,cfg,axis,heading,grid,discrete):
     check(checked["J"] <= initial["J"]+cfg["score_tolerance"],"Fallback guarantee violated")
     return dict(status=status,task=task,algorithm_wall_s=wall,algorithm_cpu_s=cpu,
                 initial_elapsed_s=initial_elapsed,solver_return_elapsed_s=returned,
+                candidate_validation_elapsed_s=accepted_at,
                 initial_score=initial,initial_bridge=initial_bridge,candidate_bridge=cand_bridge,
                 candidate_score=candidate,score=checked,independent_score=scalar,
                 raw_solver=raw,delivered_source=source,disposition=disposition,
@@ -468,8 +504,10 @@ def worker(out,run_id,attempt):
         t0=time.perf_counter()
         inputs=load_case(row,p["config"])
         loaded=time.perf_counter()-t0
+        t1=time.perf_counter()
         result=execute(task,row,p["config"],*inputs)
-        result.update(input_load_s=loaded,protocol_sha256=sha(out/"protocol.json"),
+        audit_s=max(0.0,time.perf_counter()-t1-result["algorithm_wall_s"])
+        result.update(input_load_s=loaded,audit_and_packaging_s=audit_s,protocol_sha256=sha(out/"protocol.json"),
                       particle_sha256=row["particle_sha256"],manifest_sha256=row["manifest_sha256"])
         write_new(attempt/"result.json",result)
     except BaseException as exc:
@@ -510,9 +548,7 @@ def launch(out,task,p):
     attempt=folder/("attempt_"+stamp())
     attempt.mkdir()
     write_new(attempt/"task.json",task)
-    env=os.environ.copy()
-    env["PYTHONHASHSEED"]="0"
-    env["PYTHONPATH"]=os.pathsep.join([str(ROOT/"scripts/offline_guard"),str(ROOT/"scripts"),str(ROOT/"src"),str(GATED)])
+    env=child_env()
     command=[sys.executable,str(Path(__file__).resolve()),"_worker","--out",str(out),
              "--run-id",task["run_id"],"--attempt",str(attempt)]
     peak,watchdog=0,None
@@ -622,6 +658,15 @@ def report(out):
                     algorithm_wall_s=res["algorithm_wall_s"],algorithm_cpu_s=res["algorithm_cpu_s"],
                     initial_J=res["initial_score"]["J"],initial_Pd=res["initial_score"]["pd_final"],
                     source=res["delivered_source"],disposition=res["disposition"],
+                    physical_duration_s=score["physical_duration_s"],distance_m=score["distance_m"],
+                    diagonal_distance_fraction=score["diagonal_distance_fraction"],
+                    observation_count=score["observation_count"],
+                    input_load_s=res["input_load_s"],audit_and_packaging_s=res["audit_and_packaging_s"],
+                    initial_elapsed_s=res["initial_elapsed_s"],
+                    candidate_validation_elapsed_s=res["candidate_validation_elapsed_s"],
+                    first_search_terminal_inner_s=raw.get("diagnostics",{}).get("first_search_terminal_generated_s"),
+                    best_candidate_inner_s=raw.get("best_elapsed_s"),
+                    gate_selected_source=gate.get("selected_source"),
                     peak_open=raw.get("peak_open"),expanded=raw.get("expanded"),
                     generated=raw.get("generated"),stop_reason=raw.get("stop_reason"),
                     aco_ants=raw.get("ants_completed"),aco_generations=raw.get("generations"),
@@ -699,6 +744,7 @@ def report(out):
                     gg=[r["gamma"] for r in dd if r["gamma"] is not None]
                     row[f"median_gain_vs_{ref}_percent"]=100*median(gg) if gg else (0 if arm==ref else None)
                     row[f"dates_ge_0_1pct_vs_{ref}"]=sum(g>=p["config"]["report_gain_threshold"] for g in gg) if gg else (0 if arm==ref else None)
+                    row[f"defined_dates_vs_{ref}"]=len(gg) if arm!=ref else len(by_date)
                 tables.append(row)
     rows_csv(report_dir/"seed_representatives.csv",reps,fields=None if reps else ["stage","instance","arm","status"])
     rows_csv(report_dir/"paired_seed.csv",pairs,fields=None if pairs else ["stage","instance","arm","baseline"])
@@ -708,6 +754,30 @@ def report(out):
         stage_counts=stage_counts,complete=all(stage_counts[s]["complete"] for s in STAGES),
         formal_scopes=[s for s,_ in scopes],table_rows=tables,
         note="Seen historical archives; date-level descriptive comparison, no new transfer claim. Pilot excluded."))
+    # Human-readable table; raw CSV remains authoritative.
+    lines=["# Overall-comparison report","",
+           "Seen archive supplementary comparison. MAIN and WARM are separate; pilot excluded.","",
+           "| Stage | Valid / planned | Complete |","|---|---:|---|"]
+    for stage,counts in stage_counts.items():
+        lines.append(f"| {stage} | {counts['valid']}/{counts['planned']} | {counts['complete']} |")
+    def fmt(v,n=4):
+        return "—" if v is None else f"{v:.{n}f}"
+    for scope,_ in scopes:
+        for site in ("lake_ontario","arctic_ocean","all"):
+            lines.extend(["",f"## {scope} / {site}","",
+                "| Method | Dates | J median | J/K median | Pd % median | Gain vs ASAR % | Gain vs C0-8 % | Wall s | RSS MiB |",
+                "|---|---:|---:|---:|---:|---:|---:|---:|---:|"])
+            for row in tables:
+                if row["scope"]!=scope or row["site"]!=site:
+                    continue
+                cells=[row["arm"],str(row["dates"]),fmt(row["J_median"]),fmt(row["J_over_K_median"]),
+                    fmt(row["Pd_percent_median"]),fmt(row["median_gain_vs_ASAR_paper_percent"]),
+                    fmt(row["median_gain_vs_C0_8_percent"]),fmt(row["seed_median_wall_s"],3),
+                    fmt(row["seed_median_RSS_MiB"],2)]
+                lines.append("| "+" | ".join(cells)+" |")
+    if not scopes:
+        lines.extend(["","No complete formal cohort yet; no performance ranking generated."])
+    (report_dir/"REPORT.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     print("Report:",report_dir,flush=True)
 
 
