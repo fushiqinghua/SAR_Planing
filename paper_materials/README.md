@@ -2,7 +2,7 @@
 
 **写作分支**：paper_writing（从 `eight-neighbor-rolling-pilot-20261128` 提交 `38d60b2030cded3334d2062201104d93dd13823d` 分出）。本分支用于**整理和撰写**，不得在素材提交中修改冻结求解器、原始结果或来源数据。
 
-**已完成主题**：`01_introduction/`（引言第三版）与 `02_methods/`（具体方法素材 v2）。引言按“现实任务→研究痛点→科学问题→现有研究定位→两项创新点→实验依据”组织；方法素材按“原 A^SAR 及 Baseline v1.1→任务建模与物理化基础求解 C0→自适应求解优化 FullGated”组织。本分支内文稿均为可进一步修改的**素材/初稿**，不表示真实实飞、最优性认证或跨所有日期性能已得到验证。第三创新点尚未确定，不在当前文稿中虚构。
+**已完成主题**：`01_introduction/`（引言第三版）、`02_methods/`（具体方法素材 v2）与 `03_experiments/`（实验结果与分析素材 v1）。引言按“现实任务→研究痛点→科学问题→现有研究定位→两项创新点→实验依据”组织；方法素材按“原 A^SAR 及 Baseline v1.1→任务建模与物理化基础求解 C0→自适应求解优化 FullGated”组织。本分支内文稿均为可进一步修改的**素材/初稿**，不表示真实实飞、最优性认证或跨所有日期性能已得到验证。第三创新点尚未确定，不在当前文稿中虚构。
 
 ## 文件组织
 
@@ -20,13 +20,16 @@
 | `01_introduction/12_contribution_framework.md` | 最新任务建模与基础求解—搜索优化框架 | 优先阅读 |
 | `01_introduction/13_introduction_draft_v3.md` | 第三版引言正文底稿 | 当前写作依据 |
 | `01_introduction/14_framework_diagrams.md` | 总体框架与第一项求解流程图稿 | Mermaid 源码，后续矢量绘制 |
-
 | `02_methods/README.md` | 第二部分总览、阅读路线与版本说明 | 方法写作入口 |
 | `02_methods/01_methods_materials_v2.md` | 已确认的完整方法素材 v2（1154 行），含 A^SAR 基线、两项改进、公式、伪代码与图稿 | 当前方法底稿 |
 | `02_methods/02_method_evidence_index.md` | 方法论点与冻结源码、诊断、消融及日期结果索引 | 核验方法与实验 |
 | `02_methods/03_writing_handoff.md` | 论文方法章节写作交接及适用边界 | 下一会话直接复用 |
+| `03_experiments/README.md` | 实验素材总览、章节导航、版本指纹 | 实验写作入口 |
+| `03_experiments/01_experiment_materials_v1.md` | 完整800行实验素材，含22张编号数据表、H2/H3/H4与10类图稿设计 | 当前实验底稿 |
+| `03_experiments/02_experiment_evidence_index.md` | 科学问题—原始证据—结论及绘图快捷索引 | 核查数据与结论 |
+| `03_experiments/03_writing_handoff.md` | 实验章节交接、总体性能主表待补充对照需求 | 下一批实验设计入口 |
 
-**尚待独立整理**：`03_experiments/`、`04_figures/`。前两部分已形成素材底稿，尚非最终论文定稿；现有方法素材含实验依据和图稿设计，但不等同于正式实验章或 SVG/PDF 成品。
+**尚待完善**：统一协议下的总体性能主表，以及 `04_figures/` 正式学术图表。前三部分已经形成素材底稿，尚非最终论文定稿；总体性能主表待后续新批次实验，当前不编造数据。
 
 ## 两项既定研究贡献的暂定技术名称
 
@@ -48,9 +51,9 @@
 ## 使用
 
 建议新 session 第一条信息：
-“请先读取当前 GitHub `fushiqinghua/SAR_Planing` 的 `paper_writing` 分支，依次阅读 `paper_materials/README.md`、`paper_materials/01_introduction/12_contribution_framework.md`、`13_introduction_draft_v3.md` 和 `08_next_session_handoff.md`。再读取 `paper_materials/02_methods/README.md`、`01_methods_materials_v2.md` 和 `03_writing_handoff.md`。仅从现有证据撰写毕业论文规划章节引言与方法，不追加实验、不编造第三创新点。”
+“请先读取当前 GitHub `fushiqinghua/SAR_Planing` 的 `paper_writing` 分支，依次阅读 `paper_materials/README.md`、`paper_materials/01_introduction/12_contribution_framework.md`、`13_introduction_draft_v3.md` 和 `08_next_session_handoff.md`。再读取 `paper_materials/02_methods/README.md`、`01_methods_materials_v2.md` 和 `03_writing_handoff.md`。再读取 `paper_materials/03_experiments/README.md`、`01_experiment_materials_v1.md` 和 `03_writing_handoff.md`。仅从现有证据撰写毕业论文规划章节引言、方法与实验；总体性能主表暂留待补充实验，不拼接跨协议分数，不编造第三创新点。”
 
-引言及方法素材建立：2026-11-29；原实验固定起点：`38d60b2030cded3334d2062201104d93dd13823d`。
+引言、方法及实验素材建立：2026-11-29；原实验固定起点：`38d60b2030cded3334d2062201104d93dd13823d`。
 
 
 ## 引言第二版补充
@@ -63,4 +66,8 @@
 
 ## 第二部分：具体方法素材（当前 v2）
 
-已归档用户确认的 [完整方法素材 v2](02_methods/01_methods_materials_v2.md)，完整保留 1154 行原文、数学公式、算法伪代码、图示设计、证据链接及负结果。先读 [方法阅读指南](02_methods/README.md)，再结合 [方法证据索引](02_methods/02_method_evidence_index.md) 和 [方法写作交接](02_methods/03_writing_handoff.md)。研究起点明确为原 Mugford–Gammell A^SAR 与本地 Baseline v1.1；第一项为任务物理化与 A* 式基础求解，第二项保持同一评价模型进行有限预算求解优化。原文中“未同步仓库”是本地整理时的历史备注。正式实验章及矢量图暂未整理，不修改任何冻结算法、数据与实验结果。
+已归档用户确认的 [完整方法素材 v2](02_methods/01_methods_materials_v2.md)，完整保留 1154 行原文、数学公式、算法伪代码、图示设计、证据链接及负结果。先读 [方法阅读指南](02_methods/README.md)，再结合 [方法证据索引](02_methods/02_method_evidence_index.md) 和 [方法写作交接](02_methods/03_writing_handoff.md)。研究起点明确为原 Mugford–Gammell A^SAR 与本地 Baseline v1.1；第一项为任务物理化与 A* 式基础求解，第二项保持同一评价模型进行有限预算求解优化。原文中“未同步仓库”是本地整理时的历史备注。实验素材见第三部分更新；正式矢量图尚待整理，不修改任何冻结算法、数据与实验结果。
+
+## 第三部分：实验结果与分析素材（当前 v1）
+
+已归档用户确认的 [完整实验素材 v1](03_experiments/01_experiment_materials_v1.md)，800行原文逐字节保留，含实验设置、原 A^SAR 基线、第一项模型正确性与H2、第二项H3/H4诊断/消融/新日期结果、22张编号数据表、10类图稿及冻结证据。通过 [阅读指南](03_experiments/README.md)、[实验索引](03_experiments/02_experiment_evidence_index.md) 和 [写作交接](03_experiments/03_writing_handoff.md) 续写实验章节。保留H4负结果和所有比较边界。本次仅素材同步；总体性能主表优先作为下一批补充实验任务，具体实验协议尚待设计，正式SVG/PDF图件暂未生成。冻结算法、forcing及原始结果不改动。
