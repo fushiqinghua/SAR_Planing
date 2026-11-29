@@ -22,8 +22,8 @@
 
 ## 两项既定研究贡献的暂定技术名称
 
-1. **面向时变目标概率场的物理时间一致性多方向路径规划**：在规则网格与给定传感器覆盖代理上，使用真实航段长度/固定地速计算时长，按共同物理观测时钟读取 OpenDrift 固定粒子轨迹和更新未发现质量，比较四邻接、八邻接可行路线。**八邻接概念本身不是本研究首创**；改进侧重一致的动作-时间-观测-评价耦合。
-2. **面向时变目标概率场的自适应门控与受限前缀续接搜索**：沿用上述模型，在每次30秒等预算下，利用初始路线的探测收益时序和搜索 OPEN 进展，选择全局搜索/进展感知前缀搜索，并对困难前沿执行受限后缀构造。
+1. **基于物理时间一致性建模与 A* 式启发式搜索的无人机概率航迹规划方法**：完整任务建模（漂移粒子、动态概率、运动、定时观测、固定航时评价）与 A* 式基础求解（前缀状态、精确转移、累计 J、排序引导、可行上界剪枝、基础贪心补全和完整回放）。四/八邻接同框架对照检验动作空间变化，八邻接、漂移与 A* 本身不是首创。
+2. **基于概率收益感知与受限前缀续接的自适应搜索优化方法**：保持第一项模型、目标和评分不变，基于初始路线收益时序选择全局/Lazy，并监控真实 OPEN、触发多前缀限宽后缀构造，以有限计算预算改善特定困难实例。
 
 二者均仍以**真实历史 forcing 的离线仿真**为验证条件；现有相机模型未标定，尚未包含转弯动力学与返航硬约束，不能直接宣称无人机实体可安全完成所示航迹。
 
@@ -40,11 +40,15 @@
 ## 使用
 
 建议新 session 第一条信息：
-“请先读取当前 GitHub `fushiqinghua/SAR_Planing` 的 `paper_writing` 分支，依次阅读 `paper_materials/README.md`、`paper_materials/01_introduction/08_next_session_handoff.md` 和 `03_introduction_draft.md`。仅从现有证据撰写毕业论文规划章节引言，不追加实验、不编造第三创新点。”
+“请先读取当前 GitHub `fushiqinghua/SAR_Planing` 的 `paper_writing` 分支，依次阅读 `paper_materials/README.md`、`paper_materials/01_introduction/08_next_session_handoff.md` 和 `13_introduction_draft_v3.md`。仅从现有证据撰写毕业论文规划章节引言，不追加实验、不编造第三创新点。”
 
 最后一次检查/素材建立：2026-11-29；原实验固定起点：`38d60b2030cded3334d2062201104d93dd13823d`。
 
 
 ## 引言第二版补充
 
-2026-11-29 在原文件基础上新增 [引言文献差异审查](01_introduction/09_prior_work_and_novelty_audit.md)、[原始问题诊断案例册](01_introduction/10_diagnostic_casebook.md)、[正式文体第二版底稿](01_introduction/11_introduction_draft_v2.md)，以及 [矢量插图和图注](01_introduction/12_figures_captions_and_claims.md)。**优先以11为当前可修改的正文**，03仅作最初版本归档。另将 Larsen 等（2025）[R12] 海上 A^SAR 纳入相关研究，用以校准第一项创新点的学术定位。所有新增素材只涉及文字与原创示意图，不修改 \`asar_repro\` 代码、冻结测试、forcing与历史指标。
+2026-11-29 在原文件基础上新增 [引言文献差异审查](01_introduction/09_prior_work_and_novelty_audit.md)、[原始问题诊断案例册](01_introduction/10_diagnostic_casebook.md)、[正式文体第二版底稿](01_introduction/11_introduction_draft_v2.md)，以及图示设计任务书（SVG 成品尚未提交）。11作为第二版历史正文，03为最初版本归档。另将 Larsen 等（2025）[R12] 海上 A^SAR 纳入相关研究，用以校准第一项创新点的学术定位。所有新增素材只涉及文字与图示设计，不修改 \`asar_repro\` 代码、冻结测试、forcing与历史指标。
+
+## 引言第三版（最新口径）
+
+用户已确认两项研究的递进定位：第一项解决任务建模与基础 A* 式求解，第二项在同一模型上优化搜索过程。请从 [12 贡献框架](01_introduction/12_contribution_framework.md) 和 [13 引言第三版](01_introduction/13_introduction_draft_v3.md) 开始，结合 [14 研究框架图](01_introduction/14_framework_diagrams.md) 阅读；06/07 继续作为证据和文献索引。原 03/11 保留历史版本。冻结代码、数据、实验结果与负结论不修改。

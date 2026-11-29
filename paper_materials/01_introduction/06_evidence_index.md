@@ -157,3 +157,15 @@
 | 本仓库具有原 A^SAR 的 ε证书 | **未证实** | E0 E2 E8 |
 | 原文独立比较 GA 对A^SAR | **不成立**：主对比是 PT/ACO | E8 [R4] |
 | 本方法已实现自主搜救全飞行链（真实转弯、返航、实飞） | **未证实/未建模** | E0 E11 |
+
+## E0/E1 补充：第一项“任务模型＋基础 A* 式求解”的源码链
+
+| 论证 | 源码或原始配置 | 核验事项 |
+|---|---|---|
+| 状态和观测语义 | [physical_model.py](../../asar_repro/src/asar_repro/physical_model.py) | PhysicalState、PhysicalProblem.advance/replay、固定时钟、权重、terminal 与实际末位置 |
+| 计算缓存与粗粒度引导 | [physical_accel.py](../../asar_repro/src/asar_repro/physical_accel.py) | CachedPhysicalProblem、_CoarseCellGuide 的排序用途；不当作数学下界 |
+| 基础 A* 式求解 | [physical_refinement.py](../../asar_repro/src/asar_repro/physical_refinement.py) | solve_physical_refinement、priority、complete、consider、g-only 剪枝及 OPEN/墙钟停止 |
+| H2 正式配置 | [ANALYSIS.md](../../asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/ANALYSIS.md)、[method_lock.json](../../asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/method_lock.json) | completion_J 同条件4/8；guide_weight=1.04、OPEN=100000、每128次展开补全最多32次；两代理同一初始路线 |
+| 第二项优化增量 | [gated_solver.py](../../asar_repro/outputs/p2_h3_gated_30s/gated_solver.py) | coverage_ratio/entry_mode、select_prefixes、bounded_completion、solve_gated；与第一项基础贪心补全不同 |
+
+以上为对已有源码的写作映射，并非新实验或新算法。第一项的完整框架与具体新增机制须分层描述；H2 只控制邻接动作变化，不可将相对收益归因于全部模型、引导或剪枝的独立创新。第二项所有正负结果仍以 E3–E7 为准。

@@ -8,19 +8,19 @@ GitHub 仓库：**fushiqinghua/SAR_Planing**；工作分支：**paper_writing**�
 
 ## 1. 建议新 session 的第一条指令（可复制）
 
-> 请连接 GitHub，读取 `fushiqinghua/SAR_Planing` 仓库的 `paper_writing` 分支下 `paper_materials/README.md`、`paper_materials/01_introduction/README.md`、`03_introduction_draft.md`、`01_context_and_problem.md`、`02_research_positioning.md`、`06_evidence_index.md` 和 `07_references.md`。请在不追加实验、不得虚构第三创新点的前提下，按照研究生毕业论文正式文体完善“海上落水目标无人机搜救路径规划”引言。每一个现有方法的局限、具体实验数值、数学保证都需有已记录的原始证据。先对引言的论证结构和措辞进行审校，再逐段给出完整修订稿。
+> 请连接 GitHub，读取 `fushiqinghua/SAR_Planing` 仓库的 `paper_writing` 分支下 `paper_materials/README.md`、`paper_materials/01_introduction/README.md`、`13_introduction_draft_v3.md`、`01_context_and_problem.md`、`02_research_positioning.md`、`06_evidence_index.md` 和 `07_references.md`。请在不追加实验、不得虚构第三创新点的前提下，按照研究生毕业论文正式文体完善“海上落水目标无人机搜救路径规划”引言。每一个现有方法的局限、具体实验数值、数学保证都需有已记录的原始证据。先对引言的论证结构和措辞进行审校，再逐段给出完整修订稿。
 
 可选补充：“我更重视研究难题、科学问题和创新方法间的因果关系；希望使用真实案例解释模型不足，并保留图示与源码入口；不要写方案申报或文档撰写的元叙述。”
 
 ## 2. 两项方法/术语严格统一
 
-### 第一项：物理时间一致性多方向概率路径规划
+### 第一项：基于物理时间一致性建模与 A* 式启发式搜索的无人机概率航迹规划方法
 
 暂名（可论文改名）：*Physical-Time-Consistent Multidirectional Probabilistic Search Planning*。
 
-核心贡献不是“第一次发明八邻接”。A^SAR 的一般图模型本身允许八邻接，具体实验选四邻接是依据扫幅近似。我们的实际新东西是同地速下 \(\ell/v\) 变时长航段、公共 \(t_k\) 观测时钟、边内物理观测位置、固定动态粒子绝对时间、heading_square/axis_square传感器**代理**及统一 J 评价。它在 H2 六个不同日期（各2个seed）对比4/8时，六日期均超过原定J改善门槛，具有新日期数据证据。
+当前经用户确认，第一项是完整的任务建模与 A* 式基础求解框架，包括漂移/概率/运动/观测建模、路径前缀时空状态、准确状态转移、累计 J、粗粒度排序引导、可行上界剪枝、基础贪心补全和完整回放。核心贡献不是“第一次发明八邻接”。A^SAR 的一般图模型本身允许八邻接，具体实验选四邻接是依据扫幅近似。我们的实际新东西是同地速下 \(\ell/v\) 变时长航段、公共 \(t_k\) 观测时钟、边内物理观测位置、固定动态粒子绝对时间、heading_square/axis_square传感器**代理**及统一 J 评价。它在 H2 六个不同日期（各2个seed）对比4/8时，六日期均超过原定J改善门槛，具有新日期数据证据。
 
-### 第二项：自适应门控与受限前缀续接概率搜索
+### 第二项：基于概率收益感知与受限前缀续接的自适应搜索优化方法
 
 暂名（可论文改名）：*Adaptive Gated Search with Bounded Prefix Completion*。
 
@@ -53,7 +53,7 @@ S30前1/4观测中的累计 Pd 贡献占整段最终 Pd 的比例为入口特征
 
 ## 5. 接下来写作的推荐顺序
 
-1. 先审阅 `03_introduction_draft.md` 中的逻辑跳跃和重复，保持正式学位论文语气。
+1. 先审阅 `13_introduction_draft_v3.md` 中的逻辑跳跃和重复，保持正式学位论文语气。
 2. 将现实任务“目标漂移/搜救延迟/有限航时/及时完整路径”凝练成Q1、Q2两个科学问题，明确研究范围和假设，不夸大两项创新。
 3. 在研究现状中按操作搜救—概率与漂移—A^SAR—搜索资源分配分组，核查原 A^SAR 主实验对比为PT/ACO，不是GA。
 4. 插入2~3张原创问题示意图：F1落水漂移、F2物理动作时钟、F4 OPEN过度扩张和末端困难；机制图F5适合方法章。
@@ -74,3 +74,7 @@ S30前1/4观测中的累计 Pd 贡献占整段最终 Pd 的比例为入口特征
 - 本次不运行任何新实验；所有数值来自仓库已经上传的验证记录。
 
 **接下来的论文工作不必重新跑实验；应优先保证研究事实一致、文献引用准确，以及两项方法的实际技术贡献能够经得起源码与指标复核。**
+
+## 8. 最新写作口径（覆盖旧版本狭义表述）
+
+首先读取 [12_contribution_framework.md](12_contribution_framework.md)，以 [13_introduction_draft_v3.md](13_introduction_draft_v3.md) 为当前正文底稿；03、11 分别为第一、第二版历史稿。随后参考 [14_framework_diagrams.md](14_framework_diagrams.md)。第一项的基础贪心补全与第二项的 OPEN 限宽续接不同，H2 不能替代整个框架的各模块独立对比；H4 `h4_no_transfer` 仍必须保留。尚未绘制 SVG 成品，不把 Mermaid 结构图写成真实结果图。
