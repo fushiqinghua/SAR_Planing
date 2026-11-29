@@ -110,3 +110,16 @@
 ## 6. 建议使用的文献组织和引用顺序
 
 引言使用 [R1]、[R2]、[R3] 建立“现实海上SAR+不确定漂移”背景；接着 [R5]、[R6]、[R7]、[R8]、[R4] 建立“动态概率搜索→A^SAR模型”的研究现状；最后 [R9]、[R10] 引出“有限时间资源分配”问题。正式顺序可根据段落调整，但**不能省去 [R4] 的一般八邻接事实**。
+
+
+## 7. 新增必须纳入的近邻研究（2026-11-29 再检索）
+
+### [R12] Larsen 等（2025）— 海上动态概率 A* 与运动耗时（名称同为 A^SAR，请区分）
+
+- Andreas Kühne Larsen, Kemal Ihsan Kilic, Magnus Berg Ladefoged, Inkyung Sung. *A novel path-finding approach for maritime search-and-rescue missions incorporating dynamic probability of a target location*. **Engineering Optimization**, 57(11), 3521–3540, 2025（2025-03-06在线刊出）。
+- DOI：https://doi.org/10.1080/0305215X.2024.2446590
+- 出版社全文：https://www.tandfonline.com/doi/full/10.1080/0305215X.2024.2446590
+- 作者公开代码：https://github.com/LarsenAndreas/ASAR
+- **重要事实**：文中第3.4节允许搜索时间与漂移模拟时间解耦；第4节的移动时间表达包含欧氏长度、巡航速度和转弯惩罚；其主要目标是达到给定成功概率条件下的路径耗时。这比“所有既有海上 A* 都一格一秒”更强，不能忽视。
+- **本文区别（受约束表述）**：本文研究的是固定总物理航时和**共同定时观测**下多方向航段的边内物理覆盖与离散累计未发现质量评分，以及在30秒计算预算内从实际OPEN组织候选续接。不能因目标函数不同而直接宣称优越性，更不能说已有研究均没有处理动作耗时。
+- **提醒**：这篇 Larsen 2025 A^SAR 与 [R4] Mugford–Gammell 2026 A^SAR 为**不同作者与不同模型**，正文引用时先写作者及年份，避免缩写歧义。
