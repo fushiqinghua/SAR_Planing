@@ -1,0 +1,113 @@
+{
+  "schema": 1,
+  "role": "seen_archive_supplementary_overall_comparison",
+  "frozen_source_commit": "645340f2e12c2c7d8e2a2bfed9be9d625cef5e8b",
+  "cohorts": {
+    "H2": {
+      "path": "outputs/eight_neighbor_h2_20261127/local_r2",
+      "seeds": [
+        3101,
+        3102,
+        3201,
+        3202,
+        3301,
+        3302,
+        4101,
+        4102,
+        4201,
+        4202,
+        4301,
+        4302
+      ]
+    },
+    "H4": {
+      "path": "outputs/second_innovation_h4_20261129/local_r1",
+      "seeds": [
+        5101,
+        5102,
+        5201,
+        5202,
+        5301,
+        5302,
+        5401,
+        5402,
+        5501,
+        5502,
+        5601,
+        5602
+      ]
+    }
+  },
+  "footprint": "heading_square",
+  "bridge_footprint": "axis_square",
+  "q": 0.78,
+  "speed_m_s": 20,
+  "outer_seconds": 30,
+  "delivery_reserve_s": 2,
+  "max_open": 100000,
+  "rss_limit_bytes": 2147483648,
+  "sample_interval_s": 0.05,
+  "process_grace_s": 60,
+  "repetitions": 3,
+  "shuffle_seed": 2026112905,
+  "main_arms": [
+    "PT",
+    "ASAR_paper",
+    "ACO_inspired_4",
+    "C0_4",
+    "C0_8",
+    "FullGated_8"
+  ],
+  "warm_arms": [
+    "ASAR_paper",
+    "ACO_inspired_4",
+    "C0_4",
+    "C0_8",
+    "FullGated_8"
+  ],
+  "pilot_seeds": [
+    5101,
+    5401
+  ],
+  "asar": {
+    "heuristic": "paper_greedy",
+    "epsilon": 1.04,
+    "prune": true,
+    "exact_dominance": false,
+    "heuristic_cache_size": 0
+  },
+  "physical": {
+    "guide_weight": 1.04,
+    "completion": "greedy",
+    "completion_every": 128,
+    "completion_max_calls": 32,
+    "objective": "J",
+    "archive": true,
+    "archive_limit": 512,
+    "archive_history_limit": 8192,
+    "pd_tolerance": 1e-8
+  },
+  "gated": {
+    "early_ratio": 0.5,
+    "lazy_policy_seconds": 29.75,
+    "band_radius": 3,
+    "roots_per_tick": 6,
+    "beam_width": 32,
+    "checkpoints_s": [
+      5,
+      18
+    ],
+    "wave_seconds": 3,
+    "growth_window_s": 2,
+    "finish_margin_s": 0.05
+  },
+  "aco": {
+    "ants": 4,
+    "evaporation": 0.3,
+    "exploration_mass": 0.01,
+    "first_seed": 7000
+  },
+  "score_tolerance": 1e-8,
+  "objective_tolerance": 1e-10,
+  "report_gain_threshold": 0.001
+}
