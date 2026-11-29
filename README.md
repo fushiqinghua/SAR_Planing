@@ -1,3 +1,11 @@
+# 第二创新点 H4：新日期外推验证（已预注册，待数据与执行器）
+
+基于 Gated 在已见 H3 样例上通过 45 次 30 秒三臂筛选，但原 Lazy 的 H3 六日期外推未通过，下一批冻结 C0、Lazy、Gated，安排 H4 六个未评分日期、12 个新粒子档案、S30 12 次、E30 108 次，总算法预算 60 分钟。**该 H4 未运行，新的 forcing 尚未取得/审计，正式 E30 执行器仍待实现。**
+
+查看：[研究计划](asar_repro/docs/second_innovation_h4/PLAN.md) · [判定与止损](asar_repro/docs/second_innovation_h4/DECISION_RULES.md) · [日期/源码注册](asar_repro/docs/second_innovation_h4/h4_date_registry.json) · [本地冻结步骤](asar_repro/docs/second_innovation_h4/LOCAL_RUNBOOK.md) · [H4 执行器交接](asar_repro/docs/second_innovation_h4/ADAPTER_SPEC.md) · [已见数据的消融](asar_repro/docs/second_innovation_h4/ABLATION_PLAN.md)。
+
+---
+
 # 第二创新点下一批：计时稳健性 P1 与新日期 H3 预注册
 
 当前新批状态：**P1 ready_for_local_validation（48 次任务，24 分钟算法预算）；P2/H3 method_and_dates_preregistered_inputs_not_ready（6 个新 forcing 日期，12 个粒子档案，预计42分钟算法预算，不含下载、漂移和审计）。**

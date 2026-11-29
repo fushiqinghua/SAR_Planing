@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "batch": "second-innovation-h4",
+  "parent_commit": "506cb5cc9f4b4bbf8a385a1516abf609dd8b5940",
+  "status": {
+    "preregistration": "prepared",
+    "code_identity_preflight": "prepared_not_executed",
+    "data_qualification": "not_run",
+    "forcing": "not_acquired",
+    "new_particles": 0,
+    "S30": 0,
+    "E30": 0,
+    "ablation": 0
+  },
+  "primary_goal": "independent real historical forcing date J transfer",
+  "core_arms": [
+    "C0",
+    "Lazy",
+    "Gated"
+  ],
+  "primary_dates": 6,
+  "seeds_per_date": 2,
+  "S30_tasks": 12,
+  "E30_tasks": 108,
+  "total_algorithm_seconds": 3600,
+  "ablation_development_separate": {
+    "cases": 5,
+    "arms": 5,
+    "repetitions": 3,
+    "formal_runs": 75,
+    "budget_seconds": 2250
+  },
+  "original_frozen_implementation_base": "506cb5cc9f4b4bbf8a385a1516abf609dd8b5940",
+  "notes": [
+    "No H4 score or forcing is represented as available.",
+    "H4 production acquisition and runner must be implemented separately before data qualification.",
+    "Algorithm methods and thresholds locked to commit source blobs.",
+    "Commit only changes H4 registration, tests, documents and README."
+  ]
+}
