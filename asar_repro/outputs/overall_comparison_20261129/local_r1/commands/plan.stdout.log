@@ -1,0 +1,28 @@
+{
+  "role": "seen_archive_supplementary_overall_comparison",
+  "stages": {
+    "pilot": 22,
+    "h4-main": 216,
+    "h2-main": 216,
+    "h4-warm": 180
+  },
+  "main_search_runs": 360,
+  "warm_search_runs": 180,
+  "formal_PT_runs": 72,
+  "outer_seconds": 30,
+  "main_arms": [
+    "PT",
+    "ASAR_paper",
+    "ACO_inspired_4",
+    "C0_4",
+    "C0_8",
+    "FullGated_8"
+  ],
+  "warm_arms": [
+    "ASAR_paper",
+    "ACO_inspired_4",
+    "C0_4",
+    "C0_8",
+    "FullGated_8"
+  ]
+}

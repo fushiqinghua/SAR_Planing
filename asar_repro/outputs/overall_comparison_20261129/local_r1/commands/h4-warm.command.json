@@ -1,0 +1,16 @@
+{
+  "executable": "C:\\Users\\35448\\.conda\\envs\\maritime-sar\\python.exe",
+  "args": [
+    "-X",
+    "utf8",
+    "scripts/run_overall_comparison.py",
+    "run",
+    "--stage",
+    "h4-warm",
+    "--out",
+    "outputs/overall_comparison_20261129/local_r1"
+  ],
+  "cwd": "E:\\毕业设计\\终稿研发\\new\\baseline\\SAR_Planing-eight-neighbor-physical-study-20261127\\asar_repro",
+  "started_utc": "2026-11-29T17:46:46.7581439Z",
+  "commit": "2d56a2fd765c2428f1cb92a1920e6afe9e005f51"
+}
