@@ -42,3 +42,14 @@ flowchart LR
 - **本章安排**：建模→贡献①→贡献②→实验与讨论（第三项留空）。
 
 正文应避免“标书提出、拟开展、首次提出八邻接、保留原 ASAR ε 证书、实时天气无前视、真实H20T性能已验证、H4全日期通过”等不被当前成果支持的措辞。
+
+
+## 第二版引言（2026-11-29 增补）
+
+- [09_prior_work_and_novelty_audit.md](09_prior_work_and_novelty_audit.md)：能力矩阵，新增 Larsen 等（2025）的近邻海上 A^SAR，与 Mugford/Gammell（2026）明确区分，避免“首次引入物理时间”的过度声称。
+- [10_diagnostic_casebook.md](10_diagnostic_casebook.md)：H2 六日期真实对照、H3 4501 OPEN/RSS 空耗、H3 4601 完整路径补全和 H4 5401 正向实例及六日期失败，共同组成“问题确实存在→机制有用→边界条件”的案例册。
+- [11_introduction_draft_v2.md](11_introduction_draft_v2.md)：**本阶段推荐优先采用的正式论文风格引言正文底稿**，补充研究现状、两个可检验科学问题、研究内容和关键负结论；原 03 为历史稿保留，不覆盖。
+- [12_figures_captions_and_claims.md](12_figures_captions_and_claims.md)：原创引言示意图与定量图的图题、数据级别、版权及使用范围。
+- [figures/](figures/)：原创 SVG 矢量图；可直接在 GitHub 预览、供论文插图精修，**概念图不可标成真实实测**。
+
+**文献修正**：07_references.md 新增 [R12] Larsen 等（2025）同名 A^SAR；02_research_positioning.md 新增第7节。历史图示、论文和冻结求解器全部保留原状。第二方法 H4 为 \`h4_no_transfer\`，不因局部正例而更改。

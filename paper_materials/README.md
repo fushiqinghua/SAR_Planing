@@ -43,3 +43,8 @@
 “请先读取当前 GitHub `fushiqinghua/SAR_Planing` 的 `paper_writing` 分支，依次阅读 `paper_materials/README.md`、`paper_materials/01_introduction/08_next_session_handoff.md` 和 `03_introduction_draft.md`。仅从现有证据撰写毕业论文规划章节引言，不追加实验、不编造第三创新点。”
 
 最后一次检查/素材建立：2026-11-29；原实验固定起点：`38d60b2030cded3334d2062201104d93dd13823d`。
+
+
+## 引言第二版补充
+
+2026-11-29 在原文件基础上新增 [引言文献差异审查](01_introduction/09_prior_work_and_novelty_audit.md)、[原始问题诊断案例册](01_introduction/10_diagnostic_casebook.md)、[正式文体第二版底稿](01_introduction/11_introduction_draft_v2.md)，以及 [矢量插图和图注](01_introduction/12_figures_captions_and_claims.md)。**优先以11为当前可修改的正文**，03仅作最初版本归档。另将 Larsen 等（2025）[R12] 海上 A^SAR 纳入相关研究，用以校准第一项创新点的学术定位。所有新增素材只涉及文字与原创示意图，不修改 \`asar_repro\` 代码、冻结测试、forcing与历史指标。
