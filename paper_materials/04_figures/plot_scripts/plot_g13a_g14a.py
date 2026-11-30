@@ -433,13 +433,46 @@ def date_label(r):
     return ("Lake " if r["site"]=="lake_ontario" else "Hudson ")+r["date"][5:]
 
 
-def build_g14(cfg,dates,lang,bold):
+def split_h4_cases(cfg,dates,seeds):
+    """Display-only partition of the full H4 results, never used for statistics."""
+    g=cfg["g14a"]
+    primary=[r for r in dates if r["batch"]=="H4" and r["pair"]=="Gated_vs_C0"]
+    require(len(primary)==6 and len({r["block_id"] for r in primary})==6,
+            "Display partition requires six complete primary dates")
+    by_block={r["block_id"]:r for r in primary}
+    pos_blocks,lim_blocks=g["positive_blocks"],g["limitation_blocks"]
+    require(len(pos_blocks)==2 and len(lim_blocks)==4
+            and set(pos_blocks).isdisjoint(lim_blocks)
+            and set(pos_blocks)|set(lim_blocks)==set(by_block),"Display partition incomplete")
+    positive=[by_block[b] for b in pos_blocks]
+    limited=[by_block[b] for b in lim_blocks]
+    require([r["date"] for r in positive]==g["positive_dates"]
+            and all(r["passes"] is True for r in positive)
+            and all(r["passes"] is False for r in limited),
+            "Selected date identities or original threshold flags changed")
+    for r in primary:
+        require(sum(d["batch"]=="H4" and d["block_id"]==r["block_id"]
+                    and d["pair"]=="Gated_vs_Lazy" for d in dates)==1,
+                "Missing Lazy comparison")
+    risk=sorted([r for r in seeds if r["batch"]=="H4" and r["pair"]=="Gated_vs_Lazy"
+                 and 100*(r["arm_Pd"]-r["baseline_Pd"])<-.5],key=lambda r:r["seed"])
+    require([r["seed"] for r in risk]==g["risk_seeds"],
+            "Seed-level Pd risk set changed")
+    close([100*(r["arm_Pd"]-r["baseline_Pd"]) for r in risk],
+          [-1.503528,-.69264],"Frozen Pd risk values changed")
+    return positive,limited,risk
+
+
+def build_g14(cfg,dates,lang,bold,selected=False):
     zh=lang=="zh";tr=lambda a,b:a if zh else b
     g=cfg["g14a"];fig=plt.figure(figsize=(g["width_mm"]/25.4,g["height_mm"]/25.4))
     h2=sorted([r for r in dates if r["batch"]=="H2" and r["pair"]=="heading_square"],
               key=lambda r:(SITES.index(r["site"]),r["date"]))
     h4=sorted([r for r in dates if r["batch"]=="H4" and r["pair"]=="Gated_vs_C0"],
               key=lambda r:(SITES.index(r["site"]),r["date"]))
+    if selected:
+        h4=[r for block in g["positive_blocks"] for r in h4 if r["block_id"]==block]
+        require(len(h4)==2,"Selected panel requires two validated dates")
     lookup={(r["batch"],r["block_id"],r["pair"]):r for r in dates}
     def panel(ax,rows,series,threshold,xlim,title,detail=False):
         ypos=np.arange(len(rows));ax.set_yticks(ypos,[date_label(r) for r in rows]);ax.invert_yaxis()
@@ -478,18 +511,93 @@ def build_g14(cfg,dates,lang,bold):
                columnspacing=1.0,handletextpad=.4,fontsize=7.4)
     fig.text(.24,.617,tr("航向覆盖：6/6 日期达到 0.5%（原 H2 筛选通过）",
                          "Heading: 6/6 dates reach 0.5% (H2 screen passed)"),fontsize=8)
-    ax=fig.add_axes([.24,.075,.70,.198])
+    ax=fig.add_axes([.24,.145,.70,.128] if selected else [.24,.075,.70,.198])
     s4=[("Gated_vs_C0",C["gated"],"o"),("Gated_vs_Lazy",C["lazy"],"s")]
-    panel(ax,h4,s4,g["h4_threshold"],(-.38,2.98),
-        tr("(c) H4 自适应求解：全部6个日期","(c) H4: all six dates"))
+    title=(tr("(c) H4 典型收益案例（事后选例）","(c) H4 selected positive cases (post hoc)")
+           if selected else tr("(c) H4 自适应求解：全部6个日期","(c) H4: all six dates"))
+    panel(ax,h4,s4,g["h4_threshold"],(-.38,2.98),title)
     handles=[Line2D([],[],marker="o",color=C["gated"],ls="none",label="Gated vs C0",ms=4),
              Line2D([],[],marker="s",color=C["lazy"],ls="none",label="Gated vs Lazy",ms=4),
              Line2D([],[],color="#AD7939",ls="--",lw=.85,label=tr("门槛 0.1%","Threshold 0.1%"))]
     fig.legend(handles=handles,loc="upper center",bbox_to_anchor=(.57,.332),frameon=False,ncol=3,
                columnspacing=1.1,handletextpad=.4,fontsize=7.4)
-    fig.text(.5,.016,tr("H4 主比较 2/6，未通过预设门槛；相对 Lazy 为 1/6，包含负收益。",
-                        "H4 primary: 2/6, screen failed; vs Lazy: 1/6, including regression."),
-             ha="center",va="bottom",fontsize=7.8)
+    if selected:
+        fig.text(.5,.045,tr("仅展示相对 C0 达标的2个日期；其余案例另图展示。",
+                            "Only the two qualifying dates vs C0; limitations shown separately."),
+                 ha="center",va="bottom",fontsize=7.8)
+        fig.text(.5,.016,tr("完整 H4：2/6 达标，未通过预设总体筛选。",
+                            "Full H4: 2/6 qualify; overall screen not passed."),
+                 ha="center",va="bottom",fontsize=7.8)
+    else:
+        fig.text(.5,.016,tr("H4 主比较 2/6，未通过预设门槛；相对 Lazy 为 1/6，包含负收益。",
+                            "H4 primary: 2/6, screen failed; vs Lazy: 1/6, including regression."),
+                 ha="center",va="bottom",fontsize=7.8)
+    return fig
+
+
+def build_h4_cases(cfg,dates,rows,risk,lang,bold,limited=False):
+    """Independent compact H4 figures for the results and limitations sections."""
+    zh=lang=="zh";tr=lambda a,b:a if zh else b
+    fig=plt.figure(figsize=(170/25.4,(127 if limited else 79)/25.4))
+    title=(tr("(a) 未达到相对 C0 改善门槛的4个日期",
+              "(a) Four dates below the primary gain threshold") if limited
+           else tr("H4 典型收益案例（事后选例）","H4 positive cases (post hoc selection)"))
+    lookup={(r["block_id"],r["pair"]):r for r in dates if r["batch"]=="H4"}
+    ax=fig.add_axes([.225,.535,.725,.292] if limited else [.225,.30,.725,.445])
+    y=np.arange(len(rows))
+    ax.set_yticks(y,[date_label(r) for r in rows])
+    ax.set_ylim(len(rows)-.5,-.5)
+    ax.set_xlim((-.19,.21) if limited else (-.22,3.0))
+    ax.axvline(0,color="#77838D",lw=.75,zorder=0)
+    ax.axvline(cfg["g14a"]["h4_threshold"]*100,color="#AD7939",ls="--",lw=.85,zorder=1)
+    for i in range(len(rows)):
+        if i%2:ax.axhspan(i-.5,i+.5,color="#F4F7F9",zorder=-2)
+    pairs=[("Gated_vs_C0",C["gated"],"o"),("Gated_vs_Lazy",C["lazy"],"s")]
+    for i,(pair,color,marker) in enumerate(pairs):
+        vals=[100*lookup[(r["block_id"],pair)]["gain"] for r in rows]
+        yy=y+(-.18 if i==0 else .18)
+        ax.scatter(vals,yy,color=color,marker=marker,s=28,zorder=3,linewidths=.5)
+        for v,j in zip(vals,yy,strict=True):
+            ax.annotate(f"{v:.4f}",(v,j),xytext=(5,0),textcoords="offset points",
+                        va="center",fontsize=8,color="black")
+    ax.set_title(title,loc="left",fontproperties=bold,fontsize=9.4,pad=6)
+    ax.set_xlabel(tr("J 相对改善 (%)","Relative J improvement (%)"),labelpad=2)
+    ax.grid(axis="x",color=C["grid"],lw=.45,zorder=-1)
+    ax.spines["top"].set_visible(False);ax.spines["right"].set_visible(False)
+    ax.tick_params(axis="y",length=0,pad=4)
+    handles=[Line2D([],[],marker="o",color=C["gated"],ls="none",label="Gated vs C0",ms=4.5),
+             Line2D([],[],marker="s",color=C["lazy"],ls="none",label="Gated vs Lazy",ms=4.5),
+             Line2D([],[],color="#AD7939",ls="--",lw=.85,label=tr("门槛 0.1%","Threshold 0.1%"))]
+    fig.legend(handles=handles,loc="upper center",bbox_to_anchor=(.58,.985),
+               frameon=False,ncol=3,columnspacing=1.4,handletextpad=.45,fontsize=8)
+    if limited:
+        bx=fig.add_axes([.225,.155,.725,.225])
+        yy=np.arange(len(risk));vals=[100*(r["arm_Pd"]-r["baseline_Pd"]) for r in risk]
+        bx.barh(yy,vals,height=.38,color=C["lazy"],edgecolor=C["lazy"],alpha=.9)
+        bx.axvline(0,color="#77838D",lw=.75)
+        bx.axvline(-.5,color="#AD7939",lw=.85,ls="--")
+        bx.set_xlim(-1.95,.15);bx.set_ylim(len(risk)-.5,-.5)
+        bx.set_yticks(yy,[f"seed {r['seed']}" for r in risk])
+        for v,y0 in zip(vals,yy,strict=True):
+            bx.annotate(f"{v:.4f}",(v,y0),xytext=(-5,0),textcoords="offset points",
+                        ha="right",va="center",fontsize=8)
+        bx.set_title(tr("(b) 相对 Lazy 的单实例终点发现概率风险",
+                        "(b) Seed-level terminal Pd risks vs Lazy"),
+                     loc="left",fontproperties=bold,fontsize=9.4,pad=5)
+        bx.set_xlabel(tr("终点 Pd 差值 (百分点)","Terminal Pd difference (percentage points)"),labelpad=2)
+        bx.grid(axis="x",color=C["grid"],lw=.45);bx.set_axisbelow(True)
+        bx.spines["top"].set_visible(False);bx.spines["right"].set_visible(False)
+        bx.tick_params(axis="y",length=0,pad=4)
+        fig.text(.5,.016,tr("完整 H4 主比较仅2/6日期达标；(b)含正例日期中的5402。",
+                            "Full H4: 2/6 primary dates qualify; (b) includes seed 5402 from a positive date."),
+                 ha="center",va="bottom",fontsize=7.5)
+    else:
+        fig.text(.5,.095,tr("完整 H4 中相对 C0 达标的2/6日期；其余4日期另图。",
+                            "Two of six H4 dates qualify vs C0; other four shown separately."),
+                 ha="center",va="bottom",fontsize=7.5)
+        fig.text(.5,.035,tr("原总体筛选未通过；本图仅用于典型收益分析。",
+                            "Overall screen not passed; selected case illustration only."),
+                 ha="center",va="bottom",fontsize=7.5)
     return fig
 
 
@@ -534,6 +642,22 @@ CAP14="""# G14a 题注草稿
 """
 
 
+CAP14_SELECTED="""# G14a 正文精选组合版题注
+
+不同历史日期下的累计未发现质量相对改善及典型收益案例。（a）H2 八邻接相对四邻接的完整六日期对比；（b）H2 其余五个较小收益日期的线性局部放大；（c）H4 中相对 C0 达到预设单日期改善门槛的两个典型案例（Lake 2025-08-19、Hudson 2025-08-22），同时列出相对 Lazy 的收益。子图(c)为事后选例，不是全体日期。完整H4相对C0仅2/6日期达到0.1%，原总体筛选未通过。其余日期和单实例风险见 G14a_H4_limitations，完整六日期见 G14a_date_level_gain。每日期由两个seed配对相对J改善的中位数计算，每seed采用三次中位J对应路线。两批实验分别评价。
+"""
+
+CAP14_POSITIVE="""# H4 典型收益案例题注
+
+H4 自适应搜索优化方法在两个典型改善日期的相对 J 收益。Lake Ontario 2025-08-19 与 Hudson Bay 2025-08-22 为完整六日期中相对 C0 达到0.1%预设单日期门槛的两个日期，属于事后选例。Lake 对 Lazy 持平，Hudson 对 Lazy 改善2.3458%。每日期为两个粒子seed配对相对改善中位数，三次重复按中位J确定代表路线。完整H4主比较仅2/6达标、总体筛选未通过；其余日期及单seed风险另图说明。该图用于解释局部收益，不代表总体性能。
+"""
+
+CAP14_LIMITATIONS="""# H4 局限性分析题注
+
+H4 自适应搜索优化方法的收益局限与终点概率权衡。（a）相对 C0 未达到0.1%预设单日期改善门槛的四个日期（Lake 07-29、10-07，Hudson 08-29、10-10），保留相对 C0 和 Lazy 的持平、微小改善及负收益；（b）完整 H4 中相对 Lazy 的终点发现概率降幅超过0.5个百分点的两个粒子实例（5402、5601），虚线为−0.5个百分点风险界限。5402 属于正向日期 Hudson 08-22，说明日期级收益不能排除单实例风险。日期级和seed级指标分开，均为同路线配对计算。完整H4主比较2/6达标，未通过预设总体筛选；全部六日期见 G14a_date_level_gain。并非真实发现事件。
+"""
+
+
 def fingerprint(path):
     data=Path(path).read_bytes()
     r={"sha256_bytes":hashlib.sha256(data).hexdigest()}
@@ -553,6 +677,12 @@ def produce(cfg,figure,args):
         cases,qa,paths=g13_data(cfg)
     else:
         seeds,dates,qa,paths=g14_data(cfg)
+        positive,limited,risk=split_h4_cases(cfg,dates,seeds)
+        qa["display_partition"]=dict(identity=cfg["g14a"]["display_identity"],
+            positive_blocks=[r["block_id"] for r in positive],
+            limitation_blocks=[r["block_id"] for r in limited],
+            risk_seeds=[dict(seed=r["seed"],delta_Pd_pp=100*(r["arm_Pd"]-r["baseline_Pd"])) for r in risk],
+            selection_after_evaluation=True,total_dates=6,primary_wins=2,all_rows_retained=True)
     print(json.dumps(qa,ensure_ascii=False,indent=2),flush=True)
     if args.check:
         print(f"PASS: {figure}; no images generated.",flush=True);return
@@ -574,11 +704,21 @@ def produce(cfg,figure,args):
                 outputs_g13(temp,cases,qa)
                 (temp/"caption.md").write_text(CAP13,encoding="utf-8")
             else:
-                fig=build_g14(cfg,dates,args.lang,bold)
-                save_figure(fig,temp,"G14a_date_level_gain",args.dpi)
-                plt.close(fig);fig=None
+                # Full companion + selected composite + standalone evidence groups.
+                for selected,stem in ((False,"G14a_date_level_gain"),(True,"G14a_selected_cases")):
+                    fig=build_g14(cfg,dates,args.lang,bold,selected=selected)
+                    save_figure(fig,temp,stem,args.dpi)
+                    plt.close(fig);fig=None
+                for is_limited,rr,stem in ((False,positive,"G14a_H4_positive"),
+                                           (True,limited,"G14a_H4_limitations")):
+                    fig=build_h4_cases(cfg,dates,rr,risk,args.lang,bold,limited=is_limited)
+                    save_figure(fig,temp,stem,args.dpi)
+                    plt.close(fig);fig=None
                 csv_out(temp/"seed_pairs.csv",seeds);csv_out(temp/"date_comparison.csv",dates)
                 (temp/"caption.md").write_text(CAP14,encoding="utf-8")
+                (temp/"caption_selected.md").write_text(CAP14_SELECTED,encoding="utf-8")
+                (temp/"caption_positive.md").write_text(CAP14_POSITIVE,encoding="utf-8")
+                (temp/"caption_limitations.md").write_text(CAP14_LIMITATIONS,encoding="utf-8")
         (temp/"qa.json").write_text(json.dumps(qa,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         paths.update([CONFIG,Path(__file__),HERE/"figure_replay.py",HERE/"figure_style.py",
                       HERE/"plot_g1_task_overview.py",HERE/"plot_g4b_probability_evolution.py",

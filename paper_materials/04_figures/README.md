@@ -20,3 +20,5 @@ G1 图件输出到 01_data_driven/G1/local_rN/；原始 PDF/SVG/PNG、caption、
 ## G13a 与 G14a 第三批数据图
 
 [G4b正式中文题注](01_data_driven/G4b/thesis_caption_zh.md) 单独归档，修正推荐版本为local_r3。后续新图统一用“不可搜索质量”。[G13a/G14a 联合生成与验收说明](01_data_driven/G13a_G14a_generation.md) 已准备；[共同配置](plot_scripts/g13a_g14a_config.json)、[绘图入口](plot_scripts/plot_g13a_g14a.py)、[测试](plot_scripts/test_g13a_g14a.py)。G13a两seed同钟四/八航迹图、G14a完整日期收益图均由冻结数据绘制，当前待本地测试和实际制图。
+
+G14a 版式更新：在完整六日期图之外，增加正文精选组合图、独立H4优势案例图（Lake 08-19、Hudson 08-22）和独立H4局限性图（其余四日期及5402/5601的Pd风险）。分区仅影响展示，不改变完整数据与原判定；各自题注及本地执行说明见 [G13a/G14a联合生成](01_data_driven/G13a_G14a_generation.md)。

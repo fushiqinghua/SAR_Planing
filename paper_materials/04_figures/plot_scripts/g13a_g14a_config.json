@@ -99,7 +99,26 @@
     "h2_status": "new_date_J_transfer_signal",
     "h4_status": "h4_no_transfer",
     "width_mm": 170,
-    "height_mm": 211
+    "height_mm": 211,
+    "positive_blocks": [
+      "lake_h4_d2",
+      "hudson_h4_d1"
+    ],
+    "positive_dates": [
+      "2025-08-19",
+      "2025-08-22"
+    ],
+    "limitation_blocks": [
+      "lake_h4_d1",
+      "lake_h4_d3",
+      "hudson_h4_d2",
+      "hudson_h4_d3"
+    ],
+    "risk_seeds": [
+      5402,
+      5601
+    ],
+    "display_identity": "posthoc_display_partition_of_all_six_dates_not_new_statistical_test"
   },
   "style": {
     "language": "zh",
