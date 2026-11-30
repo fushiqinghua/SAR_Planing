@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "figure_size_mm": [
+    170,
+    90
+  ],
+  "figures": 2,
+  "axes_per_figure": 1,
+  "tests": 4,
+  "unchanged_seed_pairs": 60,
+  "unchanged_date_pairs": 30,
+  "layout_text_boxes": {
+    "H2@96": 33,
+    "H2@150": 33,
+    "H4@96": 35,
+    "H4@150": 35
+  },
+  "numeric_artifacts_identical_to": "G14a/local_r2",
+  "provenance_sha256": "4fd7d8e1130e44abfcc127156c3dc1b5dd3725cb7b419bf2fbafcf17465be9df",
+  "visual_reviews": [
+    "PDF 96 dpi",
+    "PDF 150 dpi",
+    "SVG in Edge",
+    "PNG 600 dpi"
+  ]
+}

@@ -605,6 +605,94 @@ def build_h4_cases(cfg,dates,rows,risk,lang,bold,limited=False):
     return fig
 
 
+def build_g14_single(cfg, dates, lang, bold, batch):
+    """One compact paired comparison per experiment, with exact values by row."""
+    zh = lang == "zh"
+    tr = lambda a, b: a if zh else b
+    h2 = batch == "H2"
+    if h2:
+        series = (
+            ("heading_square", tr("航向覆盖", "Heading"), C["c0_8"], "o"),
+            ("axis_square", tr("轴对齐", "Axis-aligned"), "#8BA3B6", "s"),
+        )
+        title = tr("H2  八邻接相对四邻接", "H2  Eight- vs four-connected search")
+        conclusion = tr("航向覆盖 6/6 个日期达到 0.5% 门槛。",
+                        "Heading coverage: 6/6 dates reach the 0.5% threshold.")
+        xlim, xticks = (0, 13.5), [0, 3, 6, 9, 12]
+    else:
+        series = (
+            ("Gated_vs_C0", tr("对 C0", "vs C0"), C["gated"], "o"),
+            ("Gated_vs_Lazy", tr("对 Lazy", "vs Lazy"), C["lazy"], "s"),
+        )
+        title = tr("H4  FullGated 的日期级收益", "H4  Date-level gains of FullGated")
+        conclusion = tr("对 C0 2/6 达标，总体筛选未通过。对 Lazy 1/6 达标。",
+                        "Vs C0: 2/6 qualify, overall screen failed. Vs Lazy: 1/6.")
+        xlim, xticks = (-.25, 2.65), [-.2, 0, .5, 1, 1.5, 2, 2.5]
+
+    by_block = {(r["block_id"], r["pair"]): r for r in dates if r["batch"] == batch}
+    rows = sorted(
+        (r for r in by_block.values() if r["pair"] == series[0][0]),
+        key=lambda r: (SITES.index(r["site"]), r["date"]),
+    )
+    require([r["site"] for r in rows] == [site for site in SITES for _ in range(3)],
+            f"{batch} requires three dates per region")
+    gains = [[100 * by_block[(r["block_id"], pair)]["gain"] for r in rows]
+             for pair, *_ in series]
+    threshold = 100 * cfg["g14a"][f"{batch.lower()}_threshold"]
+    positions = np.asarray([0, 1, 2, 3.5, 4.5, 5.5])
+    fig = plt.figure(figsize=(cfg["g14a"]["width_mm"] / 25.4, 90 / 25.4))
+    left, bottom, width, height = .265, .224, .467, .516
+    ax = fig.add_axes([left, bottom, width, height])
+    ax.set(xlim=xlim, ylim=(6.06, -.55), xticks=xticks, yticks=[])
+    ax.set_axisbelow(True)
+    ax.grid(axis="x", color=C["grid"], lw=.45)
+    for spine in ("left", "top", "right"):
+        ax.spines[spine].set_visible(False)
+    ax.spines["bottom"].set_color("#8A969F")
+    ax.set_xlabel(tr("J 相对改善 (%)", "Relative J improvement (%)"), labelpad=3)
+    ax.axvline(0, color="#87939D", lw=.65)
+    gate_color = "#AD7939"
+    ax.axvline(threshold, color=gate_color, lw=.95, ls="--", zorder=2)
+    ax.annotate(tr(f"{threshold:g}% 门槛", f"{threshold:g}% threshold"),
+                (threshold, 1), xycoords=ax.get_xaxis_transform(),
+                xytext=(4, 3), textcoords="offset points", ha="left", va="bottom",
+                fontsize=7.7)
+
+    fig.text(.045, .962, title, ha="left", va="top", fontproperties=bold, fontsize=10.5)
+    header_y = .84
+    site_x, day_x = .045, .177
+    fig.text(site_x, header_y, tr("地区", "Region"), va="center", fontproperties=bold, fontsize=8)
+    fig.text(day_x, header_y, tr("日期", "Date"), va="center", fontproperties=bold, fontsize=8)
+    fig.add_artist(Line2D([.045, .962], [.785, .785], transform=fig.transFigure,
+                          color="#BDC8CF", lw=.6))
+    guide = ax.get_yaxis_transform()
+
+    def col(figure_x):
+        return (figure_x - left) / width
+
+    ax.plot([col(.045), col(.962)], [2.75, 2.75], transform=guide, clip_on=False,
+            color="#D4DFE5", lw=.65)
+    sites = (tr("安大略湖", "Lake Ontario"), tr("哈德逊湾", "Hudson Bay"))
+    for name, y in zip(sites, (1, 4.5), strict=True):
+        ax.text(col(site_x), y, name, transform=guide, va="center", fontsize=8.1)
+    for row, y in zip(rows, positions, strict=True):
+        ax.text(col(day_x), y, row["date"][5:], transform=guide, va="center", fontsize=8.2)
+
+    for x, offset, (_, label, color, marker), values in zip(
+            (.817, .933), (-.147, .147), series, gains, strict=True):
+        fig.add_artist(Line2D([x - .047], [header_y], transform=fig.transFigure,
+                              marker=marker, ms=4.3, color=color, ls="none"))
+        fig.text(x, header_y, label, ha="center", va="center", fontproperties=bold, fontsize=8)
+        ax.scatter(values, positions + offset, color=color, marker=marker, s=23,
+                   edgecolors="white", linewidths=.35, zorder=4)
+        for value, y in zip(values, positions, strict=True):
+            ax.text(col(x), y, f"{value:.4f}%", transform=guide,
+                    ha="center", va="center", fontsize=8.2)
+
+    fig.text(.045, .045, conclusion, ha="left", va="bottom", fontsize=8.2)
+    return fig
+
+
 def csv_out(path,rows):
     require(len(rows)>0,"No rows to export")
     fields=list(dict.fromkeys(k for r in rows for k in r))
@@ -662,6 +750,17 @@ H4 自适应搜索优化方法的收益局限与终点概率权衡。（a）相�
 """
 
 
+CAP14_H2_SINGLE = """# H2 六日期四／八邻接对照
+
+在固定物理模型和 C0 求解框架下，展示八邻接相对四邻接的日期级 J 改善率。航向覆盖为预注册主比较，轴对齐覆盖用于敏感性分析。右侧列出与点位对应的数值。每日期取两个粒子 seed 的相对改善中位数，种子路线按三次运行的中位 J 选定。航向覆盖 6/6 个日期达到 0.5% 门槛。数据来自历史环境重建仿真。
+"""
+
+CAP14_H4_SINGLE = """# H4 六日期 FullGated 对照
+
+展示 FullGated 分别相对 C0 与 Lazy 的日期级 J 改善率。每日期取两个粒子 seed 的相对改善中位数，种子路线按三次运行的中位 J 选定。相对 C0 有 2/6 个日期达到 0.1%，总体筛选未通过。相对 Lazy 有 1/6 个日期达到 0.1%。单实例终点发现概率风险见独立局限性图。数据来自历史环境重建仿真。
+"""
+
+
 def fingerprint(path):
     data=Path(path).read_bytes()
     r={"sha256_bytes":hashlib.sha256(data).hexdigest()}
@@ -707,6 +806,12 @@ def produce(cfg,figure,args):
                     plt.close(fig);fig=None
                 outputs_g13(temp,cases,qa)
                 (temp/"caption.md").write_text(CAP13,encoding="utf-8")
+            elif args.g14a_layout == "single":
+                for batch, caption in (("H2", CAP14_H2_SINGLE), ("H4", CAP14_H4_SINGLE)):
+                    fig = build_g14_single(cfg, dates, args.lang, bold, batch)
+                    save_figure(fig, temp, f"G14a_{batch}_single_panel", args.dpi)
+                    plt.close(fig);fig=None
+                    (temp / f"caption_{batch}_single.md").write_text(caption, encoding="utf-8")
             else:
                 # Full companion + selected composite + standalone evidence groups.
                 for selected,stem in ((False,"G14a_date_level_gain"),(True,"G14a_selected_cases")):
@@ -718,11 +823,13 @@ def produce(cfg,figure,args):
                     fig=build_h4_cases(cfg,dates,rr,risk,args.lang,bold,limited=is_limited)
                     save_figure(fig,temp,stem,args.dpi)
                     plt.close(fig);fig=None
-                csv_out(temp/"seed_pairs.csv",seeds);csv_out(temp/"date_comparison.csv",dates)
                 (temp/"caption.md").write_text(CAP14,encoding="utf-8")
                 (temp/"caption_selected.md").write_text(CAP14_SELECTED,encoding="utf-8")
                 (temp/"caption_positive.md").write_text(CAP14_POSITIVE,encoding="utf-8")
                 (temp/"caption_limitations.md").write_text(CAP14_LIMITATIONS,encoding="utf-8")
+        if figure == "G14a":
+            csv_out(temp / "seed_pairs.csv", seeds)
+            csv_out(temp / "date_comparison.csv", dates)
         (temp/"qa.json").write_text(json.dumps(qa,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         paths.update([CONFIG,Path(__file__),HERE/"figure_replay.py",HERE/"figure_style.py",
                       HERE/"plot_g1_task_overview.py",HERE/"plot_g4b_probability_evolution.py",
@@ -733,6 +840,8 @@ def produce(cfg,figure,args):
                   dependencies={k:importlib.metadata.version(k) for k in ("numpy","matplotlib","pyproj")},
                   sources={p.relative_to(REPO).as_posix():fingerprint(p) for p in sorted(paths)},
                   output_files={p.name:g1.sha(p) for p in temp.iterdir() if p.is_file()})
+        if figure == "G14a":
+            prov["layout"] = args.g14a_layout
         (temp/"provenance.json").write_text(json.dumps(prov,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         require(not dest.exists(),"Destination appeared during rendering");temp.rename(dest)
         print("Rendered",dest,flush=True)
@@ -749,6 +858,7 @@ def main():
     ap.add_argument("--lang",choices=("zh","en"),default="zh")
     ap.add_argument("--view",choices=("focus","full"),default="focus")
     ap.add_argument("--font")
+    ap.add_argument("--g14a-layout", choices=("registered", "single"), default="registered")
     ap.add_argument("--dpi",type=int,default=600)
     ap.add_argument("--version",default="local_r1")
     args=ap.parse_args()

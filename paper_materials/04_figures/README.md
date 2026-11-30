@@ -19,6 +19,6 @@ G1 图件输出到 01_data_driven/G1/local_rN/；原始 PDF/SVG/PNG、caption、
 
 ## G13a 与 G14a 第三批数据图
 
-[G4b正式中文题注](01_data_driven/G4b/thesis_caption_zh.md) 单独归档，修正推荐版本为local_r3。后续新图统一用“不可搜索质量”。[G13a/G14a 联合生成与验收说明](01_data_driven/G13a_G14a_generation.md) 已准备；[共同配置](plot_scripts/g13a_g14a_config.json)、[绘图入口](plot_scripts/plot_g13a_g14a.py)、[测试](plot_scripts/test_g13a_g14a.py)。[G13a 的 k16 与 k49 航迹图](01_data_driven/G13a/README.md) 和 [G14a 的四份跨日期图](01_data_driven/G14a/README.md) 已生成并通过数值和整栏版式检查。
+[G4b正式中文题注](01_data_driven/G4b/thesis_caption_zh.md) 单独归档，修正推荐版本为local_r3。后续新图统一用“不可搜索质量”。[G13a/G14a 联合生成与验收说明](01_data_driven/G13a_G14a_generation.md) 已准备；[共同配置](plot_scripts/g13a_g14a_config.json)、[绘图入口](plot_scripts/plot_g13a_g14a.py)、[测试](plot_scripts/test_g13a_g14a.py)。[G13a 的 k16 与 k49 航迹图](01_data_driven/G13a/README.md) 和 [G14a 正文单面板和附录图](01_data_driven/G14a/README.md) 已生成并通过数值和整栏版式检查。
 
 G14a 版式更新：在完整六日期图之外，增加正文精选组合图、独立H4优势案例图（Lake 08-19、Hudson 08-22）和独立H4局限性图（其余四日期及5402/5601的Pd风险）。分区仅影响展示，不改变完整数据与原判定；各自题注及本地执行说明见 [G13a/G14a联合生成](01_data_driven/G13a_G14a_generation.md)。
