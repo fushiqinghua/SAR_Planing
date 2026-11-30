@@ -245,8 +245,8 @@ def build_figure(cfg,d,lang):
     ex=cfg["expected"]; zh=lang=="zh"; score=d["score"]
     tr=lambda a,b:a if zh else b
     fig=plt.figure(figsize=(cfg["style"]["width_mm"]/25.4,cfg["style"]["height_mm"]/25.4))
-    ax=fig.add_axes([.086,.325,.40,.575])
-    bx=fig.add_axes([.575,.325,.40,.575])
+    ax=fig.add_axes([.086,.350,.40,.550])
+    bx=fig.add_axes([.575,.350,.40,.550])
     width=ex["d_m"]; half_x=ex["cols"]*width/2;half_y=ex["rows"]*width/2
     all_xy=[d["raw_xy"][i] for i in d["ix"]]
     all_xy.append(d["raw_xy"][d["ix"][0]:d["ix"][-1]+1,d["tracks"]].reshape(-1,2))
@@ -265,8 +265,8 @@ def build_figure(cfg,d,lang):
         a.set_xlabel(tr("东向距离 (m)","East (m)"),labelpad=2)
         a.set_ylabel(tr("北向距离 (m)","North (m)"),labelpad=2)
         a.spines["top"].set_visible(False);a.spines["right"].set_visible(False)
-    ax.set_title(tr("(a) 目标漂移预测","(a) Predicted target drift"),loc="left",pad=6)
-    bx.set_title(tr("(b) 初始概率场与规划航迹","(b) Initial mass and planned path"),loc="left",pad=6)
+    ax.set_title(tr("(a) 目标漂移预测","(a) Predicted target drift"),loc="left",pad=6,fontweight="normal")
+    bx.set_title(tr("(b) 初始概率场与规划航迹","(b) Initial mass and planned path"),loc="left",pad=6,fontweight="normal")
     for a in (ax,bx):
         a.add_patch(Rectangle((-half_x,-half_y),2*half_x,2*half_y,fill=False,
                    edgecolor=C["muted"],lw=.8,ls=(0,(4,3)),zorder=5))
@@ -317,21 +317,21 @@ def build_figure(cfg,d,lang):
                         label=tr("未执行末段","Unflown tail"))
         bx.scatter(*last["target_xy"],marker="o",s=18,facecolors="none",edgecolors=C["muted"],lw=.65,zorder=6)
     # Separate legends and a horizontal color scale, outside the data area.
-    fig.legend(handles=[*h,lkp,csp],loc="upper center",bbox_to_anchor=(.286,.266),
+    fig.legend(handles=[*h,lkp,csp],loc="upper center",bbox_to_anchor=(.286,.270),
                ncol=2,frameon=False,columnspacing=.75,handletextpad=.35,borderaxespad=0)
     handles=[line,dots,start,end]+([dashed] if dashed else [])
-    fig.legend(handles=handles,loc="upper center",bbox_to_anchor=(.775,.266),
+    fig.legend(handles=handles,loc="upper center",bbox_to_anchor=(.775,.270),
                ncol=3,frameon=False,columnspacing=.75,handletextpad=.35,borderaxespad=0)
-    ca=fig.add_axes([.62,.163,.31,.013]); cb=fig.colorbar(mesh,cax=ca,orientation="horizontal")
-    cb.locator=MaxNLocator(nbins=4);cb.update_ticks()
+    ca=fig.add_axes([.62,.186,.31,.013]); cb=fig.colorbar(mesh,cax=ca,orientation="horizontal")
+    cb.set_ticks(np.linspace(0,top,4))
     cb.ax.tick_params(labelsize=7,length=2,pad=1);cb.outline.set_linewidth(.45)
     cb.set_label(tr("CST 每格初始概率质量 (%)","CST initial mass per cell (%)"),size=7.6,labelpad=1.5)
     # North and scale are conveyed by the metric axes, no decorative basemap.
-    fig.text(.5,.968,tr("Lake Ontario  |  2025-08-12 UTC  |  PIW-2  |  500 粒子",
+    fig.text(.5,.982,tr("Lake Ontario  |  2025-08-12 UTC  |  PIW-2  |  500 粒子",
                        "Lake Ontario  |  2025-08-12 UTC  |  PIW-2  |  500 particles"),
              ha="center",va="top",fontsize=8.6,color=C["muted"])
     # Compact segmented timeline. Widths are illustrative, not proportional.
-    tx=fig.add_axes([.09,.015,.85,.112]);tx.set_xlim(0,1);tx.set_ylim(0,1);tx.axis("off")
+    tx=fig.add_axes([.09,.043,.85,.075]);tx.set_xlim(0,1);tx.set_ylim(0,1);tx.axis("off")
     pos=[.025,.57,.975]; y=.48
     tx.plot(pos[:2],[y,y],color=C["drift_end"],lw=2,solid_capstyle="round")
     tx.plot(pos[1:],[y,y],color=C["gated"],lw=2,solid_capstyle="round")
@@ -340,7 +340,8 @@ def build_figure(cfg,d,lang):
     tx.text((pos[1]+pos[2])/2,.72,tr("搜索 H = 453.74 s","Search H = 453.74 s"),ha="center",fontsize=8,color=C["gated"])
     for x,label,ha in zip(pos,["LKP 14:45:00","CST 15:45:00","H 15:52:33.740"],["left","center","right"]):
         tx.text(x,.25,label,ha=ha,va="top",fontsize=7.7)
-    tx.text(.5,.00,tr("物理时间轴（非等比例）","Physical timeline (not to scale)"),ha="center",va="bottom",fontsize=7,color=C["muted"])
+    fig.text(.5,.010,tr("物理时间轴（非等比例）","Physical timeline (not to scale)"),
+             ha="center",va="bottom",fontsize=7,color=C["muted"])
     return fig
 
 

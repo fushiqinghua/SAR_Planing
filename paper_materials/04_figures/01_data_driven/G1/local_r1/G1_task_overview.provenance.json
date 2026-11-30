@@ -1,0 +1,48 @@
+{
+  "figure": "G1",
+  "identity": "historical_environment_reconstruction_simulation",
+  "evidence_commit": "645340f2e12c2c7d8e2a2bfed9be9d625cef5e8b",
+  "local_git_head": "01d9d3b1909a236b538c64fc7436d41318c2b55b",
+  "case": {
+    "id": "lake_h2_d1_s3101",
+    "seed": 3101,
+    "lkp_utc": "2025-08-12T14:45:00.000Z",
+    "cst_utc": "2025-08-12T15:45:00.000Z",
+    "end_utc": "2025-08-12T15:52:33.740Z"
+  },
+  "run_id": "H30_e6c5b03ef7de21f7f318",
+  "language": "zh",
+  "font": "SimSun",
+  "dpi": 600,
+  "figure_mm": [
+    170,
+    119
+  ],
+  "projection": "AEQD, WGS84; centered at CSP; east/north in metres",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.2",
+    "pyproj": "3.7.2"
+  },
+  "sources": {
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs/lake_h2_d1_s3101/forcing_validation.json": "1bb15f48dab4c6fafa73bbdaa93e9b4ccb1a123858f9a625176428578e404f94",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs/lake_h2_d1_s3101/mass_audit.json": "34c8be61c0007d5551dc813c3271436cc09ecc980a632dfefb7017df6a45caa7",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs/lake_h2_d1_s3101/metadata.json": "f0ca540b4551530974fc039890c5b0fd3781c868af85c2cf47b82e8639be5553",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs/lake_h2_d1_s3101/particles.npz": "c8dd0df61e761c2efd4491a6474ae29019a5bbcbdf8ba3f028513e687c3e8c96",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs/lake_h2_d1_s3101/prepare.log": "0260a9307c186b3b46e767b61e15e2ff8329d37e77f4d9242260927189819584",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs/lake_h2_d1_s3101/request.json": "1afc1031e0ae6fdc1f9ce4fb6820bf20b48d22e0ebb7e3d3cf71af0871463c9b",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs/lake_h2_d1_s3101/manifest.json": "c03af8b404f6b97c2bdd78abf7c29acc7df47b9166642dd657045ad49f4bd223",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/runs/H30_e6c5b03ef7de21f7f318/record.json": "80374f319d48584173ec171fff00f80e3dc42c5ce79ad8e60ea2f57b60b267b3",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/runs/H30_e6c5b03ef7de21f7f318/result.json": "7300ce14b5288688cbe0c073d9743a82cb7b4b419c1a119cef4bcfd0bd1e1172",
+    "paper_materials/04_figures/plot_scripts/g1_config.json": "82e34f27bb8770f9c85ab383c2bce7933127835dfb01d152ec22c65da5bfa954",
+    "paper_materials/04_figures/plot_scripts/plot_g1_task_overview.py": "adc1054a2214bee2ad8f9095f5cb933fed1cf4d3ca090c374eb5dce6a3ba1097",
+    "paper_materials/04_figures/plot_scripts/figure_style.py": "a281a23f8a336c040f50929d5f83eaac77bbd9bed3dabd488399c060b129c269"
+  },
+  "output_files": {
+    "caption.md": "7abd64f25372021e0468e97def9febc3852e6e2f10e235ab92ab0254054e948b",
+    "G1_task_overview.pdf": "ce1ad8d775cf640c7708d37819ee17e5f6110d7c700dc568374e59743892531d",
+    "G1_task_overview.png": "19af83aeb55694034cc9c7a354c0b7783a4f54369bcf3c96bc2bbac23b52a1be",
+    "G1_task_overview.svg": "434221d6054c2c46cf0b9750e3f5f87aa04ea73134dbecb3404074eb210684fb",
+    "qa.json": "84748bdcdb7ef00c0518e7cf11bcb0c0557ed2333afbef6bfa24f3cebea22f83"
+  }
+}

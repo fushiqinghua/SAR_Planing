@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "figure": "G1",
+  "case": {
+    "base_scene": "lake_ontario",
+    "block_id": "lake_h2_d1",
+    "cst_utc": "2025-08-12T15:45:00.000Z",
+    "end_utc": "2025-08-12T15:52:33.740Z",
+    "id": "lake_h2_d1_s3101",
+    "lkp_utc": "2025-08-12T14:45:00.000Z",
+    "seed": 3101
+  },
+  "run_id": "H30_e6c5b03ef7de21f7f318",
+  "particle_sha256": "c8dd0df61e761c2efd4491a6474ae29019a5bbcbdf8ba3f028513e687c3e8c96",
+  "result_sha256": "7300ce14b5288688cbe0c073d9743a82cb7b4b419c1a119cef4bcfd0bd1e1172",
+  "primary_and_scalar_replay": "agreed",
+  "particle_observation_recurrence": "agreed",
+  "J": 14.307066616652799,
+  "Pd": 0.9491032706688,
+  "K": 49,
+  "H_s": 453.74,
+  "distance_m": 9074.800000000001,
+  "actual_end_xy": [
+    1376.9673416392275,
+    475.03265836077225
+  ],
+  "planned_end_xy": [
+    1481.6,
+    370.4
+  ],
+  "last_edge_partial": true,
+  "CST_searchable_mass": 1.0000000000000004,
+  "CST_special_mass": {
+    "land": 0.0,
+    "outside": 0.0,
+    "inactive": 0.0,
+    "unknown": 0.0
+  },
+  "native_frames": [
+    {
+      "utc": "2025-08-12T14:45:00.000000000",
+      "finite": 500,
+      "nonfinite": 0,
+      "special_mass": {
+        "land": 0.0,
+        "outside": 0.0,
+        "inactive": 0.0,
+        "unknown": 0.0
+      }
+    },
+    {
+      "utc": "2025-08-12T15:15:00.000000000",
+      "finite": 500,
+      "nonfinite": 0,
+      "special_mass": {
+        "land": 0.0,
+        "outside": 0.0,
+        "inactive": 0.0,
+        "unknown": 0.0
+      }
+    },
+    {
+      "utc": "2025-08-12T15:45:00.000000000",
+      "finite": 500,
+      "nonfinite": 0,
+      "special_mass": {
+        "land": 0.0,
+        "outside": 0.0,
+        "inactive": 0.0,
+        "unknown": 0.0
+      }
+    }
+  ],
+  "example_trajectory_ids": [
+    0,
+    55,
+    110,
+    166,
+    221,
+    277,
+    332,
+    388,
+    443,
+    499
+  ]
+}

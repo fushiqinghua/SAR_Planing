@@ -5,10 +5,10 @@
 - [图表素材清单 v2](00_figure_catalog_v2.md)：G1–G17、T1–T6，D（已有真实数据仿真）、S（原创机制示意）、P（待实验）分类。
 - [G1/G3/G7/G9 详细设计稿](01_G1_G3_G7_G9_design_briefs.md)：原文归档，保留全部构图、题注、证据来源；其中“未同步仓库”指原文生成阶段。
 - [本地生成与视觉验收说明](02_local_figure_generation.md)：本轮执行入口、统一风格、核验、输出和回传要求。
-- [plot_scripts/plot_g1_task_overview.py](plot_scripts/plot_g1_task_overview.py)：G1 真实数据绘图，已准备代码，**未在本地真实NPZ上执行**。先 --check。
+- [plot_scripts/plot_g1_task_overview.py](plot_scripts/plot_g1_task_overview.py)：G1 真实数据绘图入口，先用 `--check` 核验。
 - [plot_scripts/g1_config.json](plot_scripts/g1_config.json)、[plot_scripts/figure_style.py](plot_scripts/figure_style.py)：冻结案例和统一视觉设置。
 
 ## 进度
-G1 已有可执行入口；G3、G7、G9 已有原创矢量详细设计稿及后续绘制规范，尚无最终图件或自动渲染器。D类其他图沿用统一数据读取与审计思想逐项推进；P类等待总体对照的有效完整结果。不要将未生成图件、模拟点或设计草稿当实验结果。
+G1 已生成并通过数值和版式核验，见 [G1 成品与复跑说明](01_data_driven/G1/README.md)。G3、G7、G9 已有原创矢量详细设计稿及后续绘制规范，尚无最终图件或自动渲染器。D类其他图沿用统一数据读取与审计思想逐项推进；P类等待总体对照的有效完整结果。不要将未生成图件、模拟点或设计草稿当实验结果。
 
 G1 图件输出到 01_data_driven/G1/local_rN/；原始 PDF/SVG/PNG、caption、qa、provenance 在通过本地核验后再归档。先查看高清PNG，并按论文版芯核验缩放效果。无需为本次绘图重新运行搜索或生成粒子。
