@@ -25,4 +25,4 @@ G14a 版式更新：在完整六日期图之外，增加正文精选组合图、
 
 ## G16 与 G15a：第四批真实数据图
 
-G13a、G14a 已完成独立复核，正式题注见各目录。按用户确认的紧凑独立版式，[G16/G15a 生成说明](01_data_driven/G16_G15a_generation.md) 与 [联合绘图入口](plot_scripts/plot_g16_g15a.py)、[固定配置](plot_scripts/g16_g15a_config.json)、[测试](plot_scripts/test_g16_g15a.py) 已准备。G16 两典型实例分别出航迹和概率曲线；G15a 分开呈现门控、续接消融、固定工作量和完整H4资源。尚待本地执行；原 H4 负结论及历史结果不改。
+G13a、G14a 已完成独立复核，正式题注见各目录。按用户确认的紧凑独立版式，[G16/G15a 生成说明](01_data_driven/G16_G15a_generation.md) 与 [联合绘图入口](plot_scripts/plot_g16_g15a.py)、[固定配置](plot_scripts/g16_g15a_config.json)、[测试](plot_scripts/test_g16_g15a.py) 已准备。[G16](01_data_driven/G16/README.md) 的两组航迹和累计发现概率曲线及 [G15a](01_data_driven/G15a/README.md) 的四份独立资源与消融图已归档。完整 H4 主比较 2/6 达标，总体筛选未通过。

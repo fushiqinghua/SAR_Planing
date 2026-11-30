@@ -298,7 +298,7 @@ def route_map(cfg,data,lang,bold,view):
                      loc="left",fontproperties=bold,fontsize=9,pad=3)
         ax.spines["top"].set_visible(False);ax.spines["right"].set_visible(False)
         ax.grid(color=C["grid"],lw=.35,alpha=.5,zorder=0)
-    fig.text(.5,.985,f"Hudson Bay | {data['case']['date']} UTC | seed {data['case']['seed']} | {data['case']['stage']}",
+    fig.text(.5,.985,f"Hudson Bay | LKP {data['case']['date']} UTC | seed {data['case']['seed']} | {data['case']['stage']}",
              ha="center",va="top",fontsize=8.5)
     handles=[Line2D([],[],marker="D",mfc="white",mec=BASE_COLOR,ls="none",ms=4,label="CSP"),
         Line2D([],[],marker="x",color=BASE_COLOR,ls="none",ms=5,label=tr("仿真末点","End at H")),
@@ -309,8 +309,8 @@ def route_map(cfg,data,lang,bold,view):
     ca=fig.add_axes([.30,.126,.40,.014]);cb=fig.colorbar(mesh,cax=ca,orientation="horizontal")
     cb.locator=MaxNLocator(4);cb.update_ticks();cb.ax.tick_params(labelsize=7,pad=1,length=2)
     cb.set_label(tr("CST 初始每格概率质量 (%)","CST initial mass per cell (%)"),size=7.6,labelpad=1)
-    fig.text(.5,.007,tr(f"同一初始概率场；CST不可搜索质量 {data['qa']['CST_special_mass']*100:.1f}%，未归一化。",
-                       f"Shared initial mass; unavailable at CST {data['qa']['CST_special_mass']*100:.1f}%; not renormalized."),
+    fig.text(.5,.007,tr(f"共用 CST 初始概率场，不可搜索质量 {data['qa']['CST_special_mass']*100:.1f}% 计入总质量。",
+                       f"Shared CST initial mass, including {data['qa']['CST_special_mass']*100:.1f}% unavailable mass."),
              ha="center",va="bottom",fontsize=7)
     data["qa"]["map"]=dict(view=view,coordinates_km=True,xlim_m=list(xlim),ylim_m=list(ylim),
                              color_scale_percent=[0,vmax],background="CST_initial_unconditional_cell_mass")
@@ -325,8 +325,10 @@ def probability_curve(data,lang,bold):
         pd=100*np.clip(1-r["S"],0,1)
         ax.plot(t,pd,color=color,ls="--" if i==0 else "-",lw=1.65,
                 label=f"{r['label']}  (J={r['score']['J']:.3f}, Pd={pd[-1]:.2f}%)")
-        k=r["first"];ax.scatter(t[k],pd[k],s=28,marker="*",color=color,zorder=6)
-        ax.axvline(t[k],color=color,lw=.75,ls=":",alpha=.7)
+        k=r["first"]
+        ax.scatter(t[k],pd[k],s=36,marker="*",color=color,edgecolors="white",
+                   linewidths=.35,clip_on=False,zorder=6)
+        ax.axvline(t[k],ymax=.77,color=color,lw=.75,ls=":",alpha=.7)
     ax.set_xlim(0,t[-1]+.6);ax.set_ylim(0,max(5,100*(1-b["S"][-1]))*1.12)
     ax.set_xlabel(tr("物理搜索时间 (min)","Physical search time (min)"),labelpad=3)
     ax.set_ylabel(tr("累计发现概率 (%)","Cumulative Pd (%)"),labelpad=3)
@@ -336,7 +338,7 @@ def probability_curve(data,lang,bold):
                    f"Seed {q['seed']}  |  J gain {q['J_gain_percent']:.2f}%  |  Final Pd +{q['Pd_gain_pp']:.2f} pp"),
                  loc="left",fontproperties=bold,fontsize=9,pad=8)
     ax.legend(loc="upper left",frameon=False,fontsize=7.6)
-    note=tr(f"首次正预测收益：C0 {q['first_positive_s'][0]:.1f}s，FullGated {q['first_positive_s'][1]:.1f}s（星号）；非实际发现。",
+    note=tr(f"星号标记首次正预测收益。C0 为 {q['first_positive_s'][0]:.1f} s，FullGated 为 {q['first_positive_s'][1]:.1f} s。",
             f"First positive predicted gain: C0 {q['first_positive_s'][0]:.1f}s; FullGated {q['first_positive_s'][1]:.1f}s (stars).")
     fig.text(.5,.03,note,ha="center",va="bottom",fontsize=7.3)
     return fig

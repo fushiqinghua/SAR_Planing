@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "figure": "G16/local_r2",
+  "source_commit": "3dc2c7b5aa5de72728c20a5f89a8d79b32225885",
+  "tests": 4,
+  "replayed_states": 244,
+  "identical_data_files": [
+    "qa.json",
+    "timeline.csv",
+    "case_comparison.csv",
+    "caption.md"
+  ],
+  "NPZ_arrays_identical": true,
+  "curves_guides_clear_of_legend": true,
+  "first_positive_stars_unclipped": true,
+  "layout_text_counts": {
+    "4601_routes@96": 26,
+    "4601_pd@96": 16,
+    "5401_routes@96": 26,
+    "5401_pd@96": 18,
+    "4601_routes@150": 26,
+    "4601_pd@150": 16,
+    "5401_routes@150": 26,
+    "5401_pd@150": 18
+  },
+  "provenance_sha256": "25f5182249499c99627f4359706cf53b75e678aad84a64863c026df8aa6508a3"
+}

@@ -1,0 +1,149 @@
+{
+  "status": "passed",
+  "figure": "G16",
+  "source_checks": {
+    "asar_repro/outputs/second_innovation_h4_ablation_20261129/local_r1/reports/20261129T043849325707Z/runs.csv": "exact",
+    "asar_repro/outputs/second_innovation_h4_ablation_20261129/local_r1/reports/20261129T043849325707Z/summary.json": "exact",
+    "asar_repro/outputs/second_innovation_h4_20261129/local_r1/reports/20261129T040008278524Z/runs.csv": "exact",
+    "asar_repro/outputs/second_innovation_h4_20261129/local_r1/reports/20261129T040008278524Z/summary.json": "exact",
+    "asar_repro/outputs/second_innovation_h4_20261129/local_r1/reports/20261129T040008278524Z/survival_differences.csv": "exact",
+    "asar_repro/outputs/p2_h3_frontier_diagnostic/results/local_r1/analysis_final/fixed_work.csv": "exact",
+    "asar_repro/outputs/p2_h3_frontier_diagnostic/results/local_r1/analysis_final/capacity_4601.csv": "exact",
+    "asar_repro/outputs/p2_h3_frontier_diagnostic/results/local_r1/analysis_final/REPORT.md": "exact",
+    "asar_repro/outputs/second_innovation_h4_ablation_20261129/local_r1/protocol.json": "exact",
+    "asar_repro/outputs/second_innovation_h4_20261129/local_r1/protocol.json": "exact"
+  },
+  "cases": [
+    {
+      "seed": 4601,
+      "identity": "seen_h3_five_arm_ablation",
+      "date": "2025-10-03",
+      "run_ids": [
+        "ABL_hudson_h3_d3_s4601_r1_C0",
+        "ABL_hudson_h3_d3_s4601_r1_FullGated"
+      ],
+      "J": [
+        56.465312688000026,
+        55.196889792
+      ],
+      "Pd": [
+        0.16636651199999997,
+        0.23017550399999998
+      ],
+      "J_gain_percent": 2.246375403973615,
+      "Pd_gain_pp": 6.380899200000001,
+      "first_positive_ticks": [
+        10,
+        15
+      ],
+      "first_positive_s": [
+        463.0,
+        694.5
+      ],
+      "J_gain_by_thirds": [
+        -0.0060840000000006444,
+        0.24822720000000054,
+        1.0262796960000014
+      ],
+      "thirds_share": [
+        -0.004796507552163138,
+        0.19569750812823572,
+        0.8090989994239274
+      ],
+      "CST_special_mass": 0.0,
+      "terminal_special_mass": [
+        0.0,
+        0.0
+      ],
+      "delivered_sources": [
+        "core_solver",
+        "bounded_completion"
+      ],
+      "replayed_states": 122,
+      "map": {
+        "view": "focus",
+        "coordinates_km": true,
+        "xlim_m": [
+          -740.7999999999993,
+          36391.8
+        ],
+        "ylim_m": [
+          -33613.8,
+          3518.7999999999993
+        ],
+        "color_scale_percent": [
+          0,
+          1.6
+        ],
+        "background": "CST_initial_unconditional_cell_mass"
+      }
+    },
+    {
+      "seed": 5401,
+      "identity": "h4_independent_date_selected_seed",
+      "date": "2025-08-22",
+      "run_ids": [
+        "E30_hudson_h4_d1_s5401_r1_C0",
+        "E30_hudson_h4_d1_s5401_r1_Gated"
+      ],
+      "J": [
+        59.18898720000003,
+        56.27336592
+      ],
+      "Pd": [
+        0.03622319999999979,
+        0.17515180799999985
+      ],
+      "J_gain_percent": 4.925952306208786,
+      "Pd_gain_pp": 13.892860800000006,
+      "first_positive_ticks": [
+        20,
+        15
+      ],
+      "first_positive_s": [
+        926.0,
+        694.5
+      ],
+      "J_gain_by_thirds": [
+        0.012480000000000602,
+        0.6745752000000024,
+        2.2285660800000042
+      ],
+      "thirds_share": [
+        0.004280391313374065,
+        0.2313658514661413,
+        0.7643537572204847
+      ],
+      "CST_special_mass": 0.4240000000000003,
+      "terminal_special_mass": [
+        0.4280000000000003,
+        0.4280000000000003
+      ],
+      "delivered_sources": [
+        "S30",
+        "bounded_completion"
+      ],
+      "replayed_states": 122,
+      "map": {
+        "view": "focus",
+        "coordinates_km": true,
+        "xlim_m": [
+          -38243.8,
+          740.7999999999993
+        ],
+        "ylim_m": [
+          -28289.3,
+          10695.3
+        ],
+        "color_scale_percent": [
+          0,
+          1.2
+        ],
+        "background": "CST_initial_unconditional_cell_mass"
+      }
+    }
+  ],
+  "total_replayed_states": 244,
+  "original_H4_decision": "h4_no_transfer",
+  "selection": "posthoc mechanism cases"
+}

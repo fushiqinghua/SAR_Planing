@@ -85,4 +85,4 @@ G1 第三版经复核作为当前正式素材，凝练 [正式中文题注](04_f
 
 G4b 第三版经独立复核作为当前正式素材，[中文题注](04_figures/01_data_driven/G4b/thesis_caption_zh.md) 独立归档，原图与数据不改。已归档 [G13a 同钟航迹对照](04_figures/01_data_driven/G13a/README.md) 与 [G14a 跨日期对照](04_figures/01_data_driven/G14a/README.md)。H4 主比较保留 2/6 达标及总体筛选未通过的结论。
 
-G13a/G14a 已复核，正式中文题注独立归档。第四批 [G16/G15a 紧凑数据图说明](04_figures/01_data_driven/G16_G15a_generation.md) 已准备，采用每图单一论点、最多两面板的可复现绘图设计。待本地核验与渲染，不新增研究实验。
+G13a/G14a 已复核，正式中文题注独立归档。第四批 [G16 典型航迹与概率曲线](04_figures/01_data_driven/G16/README.md) 和 [G15a 资源及机制消融](04_figures/01_data_driven/G15a/README.md) 已通过冻结档案与整栏版式核验。
