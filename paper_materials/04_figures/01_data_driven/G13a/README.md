@@ -12,3 +12,5 @@
 [正文 PDF](local_r1/G13a_trajectory_k16.pdf) · [完整航迹 PDF](local_r1/G13a_trajectory_k49.pdf) · [题注](local_r1/caption.md) · [200 状态 CSV](local_r1/timeline.csv) · [重建质量 NPZ](local_r1/reconstructed_mass.npz) · [数值核验](local_r1/qa.json) · [来源与指纹](local_r1/provenance.json)
 
 通过 4 项专项测试、四条路线的双评分器和 200 个状态的质量与航迹前缀核验。已检查 170 mm 整栏 PDF 的 96 和 150 dpi 渲染及 SVG 浏览器渲染。PDF、SVG、600 dpi PNG 均随对应图件保存。 [测试日志及制图复核](../G13a_G14a_validation/) · [设计与复跑命令](../G13a_G14a_generation.md)
+
+复核后采用 local_r1 的 [正式中文题注](thesis_caption_zh.md)，原图及核验记录不变。

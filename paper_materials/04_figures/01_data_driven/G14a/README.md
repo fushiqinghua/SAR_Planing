@@ -29,3 +29,5 @@ H4 正例为 Lake 08-19 和 Hudson 08-22，按预设门槛在看到结果后分�
 [60 个 seed 配对 CSV](local_r3/seed_pairs.csv) · [30 个日期配对 CSV](local_r3/date_comparison.csv) · [数值核验](local_r3/qa.json) · [来源与指纹](local_r3/provenance.json) · [测试日志及制图复核](../G13a_G14a_validation/) · [设计与复跑命令](../G13a_G14a_generation.md)
 
 [首版](local_r1/) 保留。第二版把相近点的数值标签错开，增强门槛线与网格的区分。两个版本的统计数据与题注一致。四份成品在 170 mm 整栏下通过 PDF 96/150 dpi 与 SVG 浏览器检查，均提供 PDF、SVG 和 600 dpi PNG。
+
+复核后采用 [正式中文题注](thesis_caption_zh.md)，正文优先H2单面板、H4独立优势及局限性，完整H4单面板供总览；原图及核验记录不变。
