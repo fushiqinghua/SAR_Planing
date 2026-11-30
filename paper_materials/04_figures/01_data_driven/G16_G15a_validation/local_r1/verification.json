@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "source_commit": "310c400249e6be9608614dc96c0fb3b144d2cc23",
+  "tests": 4,
+  "replayed_route_states": 244,
+  "G15a_protocol_runs": {
+    "ablation": 75,
+    "H4_E30": 108,
+    "fixed_work": 45,
+    "capacity_120s_attempts": 2
+  },
+  "layout_text_counts": {
+    "G16_4601_routes@96": 26,
+    "G16_4601_pd@96": 16,
+    "G16_5401_routes@96": 26,
+    "G16_5401_pd@96": 18,
+    "G15a_4501_ablation_resources@96": 27,
+    "G15a_4601_ablation_quality@96": 31,
+    "G15a_4501_fixed_work@96": 21,
+    "G15a_H4_resources@96": 24,
+    "G16_4601_routes@150": 26,
+    "G16_4601_pd@150": 16,
+    "G16_5401_routes@150": 26,
+    "G16_5401_pd@150": 18,
+    "G15a_4501_ablation_resources@150": 27,
+    "G15a_4601_ablation_quality@150": 31,
+    "G15a_4501_fixed_work@150": 21,
+    "G15a_H4_resources@150": 24
+  },
+  "provenance_sha256": {
+    "G16": "fbdbeab5324bfcf57079a80f75e841e9ab3badfe673c3ef9b3b437bfa21b9482",
+    "G15a": "29efe01b4900053fd5ac35303939893a59703c15f78bb29afcac4872db1f60bc"
+  }
+}

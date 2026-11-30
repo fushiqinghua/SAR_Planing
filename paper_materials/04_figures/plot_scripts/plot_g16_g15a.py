@@ -276,7 +276,7 @@ def route_map(cfg,data,lang,bold,view):
     cmap=LinearSegmentedColormap.from_list("initial",["#FFFFFF","#EAF3F6","#BCD7E1","#78AAB9","#316B88"])
     norm=Normalize(0,vmax)
     for i,r in enumerate((a,b)):
-        ax=fig.add_axes([.10+i*.47,.245,.37,.62])
+        ax=fig.add_axes([.10+i*.47,.30,.36,.57])
         mesh=ax.pcolormesh(np.linspace(-hx,hx,g["cols"]+1)/1000,np.linspace(-hy,hy,g["rows"]+1)/1000,
             prior[::-1]*100,cmap=cmap,norm=norm,shading="flat",edgecolors="none",zorder=1)
         ax.set(xlim=np.asarray(xlim)/1000,ylim=np.asarray(ylim)/1000);ax.set_aspect("equal",adjustable="box")
@@ -304,9 +304,9 @@ def route_map(cfg,data,lang,bold,view):
         Line2D([],[],marker="x",color=BASE_COLOR,ls="none",ms=5,label=tr("仿真末点","End at H")),
         Line2D([],[],marker="o",mfc="white",mec=BASE_COLOR,ls="none",ms=3.5,label=tr("观测点(抽样)","Sampled observations")),
         Line2D([],[],marker="*",color="#253440",ls="none",ms=6,label=tr("首次正预测收益","First positive predicted gain"))]
-    fig.legend(handles=handles,loc="upper center",bbox_to_anchor=(.5,.18),ncol=4,frameon=False,
+    fig.legend(handles=handles,loc="upper center",bbox_to_anchor=(.5,.225),ncol=4,frameon=False,
                handletextpad=.35,columnspacing=.8,fontsize=7.1)
-    ca=fig.add_axes([.30,.085,.40,.014]);cb=fig.colorbar(mesh,cax=ca,orientation="horizontal")
+    ca=fig.add_axes([.30,.126,.40,.014]);cb=fig.colorbar(mesh,cax=ca,orientation="horizontal")
     cb.locator=MaxNLocator(4);cb.update_ticks();cb.ax.tick_params(labelsize=7,pad=1,length=2)
     cb.set_label(tr("CST 初始每格概率质量 (%)","CST initial mass per cell (%)"),size=7.6,labelpad=1)
     fig.text(.5,.007,tr(f"同一初始概率场；CST不可搜索质量 {data['qa']['CST_special_mass']*100:.1f}%，未归一化。",
@@ -353,7 +353,8 @@ def resource_figure(rows,reference,lang,bold,title,note,labels=None):
     ax.axvline(100,color="#AD7939",lw=.9,ls="--")
     ax.set_xlim(0,max(112,max(map(max,vals))*1.12));ax.set_ylim(len(rows)-.5,-.5)
     ax.set_yticks(y,[labels.get(r["method"],r["method"]) if labels else r["method"] for r in rows])
-    ax.set_xlabel(tr(f"相对 {reference} (%)","Relative to "+reference+" (%)"),labelpad=3)
+    ref_label = labels.get(reference,reference) if labels else reference
+    ax.set_xlabel(tr(f"相对 {ref_label} (%)",f"Relative to {ref_label} (%)"),labelpad=3)
     ax.grid(axis="x",color=C["grid"],lw=.45)
     ax.spines["top"].set_visible(False);ax.spines["right"].set_visible(False)
     ax.tick_params(axis="y",length=0,pad=4)
