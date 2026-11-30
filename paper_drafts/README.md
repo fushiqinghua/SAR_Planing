@@ -1,0 +1,35 @@
+# 毕业论文正文初稿
+
+本目录用于管理《面向海上落水目标搜救的无人机自主搜索任务规划与多模态检测跟踪研究》的论文正文初稿，与 `paper_materials/` 研究素材目录相互独立。
+
+## 目录组织
+
+- `chapter_03/`：第三章 面向海上落水目标搜救的无人机自适应概率航迹规划方法
+- 后续根据实际写作进度增加章节目录和小节文件。
+
+## 第三章写作进度
+
+| 小节 | 正文文件 | 状态 |
+|---|---|---|
+| 3.1 引言 | [3.1_introduction.md](chapter_03/3.1_introduction.md) | V2.0，用户复核通过 |
+| 3.2 A^SAR基础算法与问题分析 | — | 待撰写 |
+| 3.3 基于物理时间一致性建模与A*式启发式搜索的无人机概率航迹规划方法 | — | 待撰写 |
+| 3.4 面向时变目标概率场的自适应门控与受限前缀续接航迹规划方法 | — | 待撰写 |
+| 3.5 实验结果与分析 | — | 待撰写 |
+| 3.6 本章小结 | — | 待撰写 |
+
+## 正文管理约定
+
+- 每个独立写作小节使用一个 UTF-8 Markdown 文件，文件名以章节编号开头，后续修订更新原文件并通过 Git 提交记录保留版本历史。
+- 正文仅包含论文正式内容、必要公式、临时文献引用、图表题注及插图占位；写作过程说明与研究证据仍保存在研究素材目录中。
+- 暂时沿用素材文献编号 [R#]，待整篇论文定稿时统一参考文献编号和图表编号。
+- 仅在用户确认正文后更新相应文件；不修改冻结算法、实验配置及原始结果。
+
+## 研究依据与图件
+
+- [研究素材总目录](../paper_materials/README.md)
+- [引言文献索引](../paper_materials/01_introduction/07_references.md)
+- [方法素材](../paper_materials/02_methods/README.md)
+- [实验素材](../paper_materials/03_experiments/README.md)
+- [图件素材](../paper_materials/04_figures/README.md)
+- 图3-1：[G1 正式 PDF 图件](../paper_materials/04_figures/01_data_driven/G1/local_r3/G1_task_overview.pdf)，[已有图件题注与归档说明](../paper_materials/04_figures/01_data_driven/G1/thesis_caption_zh.md)。正文采用经复核的新图题。
