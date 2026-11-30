@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "figure": "G14a",
+  "report_git_blob_checks": {
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/summary.json": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/comparison.csv": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/date_comparison.csv": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/protocol.json": "exact",
+    "asar_repro/outputs/second_innovation_h4_20261129/local_r1/reports/20261129T040008278524Z/summary.json": "exact",
+    "asar_repro/outputs/second_innovation_h4_20261129/local_r1/reports/20261129T040008278524Z/date_pairs.csv": "exact",
+    "asar_repro/outputs/second_innovation_h4_20261129/local_r1/reports/20261129T040008278524Z/seed_pairs.csv": "exact",
+    "asar_repro/outputs/second_innovation_h4_20261129/local_r1/reports/20261129T040008278524Z/runs.csv": "exact",
+    "asar_repro/docs/eight_neighbor_confirmation/H2_PREREGISTRATION.md": "exact",
+    "asar_repro/docs/second_innovation_h4/DECISION_RULES.md": "line_endings_only"
+  },
+  "H2": {
+    "status": "new_date_J_transfer_signal",
+    "dates": 6,
+    "heading_wins": 6,
+    "threshold": 0.005,
+    "valid_H30": 144
+  },
+  "H4": {
+    "status": "h4_no_transfer",
+    "dates": 6,
+    "primary_wins": 2,
+    "incremental_wins": 1,
+    "threshold": 0.001,
+    "valid_E30": 108,
+    "primary_pass": false,
+    "required_primary_wins": 4,
+    "required_per_region": 2,
+    "actual_per_region": 1
+  },
+  "display_partition": {
+    "identity": "posthoc_display_partition_of_all_six_dates_not_new_statistical_test",
+    "positive_blocks": [
+      "lake_h4_d2",
+      "hudson_h4_d1"
+    ],
+    "limitation_blocks": [
+      "lake_h4_d1",
+      "lake_h4_d3",
+      "hudson_h4_d2",
+      "hudson_h4_d3"
+    ],
+    "risk_seeds": [
+      {
+        "seed": 5402,
+        "delta_Pd_pp": -1.5035280000000095
+      },
+      {
+        "seed": 5601,
+        "delta_Pd_pp": -0.6926399999999999
+      }
+    ],
+    "selection_after_evaluation": true,
+    "total_dates": 6,
+    "primary_wins": 2,
+    "all_rows_retained": true
+  }
+}
+Rendered E:\毕业设计\终稿研发\new\baseline\SAR_Planing-eight-neighbor-physical-study-20261127\paper_materials\04_figures\01_data_driven\G14a\local_r2

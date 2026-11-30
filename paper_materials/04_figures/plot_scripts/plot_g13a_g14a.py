@@ -475,10 +475,11 @@ def build_g14(cfg,dates,lang,bold,selected=False):
         require(len(h4)==2,"Selected panel requires two validated dates")
     lookup={(r["batch"],r["block_id"],r["pair"]):r for r in dates}
     def panel(ax,rows,series,threshold,xlim,title,detail=False):
+        h4_panel = rows[0]["batch"] == "H4"
         ypos=np.arange(len(rows));ax.set_yticks(ypos,[date_label(r) for r in rows]);ax.invert_yaxis()
         ax.set_xlim(*xlim);ax.set_ylim(len(rows)-.5,-.5)
         ax.axvline(0,color="#77838D",lw=.65,zorder=0)
-        ax.axvline(threshold*100,color="#AD7939",ls="--",lw=.85,zorder=1)
+        ax.axvline(threshold*100,color="#AD7939",ls="--",lw=.85,zorder=2.5)
         for i,r in enumerate(rows):
             if i%2==1:ax.axhspan(i-.5,i+.5,color="#F4F7F9",zorder=-2)
         for ii,(pair,color,marker) in enumerate(series):
@@ -488,8 +489,10 @@ def build_g14(cfg,dates,lang,bold,selected=False):
             for v,y in zip(vals,yy,strict=True):
                 # exact labels keep zeros and very small gains visible;
                 # negative values remain signed.
-                label=f"{v:.4f}" if rows[0]["batch"]=="H4" else f"{v:.2f}"
-                ax.annotate(label,(v,y),xytext=(4,0),textcoords="offset points",va="center",fontsize=7.1,color="black")
+                label = f"{v:.4f}" if h4_panel else f"{v:.2f}"
+                left = h4_panel and v <= 0.02
+                ax.annotate(label, (v,y), xytext=(-4 if left else 4,0), textcoords="offset points",
+                            ha="right" if left else "left", va="center", fontsize=7.1, color="black")
         ax.set_xlabel(tr("J 相对改善 (%)","Relative J improvement (%)"),labelpad=2)
         ax.set_title(title,loc="left",fontproperties=bold,fontsize=9,pad=6)
         ax.grid(axis="x",color=C["grid"],lw=.45,zorder=-1)
@@ -515,7 +518,7 @@ def build_g14(cfg,dates,lang,bold,selected=False):
     s4=[("Gated_vs_C0",C["gated"],"o"),("Gated_vs_Lazy",C["lazy"],"s")]
     title=(tr("(c) H4 典型收益案例（事后选例）","(c) H4 selected positive cases (post hoc)")
            if selected else tr("(c) H4 自适应求解：全部6个日期","(c) H4: all six dates"))
-    panel(ax,h4,s4,g["h4_threshold"],(-.38,2.98),title)
+    panel(ax,h4,s4,g["h4_threshold"],(-.48,2.98),title)
     handles=[Line2D([],[],marker="o",color=C["gated"],ls="none",label="Gated vs C0",ms=4),
              Line2D([],[],marker="s",color=C["lazy"],ls="none",label="Gated vs Lazy",ms=4),
              Line2D([],[],color="#AD7939",ls="--",lw=.85,label=tr("门槛 0.1%","Threshold 0.1%"))]
@@ -547,9 +550,9 @@ def build_h4_cases(cfg,dates,rows,risk,lang,bold,limited=False):
     y=np.arange(len(rows))
     ax.set_yticks(y,[date_label(r) for r in rows])
     ax.set_ylim(len(rows)-.5,-.5)
-    ax.set_xlim((-.19,.21) if limited else (-.22,3.0))
+    ax.set_xlim((-.19,.21) if limited else (-.30,3.0))
     ax.axvline(0,color="#77838D",lw=.75,zorder=0)
-    ax.axvline(cfg["g14a"]["h4_threshold"]*100,color="#AD7939",ls="--",lw=.85,zorder=1)
+    ax.axvline(cfg["g14a"]["h4_threshold"]*100,color="#AD7939",ls="--",lw=.85,zorder=2.5)
     for i in range(len(rows)):
         if i%2:ax.axhspan(i-.5,i+.5,color="#F4F7F9",zorder=-2)
     pairs=[("Gated_vs_C0",C["gated"],"o"),("Gated_vs_Lazy",C["lazy"],"s")]
@@ -558,8 +561,9 @@ def build_h4_cases(cfg,dates,rows,risk,lang,bold,limited=False):
         yy=y+(-.18 if i==0 else .18)
         ax.scatter(vals,yy,color=color,marker=marker,s=28,zorder=3,linewidths=.5)
         for v,j in zip(vals,yy,strict=True):
-            ax.annotate(f"{v:.4f}",(v,j),xytext=(5,0),textcoords="offset points",
-                        va="center",fontsize=8,color="black")
+            left = not limited and v <= 0.02
+            ax.annotate(f"{v:.4f}", (v,j), xytext=(-5 if left else 5,0), textcoords="offset points",
+                        ha="right" if left else "left", va="center", fontsize=8, color="black")
     ax.set_title(title,loc="left",fontproperties=bold,fontsize=9.4,pad=6)
     ax.set_xlabel(tr("J 相对改善 (%)","Relative J improvement (%)"),labelpad=2)
     ax.grid(axis="x",color=C["grid"],lw=.45,zorder=-1)

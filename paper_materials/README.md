@@ -83,4 +83,4 @@
 
 G1 第三版经复核作为当前正式素材，凝练 [正式中文题注](04_figures/01_data_driven/G1/thesis_caption_zh.md) 独立归档，不修改已校验输出。[G4b 图件与核验记录](04_figures/01_data_driven/G4b/README.md) 已归档，展示同一 G1 路线的四个观测阶段和全时钟未发现质量曲线。
 
-G4b 第三版经独立复核作为当前正式素材，[中文题注](04_figures/01_data_driven/G4b/thesis_caption_zh.md) 独立归档，原图与数据不改。G13a/G14a 已准备 [联合绘图及本地生成说明](04_figures/01_data_driven/G13a_G14a_generation.md)，分别提供H2同钟四/八邻接航迹和H2/H4全部日期对照；新图仍待本地执行及视觉验收，H4负结论保留。
+G4b 第三版经独立复核作为当前正式素材，[中文题注](04_figures/01_data_driven/G4b/thesis_caption_zh.md) 独立归档，原图与数据不改。已归档 [G13a 同钟航迹对照](04_figures/01_data_driven/G13a/README.md) 与 [G14a 跨日期对照](04_figures/01_data_driven/G14a/README.md)。H4 主比较保留 2/6 达标及总体筛选未通过的结论。

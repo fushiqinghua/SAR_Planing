@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "archive": "G14a/local_r2",
+  "source_commit": "db5b8702680977abe5fca89c4d203b88b9cced90",
+  "tests": 4,
+  "unchanged_files": [
+    "seed_pairs.csv",
+    "date_comparison.csv",
+    "qa.json",
+    "caption.md",
+    "caption_selected.md",
+    "caption_positive.md",
+    "caption_limitations.md"
+  ],
+  "unchanged_seed_pair_count": 60,
+  "unchanged_date_pair_count": 30,
+  "limitations_0_1_threshold_pixel_count_150dpi": 144,
+  "layout_text_counts": {
+    "G14a_date_level_gain@96": 83,
+    "G14a_selected_cases@96": 72,
+    "G14a_H4_positive@96": 18,
+    "G14a_H4_limitations@96": 38,
+    "G14a_date_level_gain@150": 83,
+    "G14a_selected_cases@150": 72,
+    "G14a_H4_positive@150": 18,
+    "G14a_H4_limitations@150": 38
+  },
+  "provenance_sha256": "9117db69642c8a1973d528f45511344539e9c8f43dfd04906ea8f9c5ecc2765e"
+}
