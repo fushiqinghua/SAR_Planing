@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "figure": "G4b",
+  "identity": "historical_environment_reconstruction_simulation",
+  "source_figure": "G1/local_r3",
+  "source_review_commit": "f9322a932b273148cca2b5ce7a8991b528230163",
+  "g1_config": "g1_config.json",
+  "selected_ticks": [
+    0,
+    5,
+    19,
+    49
+  ],
+  "expected_snapshots": [
+    {
+      "tick": 0,
+      "time_s": 0,
+      "S": 1.0000000000000004,
+      "Pd": 0,
+      "position_xy": [
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 5,
+      "time_s": 46.3,
+      "S": 0.8526736000000001,
+      "Pd": 0.14732639999999986,
+      "position_xy": [
+        740.8,
+        -185.2
+      ]
+    },
+    {
+      "tick": 19,
+      "time_s": 175.94,
+      "S": 0.26077685248000004,
+      "Pd": 0.73922314752,
+      "position_xy": [
+        695.8629447455073,
+        -140.26294474550738
+      ]
+    },
+    {
+      "tick": 49,
+      "time_s": 453.74,
+      "S": 0.05089672933119999,
+      "Pd": 0.9491032706688,
+      "position_xy": [
+        1376.9673416392275,
+        475.03265836077225
+      ]
+    }
+  ],
+  "style": {
+    "width_mm": 170,
+    "height_mm": 216,
+    "dpi": 600,
+    "language": "zh",
+    "view": "focus",
+    "tol": 1e-8
+  }
+}

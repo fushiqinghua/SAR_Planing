@@ -9,6 +9,10 @@
 - [plot_scripts/g1_config.json](plot_scripts/g1_config.json)、[plot_scripts/figure_style.py](plot_scripts/figure_style.py)：冻结案例和统一视觉设置。
 
 ## 进度
-G1 已生成并通过数值和版式核验，见 [G1 成品与复跑说明](01_data_driven/G1/README.md)。G3、G7、G9 已有原创矢量详细设计稿及后续绘制规范，尚无最终图件或自动渲染器。D类其他图沿用统一数据读取与审计思想逐项推进；P类等待总体对照的有效完整结果。不要将未生成图件、模拟点或设计草稿当实验结果。
+G1 已生成并通过数值和版式核验，见 [G1 成品与复跑说明](01_data_driven/G1/README.md) 及 [正式中文题注](01_data_driven/G1/thesis_caption_zh.md)。G4b 已准备同源真实数据绘图脚本、测试及本地说明，待本地执行与视觉验收，见 [G4b](01_data_driven/G4b/README.md)。G3、G7、G9 已有原创矢量详细设计稿及后续绘制规范，尚无最终图件或自动渲染器。D类其他图沿用统一数据读取与审计思想逐项推进；P类等待总体对照的有效完整结果。不要将未生成图件、模拟点或设计草稿当实验结果。
 
 G1 图件输出到 01_data_driven/G1/local_rN/；原始 PDF/SVG/PNG、caption、qa、provenance 在通过本地核验后再归档。先查看高清PNG，并按论文版芯核验缩放效果。无需为本次绘图重新运行搜索或生成粒子。
+
+## G4b 第二张真实数据图
+
+参见 [G4b 设计与执行说明](01_data_driven/G4b/02_G4b_generation.md)；[配置](plot_scripts/g4b_config.json)、[逐ID重建与时钟截取](plot_scripts/figure_replay.py)、[绘图入口](plot_scripts/plot_g4b_probability_evolution.py)、[专项单元测试](plot_scripts/test_g4b_replay.py)。先核验原G1数据与全部50个状态，再生成四个快照及完整未发现质量曲线。当前未生成G4b图件。
