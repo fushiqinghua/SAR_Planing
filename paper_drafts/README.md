@@ -12,11 +12,33 @@
 | 小节 | 正文文件 | 状态 |
 |---|---|---|
 | 3.1 引言 | [3.1_introduction.md](chapter_03/3.1_introduction.md) | V2.0，用户复核通过 |
-| 3.2 A^SAR基础算法与问题分析 | — | 待撰写 |
-| 3.3 基于物理时间一致性建模与A*式启发式搜索的无人机概率航迹规划方法 | — | 待撰写 |
-| 3.4 面向时变目标概率场的自适应门控与受限前缀续接航迹规划方法 | — | 待撰写 |
-| 3.5 实验结果与分析 | — | 待撰写 |
-| 3.6 本章小结 | — | 待撰写 |
+| 3.2 TAPS-SAR自适应概率航迹规划方法（总体概述） | — | 待撰写 |
+| 3.2.1 A^SAR基础算法与问题分析 | [3.2.1_asar_baseline.md](chapter_03/3.2.1_asar_baseline.md) | V2.0（精简修订稿），用户复核通过 |
+| 3.2.2 基于物理时间一致性建模与A*式启发式搜索的无人机概率航迹规划方法（TPS-SAR） | — | 待撰写 |
+| 3.2.3 面向时变目标概率场的自适应门控与受限前缀续接航迹规划方法（TAPS-SAR） | — | 待撰写 |
+| 3.3 实验结果与分析 | — | 待撰写 |
+| 3.4 本章小结 | — | 待撰写 |
+
+3.2.1仅概述基础算法及适配问题。详细概率任务建模、目标函数推导和启发式求解原理统一在3.2.2中结合TPS-SAR展开，明确继承理论与实际创新的区别。原拟置于3.2.1的离散模型与物理时间一致性模型对比图调整至3.2.2，具体图号随全文编排确定。
+
+## 正式算法命名
+
+- TPS-SAR：Time-consistent Probabilistic Search for Maritime SAR，第一项研究的物理时间一致性概率航迹规划方法。
+- TAPS-SAR：Time-consistent Adaptive Probabilistic Search for Maritime SAR，两项创新构成的完整算法。
+
+| 原实验标识 | 正式论文名称 |
+|---|---|
+| ParallelTrack | Parallel Track |
+| ASAR_paper | A^SAR（本地复现） |
+| ACO_inspired_4 | ACO-inspired |
+| C0-4 | TPS-SAR-4 |
+| C0-8 / C0（八邻接消融基线） | TPS-SAR-8 |
+| Lazy | TPS-SAR-L |
+| GateOnly | TPS-SAR-G |
+| RescueOnly | TPS-SAR-R |
+| FullGated-8 / FullGated | TAPS-SAR |
+
+论文命名不改变已有代码、原始实验标识及实验结果。动态前缀调度和限宽续接为门控选择的不同分支中的条件触发机制，并非串联执行。
 
 ## 正文管理约定
 
