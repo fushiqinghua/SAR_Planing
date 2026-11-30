@@ -1,0 +1,104 @@
+{
+  "status": "passed",
+  "figure": "G13a",
+  "source": "H2_valid_historical_reconstruction",
+  "original_budget": "H30; shared S30 separately; original H2 overshoot policy",
+  "cases": [
+    {
+      "seed": 3301,
+      "instance": "lake_h2_d3_s3301",
+      "date": "2025-09-23",
+      "gain_percent": 11.692536350877937,
+      "early_J_gain": 0.7195094025600002,
+      "total_J_gain": 0.9637822270814719,
+      "early_share": 0.7465476975424423,
+      "arms": {
+        "4": {
+          "run_id": "H30_a30d6b89254642791230",
+          "J": 8.242713113387994,
+          "Pd": 0.9946449360517863,
+          "Pd16": 0.894221328,
+          "final_xy": [
+            185.2,
+            -370.4
+          ],
+          "last_edge_partial": false,
+          "H2_recorded_overshoot_s": 0.0
+        },
+        "8": {
+          "run_id": "H30_0f375ab14bf85cd1305c",
+          "J": 7.2789308863065205,
+          "Pd": 0.9974412882949821,
+          "Pd16": 0.90077865696,
+          "final_xy": [
+            926.0,
+            -486.59762802394926
+          ],
+          "last_edge_partial": true,
+          "H2_recorded_overshoot_s": 0.1431468999999197
+        }
+      }
+    },
+    {
+      "seed": 3302,
+      "instance": "lake_h2_d3_s3302",
+      "date": "2025-09-23",
+      "gain_percent": 13.430357603658976,
+      "early_J_gain": 0.9597229449600005,
+      "total_J_gain": 1.155182241833858,
+      "early_share": 0.8307978691192788,
+      "arms": {
+        "4": {
+          "run_id": "H30_85cc020406716b25494e",
+          "J": 8.601276867856004,
+          "Pd": 0.99457121482368,
+          "Pd16": 0.85720282752,
+          "final_xy": [
+            185.2,
+            -370.4
+          ],
+          "last_edge_partial": false,
+          "H2_recorded_overshoot_s": 0.16392050000001746
+        },
+        "8": {
+          "run_id": "H30_e5410329f08f79e83ecb",
+          "J": 7.446094626022145,
+          "Pd": 0.9958191114875508,
+          "Pd16": 0.88534214496,
+          "final_xy": [
+            767.1235175149762,
+            -211.52351751497628
+          ],
+          "last_edge_partial": true,
+          "H2_recorded_overshoot_s": 0.10686910000003991
+        }
+      }
+    }
+  ],
+  "report_git_blob_checks": {
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/summary.json": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/comparison.csv": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/date_comparison.csv": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/protocol.json": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/s30_lock.json": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs_lock.json": "exact",
+    "asar_repro/docs/eight_neighbor_confirmation/H2_PREREGISTRATION.md": "exact"
+  },
+  "view": "focus",
+  "xlim_m": [
+    -175.93999999999994,
+    1101.94
+  ],
+  "ylim_m": [
+    -1003.3236708196134,
+    274.5563291803866
+  ],
+  "color_scale_percent": [
+    0,
+    2.2571999999999988
+  ],
+  "snapshot_ticks": [
+    16,
+    49
+  ]
+}

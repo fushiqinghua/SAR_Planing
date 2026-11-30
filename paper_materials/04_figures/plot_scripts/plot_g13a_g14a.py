@@ -483,13 +483,13 @@ def build_g14(cfg,dates,lang,bold,selected=False):
             if i%2==1:ax.axhspan(i-.5,i+.5,color="#F4F7F9",zorder=-2)
         for ii,(pair,color,marker) in enumerate(series):
             vals=[100*lookup[(r["batch"],r["block_id"],pair)]["gain"] for r in rows]
-            yy=ypos+(-.15 if ii==0 else .15)
+            yy=ypos+(-.21 if ii==0 else .21)
             ax.scatter(vals,yy,color=color,marker=marker,s=19,zorder=3,edgecolors=color,linewidths=.5)
             for v,y in zip(vals,yy,strict=True):
                 # exact labels keep zeros and very small gains visible;
                 # negative values remain signed.
                 label=f"{v:.4f}" if rows[0]["batch"]=="H4" else f"{v:.2f}"
-                ax.annotate(label,(v,y),xytext=(4,0),textcoords="offset points",va="center",fontsize=7.1,color=color)
+                ax.annotate(label,(v,y),xytext=(4,0),textcoords="offset points",va="center",fontsize=7.1,color="black")
         ax.set_xlabel(tr("J 相对改善 (%)","Relative J improvement (%)"),labelpad=2)
         ax.set_title(title,loc="left",fontproperties=bold,fontsize=9,pad=6)
         ax.grid(axis="x",color=C["grid"],lw=.45,zorder=-1)

@@ -1,0 +1,151 @@
+{
+  "status": "passed",
+  "figure": "G13a",
+  "source": "H2_valid_historical_reconstruction",
+  "original_budget": "H30; shared S30 separately; original H2 overshoot policy",
+  "cases": [
+    {
+      "seed": 3301,
+      "instance": "lake_h2_d3_s3301",
+      "date": "2025-09-23",
+      "gain_percent": 11.692536350877937,
+      "early_J_gain": 0.7195094025600002,
+      "total_J_gain": 0.9637822270814719,
+      "early_share": 0.7465476975424423,
+      "arms": {
+        "4": {
+          "run_id": "H30_a30d6b89254642791230",
+          "J": 8.242713113387994,
+          "Pd": 0.9946449360517863,
+          "Pd16": 0.894221328,
+          "final_xy": [
+            185.2,
+            -370.4
+          ],
+          "last_edge_partial": false,
+          "H2_recorded_overshoot_s": 0.0
+        },
+        "8": {
+          "run_id": "H30_0f375ab14bf85cd1305c",
+          "J": 7.2789308863065205,
+          "Pd": 0.9974412882949821,
+          "Pd16": 0.90077865696,
+          "final_xy": [
+            926.0,
+            -486.59762802394926
+          ],
+          "last_edge_partial": true,
+          "H2_recorded_overshoot_s": 0.1431468999999197
+        }
+      }
+    },
+    {
+      "seed": 3302,
+      "instance": "lake_h2_d3_s3302",
+      "date": "2025-09-23",
+      "gain_percent": 13.430357603658976,
+      "early_J_gain": 0.9597229449600005,
+      "total_J_gain": 1.155182241833858,
+      "early_share": 0.8307978691192788,
+      "arms": {
+        "4": {
+          "run_id": "H30_85cc020406716b25494e",
+          "J": 8.601276867856004,
+          "Pd": 0.99457121482368,
+          "Pd16": 0.85720282752,
+          "final_xy": [
+            185.2,
+            -370.4
+          ],
+          "last_edge_partial": false,
+          "H2_recorded_overshoot_s": 0.16392050000001746
+        },
+        "8": {
+          "run_id": "H30_e5410329f08f79e83ecb",
+          "J": 7.446094626022145,
+          "Pd": 0.9958191114875508,
+          "Pd16": 0.88534214496,
+          "final_xy": [
+            767.1235175149762,
+            -211.52351751497628
+          ],
+          "last_edge_partial": true,
+          "H2_recorded_overshoot_s": 0.10686910000003991
+        }
+      }
+    }
+  ],
+  "report_git_blob_checks": {
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/summary.json": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/comparison.csv": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/date_comparison.csv": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/protocol.json": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/s30_lock.json": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs_lock.json": "exact",
+    "asar_repro/docs/eight_neighbor_confirmation/H2_PREREGISTRATION.md": "exact"
+  }
+}
+PASS: G13a; no images generated.
+{
+  "status": "passed",
+  "figure": "G14a",
+  "report_git_blob_checks": {
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/summary.json": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/comparison.csv": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/date_comparison.csv": "exact",
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/protocol.json": "exact",
+    "asar_repro/outputs/second_innovation_h4_20261129/local_r1/reports/20261129T040008278524Z/summary.json": "exact",
+    "asar_repro/outputs/second_innovation_h4_20261129/local_r1/reports/20261129T040008278524Z/date_pairs.csv": "exact",
+    "asar_repro/outputs/second_innovation_h4_20261129/local_r1/reports/20261129T040008278524Z/seed_pairs.csv": "exact",
+    "asar_repro/outputs/second_innovation_h4_20261129/local_r1/reports/20261129T040008278524Z/runs.csv": "exact",
+    "asar_repro/docs/eight_neighbor_confirmation/H2_PREREGISTRATION.md": "exact",
+    "asar_repro/docs/second_innovation_h4/DECISION_RULES.md": "line_endings_only"
+  },
+  "H2": {
+    "status": "new_date_J_transfer_signal",
+    "dates": 6,
+    "heading_wins": 6,
+    "threshold": 0.005,
+    "valid_H30": 144
+  },
+  "H4": {
+    "status": "h4_no_transfer",
+    "dates": 6,
+    "primary_wins": 2,
+    "incremental_wins": 1,
+    "threshold": 0.001,
+    "valid_E30": 108,
+    "primary_pass": false,
+    "required_primary_wins": 4,
+    "required_per_region": 2,
+    "actual_per_region": 1
+  },
+  "display_partition": {
+    "identity": "posthoc_display_partition_of_all_six_dates_not_new_statistical_test",
+    "positive_blocks": [
+      "lake_h4_d2",
+      "hudson_h4_d1"
+    ],
+    "limitation_blocks": [
+      "lake_h4_d1",
+      "lake_h4_d3",
+      "hudson_h4_d2",
+      "hudson_h4_d3"
+    ],
+    "risk_seeds": [
+      {
+        "seed": 5402,
+        "delta_Pd_pp": -1.5035280000000095
+      },
+      {
+        "seed": 5601,
+        "delta_Pd_pp": -0.6926399999999999
+      }
+    ],
+    "selection_after_evaluation": true,
+    "total_dates": 6,
+    "primary_wins": 2,
+    "all_rows_retained": true
+  }
+}
+PASS: G14a; no images generated.
