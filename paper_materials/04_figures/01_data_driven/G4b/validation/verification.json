@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "study_base": "e1ce68c93c9d7e71d1ea85174d8286e898b790a7",
+  "unittest_command": "python -X utf8 -m unittest discover -s paper_materials/04_figures/plot_scripts -p test_g4b_replay.py -v",
+  "check_command": "python -X utf8 paper_materials/04_figures/plot_scripts/plot_g4b_probability_evolution.py --check",
+  "render_command": "python -X utf8 paper_materials/04_figures/plot_scripts/plot_g4b_probability_evolution.py --out paper_materials/04_figures/01_data_driven/G4b/local_r2",
+  "figure_mm": [
+    170,
+    216
+  ],
+  "png_pixels": [
+    4015,
+    5102
+  ],
+  "dpi": 600,
+  "numeric_states_verified": 50,
+  "label_and_legend_count": 20,
+  "visual_reviews": [
+    "PDF 96 dpi",
+    "PDF 150 dpi",
+    "SVG in Edge"
+  ],
+  "verified_output_manifest_sha256": "28977b391b1464d9b05902aac91c72d5118217fac5b33251a0d6fc11d6fefaf1"
+}

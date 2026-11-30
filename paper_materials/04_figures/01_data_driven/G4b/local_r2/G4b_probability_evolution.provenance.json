@@ -1,0 +1,120 @@
+{
+  "figure": "G4b",
+  "identity": "historical_environment_reconstruction_simulation",
+  "source_review_commit": "f9322a932b273148cca2b5ce7a8991b528230163",
+  "evidence_commit": "645340f2e12c2c7d8e2a2bfed9be9d625cef5e8b",
+  "local_git_head": "e1ce68c93c9d7e71d1ea85174d8286e898b790a7",
+  "case": {
+    "id": "lake_h2_d1_s3101",
+    "seed": 3101,
+    "lkp_utc": "2025-08-12T14:45:00.000Z",
+    "cst_utc": "2025-08-12T15:45:00.000Z",
+    "end_utc": "2025-08-12T15:52:33.740Z"
+  },
+  "run_id": "H30_e6c5b03ef7de21f7f318",
+  "selected_ticks": [
+    0,
+    5,
+    19,
+    49
+  ],
+  "font": "SimSun",
+  "language": "zh",
+  "view": "focus",
+  "dpi": 600,
+  "figure_mm": [
+    170,
+    216
+  ],
+  "color_scale_percent": [
+    0,
+    15.00000000000001
+  ],
+  "xlim_m": [
+    -83.34000000000003,
+    1657.54
+  ],
+  "ylim_m": [
+    -686.6029447455071,
+    1054.277055254493
+  ],
+  "projection": "AEQD WGS84 centered at CSP",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.2",
+    "pyproj": "3.7.2"
+  },
+  "sources": {
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs/lake_h2_d1_s3101/forcing_validation.json": {
+      "sha256_bytes": "1bb15f48dab4c6fafa73bbdaa93e9b4ccb1a123858f9a625176428578e404f94",
+      "sha256_lf": "1bb15f48dab4c6fafa73bbdaa93e9b4ccb1a123858f9a625176428578e404f94"
+    },
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs/lake_h2_d1_s3101/mass_audit.json": {
+      "sha256_bytes": "34c8be61c0007d5551dc813c3271436cc09ecc980a632dfefb7017df6a45caa7",
+      "sha256_lf": "34c8be61c0007d5551dc813c3271436cc09ecc980a632dfefb7017df6a45caa7"
+    },
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs/lake_h2_d1_s3101/metadata.json": {
+      "sha256_bytes": "f0ca540b4551530974fc039890c5b0fd3781c868af85c2cf47b82e8639be5553",
+      "sha256_lf": "f0ca540b4551530974fc039890c5b0fd3781c868af85c2cf47b82e8639be5553"
+    },
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs/lake_h2_d1_s3101/particles.npz": {
+      "sha256_bytes": "c8dd0df61e761c2efd4491a6474ae29019a5bbcbdf8ba3f028513e687c3e8c96"
+    },
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs/lake_h2_d1_s3101/prepare.log": {
+      "sha256_bytes": "0260a9307c186b3b46e767b61e15e2ff8329d37e77f4d9242260927189819584"
+    },
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs/lake_h2_d1_s3101/request.json": {
+      "sha256_bytes": "1afc1031e0ae6fdc1f9ce4fb6820bf20b48d22e0ebb7e3d3cf71af0871463c9b",
+      "sha256_lf": "1afc1031e0ae6fdc1f9ce4fb6820bf20b48d22e0ebb7e3d3cf71af0871463c9b"
+    },
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/inputs/lake_h2_d1_s3101/manifest.json": {
+      "sha256_bytes": "c03af8b404f6b97c2bdd78abf7c29acc7df47b9166642dd657045ad49f4bd223",
+      "sha256_lf": "c03af8b404f6b97c2bdd78abf7c29acc7df47b9166642dd657045ad49f4bd223"
+    },
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/runs/H30_e6c5b03ef7de21f7f318/record.json": {
+      "sha256_bytes": "80374f319d48584173ec171fff00f80e3dc42c5ce79ad8e60ea2f57b60b267b3",
+      "sha256_lf": "7df9ec931a03708a81c0058c870b131983b4e2a4e9b45ac7fd8f723883e0d3d6"
+    },
+    "asar_repro/outputs/eight_neighbor_h2_20261127/local_r2/runs/H30_e6c5b03ef7de21f7f318/result.json": {
+      "sha256_bytes": "7300ce14b5288688cbe0c073d9743a82cb7b4b419c1a119cef4bcfd0bd1e1172",
+      "sha256_lf": "232b97adfcc868c7270f8edd92096650068c0851bdf16a8e1f21154d18180288"
+    },
+    "paper_materials/04_figures/plot_scripts/g4b_config.json": {
+      "sha256_bytes": "0c10d78f718193e1f2434a1a889f01222824f302dcd5582a7cde8985bbb30d6a",
+      "sha256_lf": "48c2d58558e5e4a034a969b41331de250b99e33571043bb4f9dad27acd24bdfc"
+    },
+    "paper_materials/04_figures/plot_scripts/g1_config.json": {
+      "sha256_bytes": "82e34f27bb8770f9c85ab383c2bce7933127835dfb01d152ec22c65da5bfa954",
+      "sha256_lf": "e8e49c1b40cd58ec8b009c5b4d934847590deba022ee264661725e823d0ec83a"
+    },
+    "paper_materials/04_figures/plot_scripts/figure_style.py": {
+      "sha256_bytes": "a281a23f8a336c040f50929d5f83eaac77bbd9bed3dabd488399c060b129c269",
+      "sha256_lf": "75efed4e3a916a138d40dc3437b3551ef41caa6e6ad37ad678651edc72d35483"
+    },
+    "paper_materials/04_figures/plot_scripts/figure_replay.py": {
+      "sha256_bytes": "cb4d55c4c76fa451324a46d1482baa7bbe64674a46fe1652af67fed9ee120c3d",
+      "sha256_lf": "44140eaf3abb330435cbef25a456ea933082d6b9a3d59fbc1f18bdee5ba18dd7"
+    },
+    "paper_materials/04_figures/plot_scripts/test_g4b_replay.py": {
+      "sha256_bytes": "e5796ecc7772b58e90be229aaef5a53a72b4e3d1d7bd080dd69bd00e4f6a7cdb",
+      "sha256_lf": "fb0d43a803b3d95003b462edeb190bf72cea9c18d87ee2634b7b345682b0f2f1"
+    },
+    "paper_materials/04_figures/plot_scripts/plot_g1_task_overview.py": {
+      "sha256_bytes": "c16b662db541b3625c3856cebe4832cbeb38bc6575095050d2ddcc5b8132a14a",
+      "sha256_lf": "dacfc7940f65bb113c3dc6115acc275dca1fb9f639c7a0218b66d8e4e277feba"
+    },
+    "paper_materials/04_figures/plot_scripts/plot_g4b_probability_evolution.py": {
+      "sha256_bytes": "78b4a38444c81ea37b40070e9e78c6ee6c113ded46b46adedee901a16d43ee1c",
+      "sha256_lf": "15add2b99745b1f4ed41e066946c45e33b7cd88dc080d539d1d0d74525a8e13a"
+    }
+  },
+  "output_files": {
+    "caption.md": "9a4e76f49e2acb6bf0547eb09597de24f62841d0d351219b5c0d73209c0d605b",
+    "G4b_probability_evolution.pdf": "b89f37267b4efd2936e0ecd06786eb2651b5e5de7eb8dc741fb072a9bbf44ce8",
+    "G4b_probability_evolution.png": "d86935c59fc7b81fcae54aece4dba7968eb24afe58a5787fcb0c21cce35146f3",
+    "G4b_probability_evolution.svg": "10c081d2e833ed38de871206ad65a95da0b6cd7a9b09e08b5ec97dc5886f99fc",
+    "qa.json": "7c2f24a814f5e1503a20488727671cbb77b260757cb5cc54c9d73bf4fe447e2f",
+    "reconstructed_mass.npz": "9207c505b59e7c42b9077baa0333a4387fddce4fd9a24556de2f1920e4922195",
+    "timeline.csv": "af30200febd8efffd5343176fd285a1b13cd7c5c8366b5ee84553e3cc21f6128"
+  }
+}

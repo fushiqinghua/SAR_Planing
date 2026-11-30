@@ -149,7 +149,7 @@ def build(cfg,data,lang,view):
         sp=float(data["M"][k,R*Cn:].sum()*100)
         sp_label="<0.001" if 0<sp<.0005 else f"{sp:.3f}"
         title=f"({chr(97+i)})  k = {k}, t = {data['times'][k]:.2f} s"
-        subtitle=tr(f"发现概率 {data['pd'][k]*100:.2f}%   特殊质量 {sp_label}%",
+        subtitle=tr(f"累计发现概率 {data['pd'][k]*100:.2f}%   特殊质量 {sp_label}%",
                     f"Pd {data['pd'][k]*100:.2f}%   special {sp_label}%")
         ax.set_title(title+"\n"+subtitle,loc="left",fontsize=8.6,pad=3,fontweight="normal",linespacing=1.25)
         prefix=data["prefixes"][k]
@@ -175,7 +175,7 @@ def build(cfg,data,lang,view):
     fig.legend(handles=handles,loc="upper center",bbox_to_anchor=(.5,.267),
                ncol=3,frameon=False,columnspacing=1.4,handletextpad=.45,borderaxespad=0)
     ca=fig.add_axes([.235,.213,.53,.010]);cb=fig.colorbar(meshes[0],cax=ca,orientation="horizontal")
-    cb.locator=MaxNLocator(nbins=5);cb.update_ticks();cb.outline.set_linewidth(.45)
+    cb.set_ticks(np.linspace(0,vmax,4));cb.outline.set_linewidth(.45)
     cb.ax.tick_params(labelsize=7.3,length=2,pad=1)
     cb.set_label(tr("每格未发现概率质量 (%)","Undetected probability mass per cell (%)"),size=8,labelpad=1.5)
     # Complete post-observation curve; points at common clock, connecting line
@@ -201,7 +201,7 @@ def build(cfg,data,lang,view):
     note=tr("四幅图共享坐标及线性色标；特殊质量另计，未重新归一化。",
             "Common axes and linear color scale; special mass retained, no renormalization.")
     if view=="focus":
-        note=tr("统一局部视野（包含全部非零格）；特殊质量另计。",
+        note=tr("统一局部视野（包含全部非零格），特殊质量另计。",
                 "Shared focus (all nonzero cells); special mass retained separately.")
     fig.text(.5,.007,note,ha="center",va="bottom",fontsize=7.2,color=C["muted"])
     data["qa"].update(view=view,xlim_m=xlim,ylim_m=ylim,color_scale_percent=[0,vmax])

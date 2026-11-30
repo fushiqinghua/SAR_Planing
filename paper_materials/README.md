@@ -81,4 +81,4 @@
 
 [图表清单](04_figures/00_figure_catalog_v2.md) 与 [G1/G3/G7/G9 设计稿](04_figures/01_G1_G3_G7_G9_design_briefs.md) 原文归档，按真实历史仿真数据、原创原理示意、待总体实验三类组织。参照 [本地执行说明](04_figures/02_local_figure_generation.md) 先生成 G1：固定 H2 Lake 3101 的真实粒子与已保存代表路线，绘图前核对哈希与双评分器、实际航段和逐ID未发现质量。统一风格输出PDF/SVG/600dpi PNG及来源指纹，G1 已生成，并通过 [数值和版式核验](04_figures/01_data_driven/G1/README.md)。G3/G7/G9 后续按详细设计矢量制图。原研究代码、实验、其他分支不修改。
 
-G1 第三版经复核作为当前正式素材，凝练 [正式中文题注](04_figures/01_data_driven/G1/thesis_caption_zh.md) 独立归档，不修改已校验输出。下一张 G4b 已准备 [真实数据绘图及本地生成说明](04_figures/01_data_driven/G4b/02_G4b_generation.md)：同一 G1 路线的四个观测阶段、全时钟未发现质量曲线，待本地测试和实图验收。
+G1 第三版经复核作为当前正式素材，凝练 [正式中文题注](04_figures/01_data_driven/G1/thesis_caption_zh.md) 独立归档，不修改已校验输出。[G4b 图件与核验记录](04_figures/01_data_driven/G4b/README.md) 已归档，展示同一 G1 路线的四个观测阶段和全时钟未发现质量曲线。

@@ -1,3 +1,20 @@
-# G4b 概率质量及规划前缀演化
+# G4b 未发现概率质量与规划前缀演化
 
-[详细设计、生成及验收说明](02_G4b_generation.md)。复用 G1/local_r3 已通过复核的 Lake 3101 同一输入与代表路线，固定 k=0,5,19,49；下方完整S曲线。当前仅准备可执行绘图、单元测试与协议，未生成正式图件。待本地 --check 与视觉验收后归档 local_rN。无新增规划实验。
+采用 [local_r2](local_r2/) 作为论文插图。图件复用 G1 的 Lake Ontario 3101 冻结粒子和八邻接代表航迹。四幅快照采用统一局部坐标与 **0–15%** 线性色标，覆盖 50 个状态中所有具有可搜索质量的格。底部展示全部观测时钟的未发现概率质量。
+
+| 状态 | 相对 CST 时间（s） | 未发现质量 S | 累计发现概率 Pd |
+|---|---:|---:|---:|
+| k = 0 | 0.00 | 100.0000% | 0.0000% |
+| k = 5 | 46.30 | 85.2674% | 14.7326% |
+| k = 19 | 175.94 | 26.0777% | 73.9223% |
+| k = 49 | 453.74 | 5.0897% | 94.9103% |
+
+第 19 次观测位于对角航段内部，第 49 次使用仿真截断末点。终点总未发现质量中，0.4000 个百分点来自域外粒子。50 个状态通过逐粒子质量和物理航迹前缀核验，J = 14.3070666166528。
+
+- [矢量 PDF](local_r2/G4b_probability_evolution.pdf) · [可编辑 SVG](local_r2/G4b_probability_evolution.svg) · [600 dpi PNG](local_r2/G4b_probability_evolution.png)
+- [中英文题注](local_r2/caption.md) · [50 状态 CSV](local_r2/timeline.csv) · [逐粒子与格质量 NPZ](local_r2/reconstructed_mass.npz)
+- [数值核验](local_r2/qa.json) · [来源与输出指纹](local_r2/G4b_probability_evolution.provenance.json) · [测试和制图验证](validation/)
+
+170 × 216 mm 版式使用宋体。已核查 PDF 整栏 96 dpi 和 150 dpi 渲染、SVG 浏览器渲染以及 PNG 尺寸。3 项专项单测与 `--check` 均通过。[首版](local_r1/) 保留，第二版补全色标端点并明确累计发现概率，两个版本的 CSV、重建数据和数值核验一致。
+
+[详细设计与复跑命令](02_G4b_generation.md)。重绘时用 `--out` 指定新的 `local_rN` 目录。
