@@ -21,6 +21,7 @@ import plot_g1_task_overview as g1
 import numpy as np
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap, Normalize
+from matplotlib.font_manager import FontProperties, fontManager, weight_dict
 from matplotlib.lines import Line2D
 from matplotlib.patches import Polygon,Rectangle
 from matplotlib.ticker import MaxNLocator,ScalarFormatter
@@ -111,8 +112,22 @@ def limits(data,view):
     return (float(center[0]-radius),float(center[0]+radius)),(float(center[1]-radius),float(center[1]+radius))
 
 
-def build(cfg,data,lang,view):
+def heading_family(body_font, language):
+    fallbacks = (
+        ("Microsoft YaHei", "DengXian", "Noto Sans CJK SC", "Source Han Sans SC")
+        if language == "zh" else ("DejaVu Serif",)
+    )
+    bold_families = {
+        entry.name for entry in fontManager.ttflist
+        if entry.style == "normal" and weight_dict.get(entry.weight, entry.weight) >= 700
+    }
+    return next((name for name in (body_font, *fallbacks) if name in bold_families), body_font)
+
+
+def build(cfg,data,lang,view,heading_font):
     zh=lang=="zh";tr=lambda a,b:a if zh else b
+    ink = "#000000"
+    bold = FontProperties(family=heading_font, weight="bold")
     ex=data["g1_config"]["expected"];d=ex["d_m"];R,Cn=ex["rows"],ex["cols"]
     hx,hy=Cn*d/2,R*d/2
     xedges=np.linspace(-hx,hx,Cn+1);yedges=np.linspace(-hy,hy,R+1)
@@ -124,7 +139,7 @@ def build(cfg,data,lang,view):
     fig=plt.figure(figsize=(cfg["style"]["width_mm"]/25.4,cfg["style"]["height_mm"]/25.4))
     fig.text(.5,.985,tr("Lake Ontario  |  2025-08-12 UTC  |  seed 3101  |  同一八邻接航迹",
                        "Lake Ontario  |  2025-08-12 UTC  |  seed 3101  |  Same eight-connected path"),
-             ha="center",va="top",fontsize=8.6,color=C["muted"])
+             ha="center",va="top",fontsize=8.6,color=ink)
     # Fixed, equal-area axes; same position/scale across all four snapshots.
     locations=[(.105,.650),(.575,.650),(.105,.322),(.575,.322)]
     meshes=[]
@@ -135,10 +150,11 @@ def build(cfg,data,lang,view):
         ax.yaxis.set_major_locator(MaxNLocator(4,prune="both"))
         for axis in (ax.xaxis,ax.yaxis):
             formatter=ScalarFormatter(useOffset=False);formatter.set_scientific(False);axis.set_major_formatter(formatter)
+        ax.tick_params(labelcolor=ink)
         if i<2: ax.tick_params(labelbottom=False)
-        else: ax.set_xlabel(tr("东向距离 (m)","East (m)"),labelpad=2)
+        else: ax.set_xlabel(tr("东向距离 (m)","East (m)"),labelpad=2,color=ink)
         if i%2: ax.tick_params(labelleft=False)
-        else: ax.set_ylabel(tr("北向距离 (m)","North (m)"),labelpad=2)
+        else: ax.set_ylabel(tr("北向距离 (m)","North (m)"),labelpad=2,color=ink)
         ax.spines["top"].set_visible(False);ax.spines["right"].set_visible(False)
         mesh=ax.pcolormesh(xedges,yedges,data["grid"][k,::-1]*100,norm=norm,cmap=cmap,
                   shading="flat",edgecolors="#DCE5EA",linewidth=.24,zorder=1)
@@ -151,7 +167,8 @@ def build(cfg,data,lang,view):
         title=f"({chr(97+i)})  k = {k}, t = {data['times'][k]:.2f} s"
         subtitle=tr(f"累计发现概率 {data['pd'][k]*100:.2f}%   特殊质量 {sp_label}%",
                     f"Pd {data['pd'][k]*100:.2f}%   special {sp_label}%")
-        ax.set_title(title+"\n"+subtitle,loc="left",fontsize=8.6,pad=3,fontweight="normal",linespacing=1.25)
+        ax.set_title(title,loc="left",y=1,pad=12.5,fontproperties=bold,fontsize=8.6,color=ink)
+        ax.text(0,1.008,subtitle,transform=ax.transAxes,ha="left",va="bottom",fontsize=8.6,color=ink)
         prefix=data["prefixes"][k]
         if k:
             ax.plot(prefix[:,0],prefix[:,1],color="white",lw=2.4,solid_joinstyle="round",zorder=5)
@@ -173,11 +190,11 @@ def build(cfg,data,lang,view):
         Line2D([],[],color=C["gated"],ls=(0,(3,2)),lw=.9,label=tr("本次覆盖代理","Current footprint")),
     ]
     fig.legend(handles=handles,loc="upper center",bbox_to_anchor=(.5,.267),
-               ncol=3,frameon=False,columnspacing=1.4,handletextpad=.45,borderaxespad=0)
+               ncol=3,frameon=False,labelcolor=ink,columnspacing=1.4,handletextpad=.45,borderaxespad=0)
     ca=fig.add_axes([.235,.213,.53,.010]);cb=fig.colorbar(meshes[0],cax=ca,orientation="horizontal")
     cb.set_ticks(np.linspace(0,vmax,4));cb.outline.set_linewidth(.45)
-    cb.ax.tick_params(labelsize=7.3,length=2,pad=1)
-    cb.set_label(tr("每格未发现概率质量 (%)","Undetected probability mass per cell (%)"),size=8,labelpad=1.5)
+    cb.ax.tick_params(labelsize=7.3,length=2,pad=1,labelcolor=ink)
+    cb.set_label(tr("每格未发现概率质量 (%)","Undetected probability mass per cell (%)"),size=8,labelpad=1.5,color=ink)
     # Complete post-observation curve; points at common clock, connecting line
     # only a visual guide. No continuous expected-time area interpretation.
     ax=fig.add_axes([.115,.060,.785,.105])
@@ -187,15 +204,16 @@ def build(cfg,data,lang,view):
     for i,k in enumerate(ticks):
         ax.axvline(t[k],color=C["grid"],lw=.65,zorder=0)
         ax.annotate(f"{chr(97+i)}",xy=(t[k],S[k]),xytext=(0,-10 if k==0 else 5),
-                    textcoords="offset points",ha="center",fontsize=7.4,color=C["gated"])
+                    textcoords="offset points",ha="center",fontsize=7.4,color=ink)
     ax.set_xlim(-8,t[-1]+8);ax.set_ylim(0,105);ax.set_yticks([0,50,100])
     ax.xaxis.set_major_locator(MaxNLocator(5))
-    ax.set_xlabel(tr("物理搜索时间 (s)","Physical search time (s)"),labelpad=2)
-    ax.set_ylabel(tr("未发现质量 (%)","Undetected mass (%)"),labelpad=2)
+    ax.tick_params(labelcolor=ink)
+    ax.set_xlabel(tr("物理搜索时间 (s)","Physical search time (s)"),labelpad=2,color=ink)
+    ax.set_ylabel(tr("未发现质量 (%)","Undetected mass (%)"),labelpad=2,color=ink)
     ax.set_title(tr("(e) 全观测时钟的未发现质量","(e) Undetected mass on the common clock"),
-                 loc="left",fontweight="normal",fontsize=9,pad=3)
+                 loc="left",fontproperties=bold,fontsize=9,pad=3,color=ink)
     ax.text(.985,.92,f"J = {data['S'][1:].sum():.4f}",transform=ax.transAxes,
-            ha="right",va="top",fontsize=8.4,color=C["c0_8"])
+            ha="right",va="top",fontproperties=bold,fontsize=8.4,color=ink)
     ax.grid(axis="y",color=C["grid"],linewidth=.45)
     ax.spines["top"].set_visible(False);ax.spines["right"].set_visible(False)
     note=tr("四幅图共享坐标及线性色标；特殊质量另计，未重新归一化。",
@@ -203,7 +221,7 @@ def build(cfg,data,lang,view):
     if view=="focus":
         note=tr("统一局部视野（包含全部非零格），特殊质量另计。",
                 "Shared focus (all nonzero cells); special mass retained separately.")
-    fig.text(.5,.007,note,ha="center",va="bottom",fontsize=7.2,color=C["muted"])
+    fig.text(.5,.007,note,ha="center",va="bottom",fontsize=7.2,color=ink)
     data["qa"].update(view=view,xlim_m=xlim,ylim_m=ylim,color_scale_percent=[0,vmax])
     return fig
 
@@ -246,7 +264,7 @@ def fingerprint(path):
     return result
 
 
-def provenance(cfg,data,args,font,out):
+def provenance(cfg,data,args,font,heading_font,out):
     d=data["verified_g1"];src=d["src"];run=d["run"]
     paths=[src/name for name in g1.read(src/"manifest.json")["files"]]
     paths += [src/"manifest.json",run/"record.json",run/"result.json",
@@ -259,7 +277,7 @@ def provenance(cfg,data,args,font,out):
     return dict(figure="G4b",identity=cfg["identity"],source_review_commit=cfg["source_review_commit"],
         evidence_commit=data["g1_config"]["evidence_commit"],local_git_head=head,
         case=data["g1_config"]["case"],run_id=data["g1_config"]["run_id"],
-        selected_ticks=cfg["selected_ticks"],font=font,language=args.lang,view=args.view,
+        selected_ticks=cfg["selected_ticks"],font=font,heading_font=heading_font,language=args.lang,view=args.view,
         dpi=args.dpi,figure_mm=[cfg["style"]["width_mm"],cfg["style"]["height_mm"]],
         color_scale_percent=data["qa"]["color_scale_percent"],xlim_m=data["qa"]["xlim_m"],
         ylim_m=data["qa"]["ylim_m"],projection="AEQD WGS84 centered at CSP",
@@ -284,6 +302,7 @@ def main():
         print("PASS: all 50 states, full probability ledger and physical prefixes verified; no images written.")
         return
     font=configure(args.lang,args.font)
+    heading_font=heading_family(font,args.lang)
     out=args.out.resolve()
     require(ROOT.resolve() in out.parents and not out.exists(),
             "Use a new child directory of 01_data_driven/G4b")
@@ -292,7 +311,7 @@ def main():
     try:
         with warnings.catch_warnings():
             warnings.filterwarnings("error",message=r"Glyph .* missing from (font|current font)")
-            fig=build(cfg,data,args.lang,args.view);fig.canvas.draw()
+            fig=build(cfg,data,args.lang,args.view,heading_font);fig.canvas.draw()
             for ext in ("pdf","svg","png"):
                 fig.savefig(tmp/(STEM+"."+ext),dpi=args.dpi,facecolor="white")
         write_csv(tmp/"timeline.csv",data)
@@ -303,7 +322,7 @@ def main():
         (tmp/"caption.md").write_text(caption(data),encoding="utf-8")
         (tmp/"qa.json").write_text(json.dumps(data["qa"],ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         (tmp/(STEM+".provenance.json")).write_text(
-            json.dumps(provenance(cfg,data,args,font,tmp),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+            json.dumps(provenance(cfg,data,args,font,heading_font,tmp),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
         require(not out.exists(),"Output appeared during rendering")
         tmp.rename(out);print("Rendered:",out,"font:",font)
     except BaseException:

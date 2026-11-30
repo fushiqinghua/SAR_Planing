@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "plot": "local_r3",
+  "body_font": "SimSun",
+  "heading_font": "Microsoft YaHei",
+  "heading_face": "Bold",
+  "black_labels_checked": 29,
+  "layout_items_checked": 24,
+  "unchanged_numeric_states": 50,
+  "bitwise_equal_files": [
+    "timeline.csv",
+    "qa.json",
+    "caption.md"
+  ],
+  "identical_npz_arrays": true,
+  "english_full_in_memory": true,
+  "provenance_sha256": "07199055ff9634f810d31db14eec03886101d1777739e8c7e05a38af180416e7"
+}

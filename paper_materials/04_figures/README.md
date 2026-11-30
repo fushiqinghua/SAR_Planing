@@ -15,4 +15,4 @@ G1 图件输出到 01_data_driven/G1/local_rN/；原始 PDF/SVG/PNG、caption、
 
 ## G4b 第二张真实数据图
 
-参见 [G4b 设计与执行说明](01_data_driven/G4b/02_G4b_generation.md)；[配置](plot_scripts/g4b_config.json)、[逐ID重建与时钟截取](plot_scripts/figure_replay.py)、[绘图入口](plot_scripts/plot_g4b_probability_evolution.py)、[专项单元测试](plot_scripts/test_g4b_replay.py)。先核验原G1数据与全部50个状态，再生成四个快照及完整未发现质量曲线。已归档的论文图件为 [local_r2](01_data_driven/G4b/local_r2/)。
+参见 [G4b 设计与执行说明](01_data_driven/G4b/02_G4b_generation.md)；[配置](plot_scripts/g4b_config.json)、[逐ID重建与时钟截取](plot_scripts/figure_replay.py)、[绘图入口](plot_scripts/plot_g4b_probability_evolution.py)、[专项单元测试](plot_scripts/test_g4b_replay.py)。先核验原G1数据与全部50个状态，再生成四个快照及完整未发现质量曲线。已归档的论文图件为 [local_r3](01_data_driven/G4b/local_r3/)，文字统一为黑色，面板标题和 J 值加粗。
