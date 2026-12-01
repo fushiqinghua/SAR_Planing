@@ -35,7 +35,7 @@
 
 | 推荐位置 | 现有图件 | 用途与取舍 |
 |---|---|---|
-| 3.2.3方法动机 | [G15a_4501_fixed_work](../paper_materials/04_figures/01_data_driven/G15a/local_r1/G15a_4501_fixed_work.pdf) | 固定32768次有效展开的无益前沿扩张诊断，非30秒正式成绩；3.2.3精修已采用凝练的数值证据，暂不新增独立图，备选原件保留 |
+| 3.2.3方法动机 | [G15a_4501_fixed_work](../paper_materials/04_figures/01_data_driven/G15a/local_r1/G15a_4501_fixed_work.pdf) | 固定32768次有效展开的无益前沿扩张诊断，非30秒正式成绩；3.2.3学术行文精修仅阐述研究结论与方法动机，诊断数值和图件保留为实验分析或附录备选 |
 | 3.3.4机制消融 | [G15a_4501_ablation_resources](../paper_materials/04_figures/01_data_driven/G15a/local_r1/G15a_4501_ablation_resources.pdf)、[G15a_4601_ablation_quality](../paper_materials/04_figures/01_data_driven/G15a/local_r1/G15a_4601_ablation_quality.pdf) | 30秒五臂消融的资源与质量证据；与表3-5/3-6部分重复，可择优替代而非全量叠加 |
 | 3.3.3/3.3.4补充分析 | [G15a_H4_resources](../paper_materials/04_figures/01_data_driven/G15a/local_r1/G15a_H4_resources.pdf)、[G14a_H4_limitations](../paper_materials/04_figures/01_data_driven/G14a/local_r2/G14a_H4_limitations.pdf) | H4资源取舍与终点Pd风险；与完整六日期图配合，不用精选正例替代全体 |
 | 3.3.5/附录 | [G13a_trajectory_k49](../paper_materials/04_figures/01_data_driven/G13a/local_r1/G13a_trajectory_k49.pdf) | 与图3-11同两实例的完整航迹，避免正文重复 |
