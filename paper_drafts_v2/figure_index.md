@@ -1,6 +1,6 @@
 # 第三章图件接入索引
 
-本索引服务第三章第二版逐节精修。已接入的数据图沿用`paper_materials/04_figures/01_data_driven/`中的原始版本，方法图采用研究者上传至`paper_drafts_v2/figures/`的正式文件。Markdown嵌入PNG，正式排版优先采用对应矢量PDF。早期七张数据图的接入基点为`5254e009cd864d272a6683cac41acfb5618e7590`；本轮新增图3-2，已实际读取其PNG与PDF并核对分图、标签和正文对应关系，图源保持不变。
+本索引服务第三章第二版逐节精修。已接入的数据图沿用`paper_materials/04_figures/01_data_driven/`中的原始版本，方法图采用研究者上传至`paper_drafts_v2/figures/`的正式文件。Markdown嵌入PNG，正式排版优先采用对应矢量PDF。早期七张数据图的接入基点为`5254e009cd864d272a6683cac41acfb5618e7590`；图3-2已于前轮接入，该轮已实际读取其PNG与PDF并核对分图、标签和正文对应关系。本轮仅润色3.2的学术行文，继续沿用同一图源、图题及图号，正文待研究者复核。
 
 ## 已接入正文
 
@@ -23,7 +23,7 @@
 
 ## 方法图原件与正文接入状态
 
-五张核心方法图原件已上传至[figures目录](figures/)。本轮正式接入图3-2，其余图件随对应小节逐步接入。此前三张方法图的归档来源与完整性记录保留于[历史归档索引](../paper_materials/04_figures/02_schematic/formal/README.md)和[manifest](../paper_materials/04_figures/02_schematic/formal/manifest.json)；当前正文使用下表指定的已上传版本。
+五张核心方法图原件已上传至[figures目录](figures/)。图3-2已正式接入，其余图件随对应小节逐步接入。此前三张方法图的归档来源与完整性记录保留于[历史归档索引](../paper_materials/04_figures/02_schematic/formal/README.md)和[manifest](../paper_materials/04_figures/02_schematic/formal/manifest.json)；当前正文使用下表指定的已上传版本。
 
 | 最新确认图号 | 图件 | 对应正文 | 原件与接入状态 |
 |---|---|---|---|
