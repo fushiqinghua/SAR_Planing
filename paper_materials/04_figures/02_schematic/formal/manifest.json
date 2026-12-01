@@ -1,0 +1,142 @@
+{
+  "schema": "sar_thesis_formal_figure_archive_v1",
+  "source_thesis_commit": "599af61a40302aa5e0f28cc9dea661e971687318",
+  "design_guideline": "https://github.com/fushiqinghua/BOT-SORT-Plus/blob/c14cb07bd33f891e97b730c1d896af24b1c6741d/figure_design/guidelines/CURRENT.md",
+  "review_status": "USER_REVIEWED",
+  "binary_status": "BINARY_UPLOAD_PENDING",
+  "number_policy": "最新用户明确图3-4为第二项创新TAPS-SAR，旧版正文对应图3-6。此前运动/公共观测时钟的错位图不纳入本轮确认图件，后续统一图号。",
+  "figures": [
+    {
+      "id": "F32_TAPS-SAR_overview",
+      "number": "3-2",
+      "draft_number": "3-2",
+      "section": "3.2",
+      "title": "TAPS-SAR自适应概率航迹规划方法总体框架",
+      "source": "用户已复核的总体框架初版",
+      "files": [
+        {
+          "path": "paper_materials/04_figures/02_schematic/formal/F32_TAPS-SAR_overview/figure.pptx",
+          "source_name": "Fig3-2_TAPS-SAR_总体框架_可编辑.pptx",
+          "bytes": 38881,
+          "sha256": "723dfe435cb640622b3b7ad0b764d3ed28778daa839b1fc4105d577d55cb2851",
+          "git_blob": "9d896110ea65df0a482855b56965bbf7b31fc1d3",
+          "slides": 1,
+          "native_shapes": 156,
+          "pictures": 0
+        },
+        {
+          "path": "paper_materials/04_figures/02_schematic/formal/F32_TAPS-SAR_overview/figure.pdf",
+          "source_name": "Fig3-2_TAPS-SAR_总体框架_矢量版.pdf",
+          "bytes": 158306,
+          "sha256": "2d76a543df2138207e33c45c225aac14bb4e99bf1c0ef7d4fddc83faebf7de97",
+          "git_blob": "e47869c0cc58b6f984ddf3d54db9f24be13fa27f",
+          "pages": 1
+        },
+        {
+          "path": "paper_materials/04_figures/02_schematic/formal/F32_TAPS-SAR_overview/figure_600dpi.png",
+          "source_name": "Fig3-2_TAPS-SAR_总体框架_高清.png",
+          "bytes": 701900,
+          "sha256": "debfad5fb009a98126d77bb7786a93ac63d88c0a93fc9143ef3d5b13e7489f27",
+          "git_blob": "c01ce634ff689a904c18173e23a0aada477aadb3",
+          "pixels": [
+            4016,
+            2254
+          ],
+          "dpi": 600
+        }
+      ]
+    },
+    {
+      "id": "F33_TPS-SAR",
+      "number": "3-3",
+      "draft_number": "3-3",
+      "section": "3.2.2",
+      "title": "TPS-SAR概率航迹规划方法总体框架",
+      "source": "用户已复核的无字母编号、按真实数据流组织的精修版",
+      "files": [
+        {
+          "path": "paper_materials/04_figures/02_schematic/formal/F33_TPS-SAR/figure.pptx",
+          "source_name": "Fig3-3_TPS-SAR_框架图_精修版.pptx",
+          "bytes": 40008,
+          "sha256": "7d2b73d60fed750c3d8a83635202b2a10760098f466bdd655b07b4c4dbe4787c",
+          "git_blob": "5c9ee3db4480c8c72b37c351020de9783e44d5c9",
+          "slides": 1,
+          "native_shapes": 176,
+          "pictures": 0
+        },
+        {
+          "path": "paper_materials/04_figures/02_schematic/formal/F33_TPS-SAR/figure.pdf",
+          "source_name": "Fig3-3_TPS-SAR_框架图_精修版.pdf",
+          "bytes": 190474,
+          "sha256": "2bf4c4005155a968f591bfd2e0f9e63e86f452dfe25f317b5eec3c7c53c15e84",
+          "git_blob": "1cdf33fc15f54592900af32de1f465d0319cf2d8",
+          "pages": 1
+        },
+        {
+          "path": "paper_materials/04_figures/02_schematic/formal/F33_TPS-SAR/figure_600dpi.png",
+          "source_name": "Fig3-3_TPS-SAR_框架图_精修版_600dpi.png",
+          "bytes": 791156,
+          "sha256": "16cd196d3f098f78f0db50a2f19c0f16c501cd85540fd307eb610ddff2b2ad41",
+          "git_blob": "4a400669d6e34e165bc3aaa045d9f641fd7d4e2b",
+          "pixels": [
+            4252,
+            2646
+          ],
+          "dpi": 600
+        }
+      ]
+    },
+    {
+      "id": "F34_TAPS-SAR_adaptive",
+      "number": "3-4",
+      "draft_number": "3-6",
+      "section": "3.2.3",
+      "title": "TAPS-SAR发现收益时序感知与自适应航迹优化框架",
+      "source": "用户已复核并重新上传的布局修复版；PPTX/PDF与此前交付文件逐字节一致",
+      "files": [
+        {
+          "path": "paper_materials/04_figures/02_schematic/formal/F34_TAPS-SAR_adaptive/figure.pptx",
+          "source_name": "Fig3-4_TAPS-SAR_自适应航迹优化框架_布局修复版(1).pptx",
+          "bytes": 35370,
+          "sha256": "05d25775a895059cd558ca10421ec8808ce19d03054f700df8f25cad6dcd6455",
+          "git_blob": "79aad26ada5df6af4825077291034ed97b8ae0e1",
+          "slides": 1,
+          "native_shapes": 185,
+          "pictures": 0
+        },
+        {
+          "path": "paper_materials/04_figures/02_schematic/formal/F34_TAPS-SAR_adaptive/figure.pdf",
+          "source_name": "Fig3-4_TAPS-SAR_自适应航迹优化框架_布局修复版(1).pdf",
+          "bytes": 185518,
+          "sha256": "b5752550692417dcd3932ec19a0cfefb255da8ecd0802305d3cc9d469869bedb",
+          "git_blob": "c462d3f1c04c876d1d4f221e9ed90137bc82c893",
+          "pages": 1
+        },
+        {
+          "path": "paper_materials/04_figures/02_schematic/formal/F34_TAPS-SAR_adaptive/figure_600dpi.png",
+          "source_name": "Fig3-4_TAPS-SAR_自适应航迹优化框架_布局修复版_600dpi.png",
+          "bytes": 763329,
+          "sha256": "0291b164d49cd581d1095b79a9933b1cc62a66d19652039a8876bd26f88df842",
+          "git_blob": "b67b7e8c8d7587b90e58e7c67d7c31523dea7c95",
+          "pixels": [
+            4020,
+            2238
+          ],
+          "dpi": 600
+        },
+        {
+          "path": "paper_materials/04_figures/02_schematic/formal/F34_TAPS-SAR_adaptive/uploaded_preview.webp",
+          "source_name": "Fig3-4_TAPS-SAR_自适应航迹优化框架_布局修复版_600dpi.webp",
+          "bytes": 148528,
+          "sha256": "d9741f399de16c48009cd6ef3ff8182d9db412a5d8f34a6e469da22b8ef06e43",
+          "git_blob": "3dbb9545a0ce0784913176716d8f64d46aea8f55",
+          "pixels": [
+            2047,
+            1140
+          ],
+          "dpi": null
+        }
+      ]
+    }
+  ]
+}
