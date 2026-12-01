@@ -12,15 +12,15 @@
 
 | 章节 | 当前状态 |
 |---|---|
-| 3.1 引言 | [原稿图件接入版](chapter_03/3.1_introduction.md)，待方法、实验定型后统一凝练 |
-| 3.2 总体概述 | 待撰写，突出两项研究递进关系 |
+| 3.1 引言 | [第二版引言](chapter_03/3.1_introduction.md)，待人工复核 |
+| 3.2 总体概述 | [完整方法总体概述](chapter_03/3.2_overall_framework.md)，待人工复核 |
 | 3.2.1 A^SAR基础算法与问题分析 | [第二版衔接精修稿](chapter_03/3.2.1_asar_baseline.md)，待人工复核 |
 | 3.2.2 TPS-SAR | [第二版贡献导向精修稿](chapter_03/3.2.2_tps_sar.md)，待人工复核 |
 | 3.2.3 TAPS-SAR | [第二版学术行文精修稿](chapter_03/3.2.3_taps_sar.md)，待人工复核 |
-| 3.3 实验结果与分析 | [完整第二版实验正文](chapter_03/3.3_experiments.md)，3.3.1—3.3.5均已精修，待人工复核 |
-| 3.4 本章小结 | 待统一撰写 |
+| 3.3 实验结果与分析 | [完整第二版实验正文](chapter_03/3.3_experiments.md)，3.3.1—3.3.5已由研究者复核通过 |
+| 3.4 本章小结 | [第二版本章小结](chapter_03/3.4_summary.md)，待人工复核 |
 
-本轮保留TPS-SAR的式(3-1)～(3-19)、截断发现时间期望推导、算法3-1与原图号3-3～3-5，避免提前修改尚未精修的后续小节交叉引用。总体框架图及多方向/观测时钟耦合示意图仍待正式绘制归档；实际历史环境仿真图3-5引用已复核G4b原件。本轮另将已有图件直接接入3.1、3.3.3及3.3.5的原稿工作副本，仅修改插图及必要图文衔接，不视为这些小节已经完成精修。统一图件版本、原件路径、适用证据及备选图见[第三章图件接入索引](figure_index.md)。细节取舍、原文映射、参数及图件核查见 [复核清单](review_notes.md)。
+本轮保留TPS-SAR的式(3-1)～(3-19)、截断发现时间期望推导、算法3-1与原图号3-3～3-5，避免提前修改尚未精修的后续小节交叉引用。总体框架图及多方向/观测时钟耦合示意图仍待正式绘制归档；实际历史环境仿真图3-5引用已复核G4b原件。3.1、3.3.3及3.3.5已在图件接入后完成正文精修。统一图件版本、原件路径、适用证据及备选图见[第三章图件接入索引](figure_index.md)。细节取舍、原文映射、参数及图件核查见 [复核清单](review_notes.md)。
 
 研究依据：[完整方法素材](../paper_materials/02_methods/01_methods_materials_v2.md)、[两项贡献定位](../paper_materials/01_introduction/12_contribution_framework.md)、[方法证据索引](../paper_materials/02_methods/02_method_evidence_index.md)、[实验素材](../paper_materials/03_experiments/01_experiment_materials_v1.md)。
 
@@ -38,3 +38,22 @@
 - [3.3.3 核心改进消融](chapter_03/3.3.3_core_ablation.md)
 - [3.3.4 自适应机制消融](chapter_03/3.3.4_mechanism_ablation.md)
 - [3.3.5 航迹可视化及实验结果讨论](chapter_03/3.3.5_trajectory_visualization.md)
+
+## 全章首尾衔接与合稿状态
+
+第二版全部正文已写成。3.1、3.2总体概述及3.4依据已形成的两项核心方法和研究者复核通过的实验结果统一撰写；重点介绍研究贡献、方法体系与已验证效果，不重复3.3末尾的适用边界讨论。图3-2保留正式总体框架图的位置，3.1继续引用原G1图件。已确认的3.2.1—3.2.3及3.3正文保持不变。正式机制图、引用编号与全章PDF排版仍待后续统一核验。
+
+### 正文合稿顺序
+
+- [3.1_introduction.md](chapter_03/3.1_introduction.md)
+- [3.2_overall_framework.md](chapter_03/3.2_overall_framework.md)
+- [3.2.1_asar_baseline.md](chapter_03/3.2.1_asar_baseline.md)
+- [3.2.2_tps_sar.md](chapter_03/3.2.2_tps_sar.md)
+- [3.2.3_taps_sar.md](chapter_03/3.2.3_taps_sar.md)
+- [3.3_experiments.md](chapter_03/3.3_experiments.md)
+- [3.3.1_experimental_setup.md](chapter_03/3.3.1_experimental_setup.md)
+- [3.3.2_overall_comparison.md](chapter_03/3.3.2_overall_comparison.md)
+- [3.3.3_core_ablation.md](chapter_03/3.3.3_core_ablation.md)
+- [3.3.4_mechanism_ablation.md](chapter_03/3.3.4_mechanism_ablation.md)
+- [3.3.5_trajectory_visualization.md](chapter_03/3.3.5_trajectory_visualization.md)
+- [3.4_summary.md](chapter_03/3.4_summary.md)
